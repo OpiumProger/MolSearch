@@ -1,0 +1,22 @@
+{
+  "source": "PubMed Central",
+  "checked_on": "2026-11-26",
+  "query_file": "../запросы/pmc.json",
+  "status": "verified",
+  "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12288886/",
+  "observation": {
+    "trial_id": "NCT04898634",
+    "data_cutoff": "2025-03-07",
+    "treated_total": 174,
+    "safety_rp2d_n": 45,
+    "psa50": {
+      "events": 14,
+      "n": 33
+    },
+    "confirmed_psa50": {
+      "events": 12,
+      "n": 33
+    }
+  },
+  "interpretation": "Числа двух исходов относятся к одной анализируемой группе. Полные тексты повторно используют в пределах лицензии статьи."
+}

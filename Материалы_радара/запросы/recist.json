@@ -1,0 +1,9 @@
+{
+  "source": "EORTC RECIST / iRECIST",
+  "method": "lookup",
+  "entry_url": "https://recist.eortc.org/",
+  "query": "iRECIST; RECIST 1.1",
+  "steps": "Откройте страницу соответствующей версии. Для иммунных исходов проверьте различие iUPD и iCPD и какой критерий указан в исследовании. В записи результата вместе с ORR храните определение ответа.",
+  "save_fields": "имя критерия, версия, требование подтверждения, срок подтверждения по протоколу",
+  "control_url": "https://recist.eortc.org/irecist/"
+}

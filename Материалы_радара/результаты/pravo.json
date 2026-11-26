@@ -1,0 +1,17 @@
+{
+  "source": "Официальное опубликование правовых актов",
+  "checked_on": "2026-11-26",
+  "query_file": "../запросы/pravo.json",
+  "status": "reference",
+  "evidence_url": "https://sfr.gov.ru/files/rehabilitation_centers/topaz/Prilojenie_5_Postanovlenie_Pravitelstva_Rossiyskoy_Federatsii_ot_29_dekabrya_2025_g_N_2188.pdf",
+  "observation": {
+    "number": "2188",
+    "dated": "2025-12-29",
+    "program_year": 2026,
+    "planning_years": [
+      2027,
+      2028
+    ]
+  },
+  "interpretation": "Реквизиты программы подтверждены опубликованной копией на сайте СФР. Название программы не доказывает оплату конкретного препарата в регионе."
+}

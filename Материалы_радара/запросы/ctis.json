@@ -1,0 +1,9 @@
+{
+  "source": "CTIS / EMA",
+  "method": "lookup",
+  "entry_url": "https://euclinicaltrials.eu/",
+  "query": "2025-522713-29-00",
+  "steps": "Введите EUCT в открытом поиске. Откройте Full trial information и сохраните протокольный код. При подборе соответствия jRCT сравните код, популяцию и схему.",
+  "save_fields": "EUCT, protocol code, название исследования, препараты, страны центров",
+  "control_url": "https://euclinicaltrials.eu/ctis-public/view/2025-522713-29-00"
+}

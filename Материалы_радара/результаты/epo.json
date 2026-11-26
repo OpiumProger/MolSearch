@@ -1,0 +1,13 @@
+{
+  "source": "EPO OPS",
+  "checked_on": "2026-11-26",
+  "query_file": "../запросы/epo.json",
+  "status": "access_required",
+  "evidence_url": "https://www.epo.org/en/searching-for-patents/data/web-services/ops",
+  "observation": {
+    "publication": "EP3263095A1",
+    "ops_response": null,
+    "required": "OAuth токен OPS"
+  },
+  "interpretation": "Для каждого нового номера меняйте EP3263095. В этой проверке учётных данных OPS не было. Открытый пример по номеру доступен в гайде Google Patents."
+}

@@ -1,0 +1,9 @@
+{
+  "source": "ASCO / JCO",
+  "method": "lookup",
+  "entry_url": "https://ascopubs.org/",
+  "query": "10.1200/JCO.2025.43.16_suppl.5017",
+  "steps": "Найдите DOI либо сочетание pasritamig и 5017. В карточке проверьте конференцию, тип материала и NCT. Сопоставьте с более полной рецензируемой публикацией по автору и протоколу.",
+  "save_fields": "DOI абстракта, номер доклада, конгресс, дата и NCT",
+  "control_url": "https://ascopubs.org/doi/10.1200/JCO.2025.43.16_suppl.5017"
+}

@@ -1,0 +1,14 @@
+{
+  "source": "ISPOR",
+  "checked_on": "2026-11-26",
+  "query_file": "../запросы/ispor.json",
+  "status": "reference",
+  "evidence_url": "https://www.ispor.org/publications/journals/value-in-health/abstract/Volume-10--Issue-5/Principles-of-Good-Practice-for-Budget-Impact-Analysis--Report-of-the-ISPOR-Task-Force-on-Good-Research-Practices-Budget-Impact-Analysis",
+  "observation": {
+    "publication": "ISPOR Task Force report on budget impact analysis",
+    "journal": "Value in Health",
+    "volume": 10,
+    "issue": 5
+  },
+  "interpretation": "Это метод расчёта влияния на бюджет. Численные доли пациентов и цены из него в модель РПЖ не переносятся."
+}

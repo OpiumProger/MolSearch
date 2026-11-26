@@ -1,0 +1,18 @@
+{
+  "source": "EORTC RECIST / iRECIST",
+  "checked_on": "2026-11-26",
+  "query_file": "../запросы/recist.json",
+  "status": "reference",
+  "evidence_url": "https://recist.eortc.org/irecist/",
+  "observation": {
+    "criteria": [
+      "RECIST 1.1",
+      "iRECIST"
+    ],
+    "immune_progression_labels": [
+      "iUPD",
+      "iCPD"
+    ]
+  },
+  "interpretation": "Методика задаёт интерпретацию исхода. Наблюдаемую долю ответов извлекайте из самой работы."
+}

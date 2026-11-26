@@ -1,0 +1,14 @@
+{
+  "source": "CDE Drug Trials",
+  "checked_on": "2026-11-26",
+  "query_file": "../запросы/cde-trials.json",
+  "status": "verified",
+  "evidence_url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20211892",
+  "observation": {
+    "trial_id": "CTR20211892",
+    "indication": "платинорезистентный или платинорефрактерный рецидив рака яичников",
+    "include_in_prostate_radar": false,
+    "scope": "проверен только контрольный CTR по индексированной строке официального портала"
+  },
+  "interpretation": "Сохранён отрицательный контроль фильтра показания. Доступ к форме или поисковому фрагменту не подтверждает полноту национального среза."
+}

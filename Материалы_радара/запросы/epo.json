@@ -1,0 +1,9 @@
+{
+  "source": "EPO OPS",
+  "method": "authorized_api",
+  "entry_url": "https://www.epo.org/en/searching-for-patents/data/web-services/ops",
+  "query": "GET https://ops.epo.org/3.2/rest-services/published-data/publication/epodoc/EP3263095/biblio",
+  "steps": "Зарегистрируйте приложение в OPS. Обменяйте выданные client ID и secret на access token через POST https://ops.epo.org/3.2/auth/accesstoken с HTTP Basic и grant_type=client_credentials. Выполните GET из файла запроса с Authorization: Bearer и Accept: application/xml. Секреты храните локально.",
+  "save_fields": "номер публикации, заявка, приоритет, заявитель; для семейства запросить family",
+  "control_url": "https://www.epo.org/en/searching-for-patents/data/web-services/ops"
+}

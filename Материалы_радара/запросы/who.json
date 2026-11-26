@@ -1,0 +1,9 @@
+{
+  "source": "WHO ICTRP",
+  "method": "lookup",
+  "entry_url": "https://trialsearch.who.int/",
+  "query": "Downloading records from the ICTRP database",
+  "steps": "Сначала откройте условия WHO по ссылке на результат. Для разрешённой учебной задачи в Search Portal ищите prostate cancer, уточняйте реестр и сохраняйте CSV/XML с полем первичного ID.",
+  "save_fields": "формат, первичный реестр, ID, версия, условия повторного использования",
+  "control_url": "https://www.who.int/tools/clinical-trials-registry-platform/network/who-data-set/downloading-records-from-the-ictrp-database"
+}

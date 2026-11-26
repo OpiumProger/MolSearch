@@ -1,0 +1,9 @@
+{
+  "source": "CNIPA",
+  "method": "lookup",
+  "entry_url": "https://english.cnipa.gov.cn/",
+  "query": "CN1788000B",
+  "steps": "В сервисе поиска по патентным документам CNIPA выберите поле publication number и введите CN1788000B. Для досье перейдите к истории делопроизводства и данным об уплате пошлин, если они доступны.",
+  "save_fields": "CN-номер, заявка, дата публикации, статус национального документа на дату проверки",
+  "control_url": "https://patents.google.com/patent/WO2004080976A1/en"
+}

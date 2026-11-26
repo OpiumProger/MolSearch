@@ -1,0 +1,13 @@
+{
+  "source": "USPTO / PatentsView",
+  "checked_on": "2026-11-26",
+  "query_file": "../запросы/uspto.json",
+  "status": "reference",
+  "evidence_url": "https://www.uspto.gov/subscription-center/2026/patentsview-migrating-uspto-open-data-portal-march-20",
+  "observation": {
+    "published_at": "2026-03-18",
+    "announced_migration": "2026-03-20",
+    "destination": "USPTO Open Data Portal"
+  },
+  "interpretation": "Официальное сообщение о миграции помогает избежать старых адресов API из первоначального наброска."
+}

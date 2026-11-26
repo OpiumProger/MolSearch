@@ -1,0 +1,9 @@
+{
+  "source": "JPO / J-PlatPat",
+  "method": "lookup",
+  "entry_url": "https://www.jpo.go.jp/e/support/j_platpat/patent_search.html",
+  "query": "JP4027406B2",
+  "steps": "Перейдите в Patent/Utility Model Number Search/OPD, выберите поиск по номеру патента и введите 4027406. Откройте историю событий и даты. Для нового семейства подставьте его JP-номер.",
+  "save_fields": "японский номер, вид документа, приоритет, правообладатель, legal events, дата проверки",
+  "control_url": "https://patents.google.com/patent/WO2004080976A1/en"
+}

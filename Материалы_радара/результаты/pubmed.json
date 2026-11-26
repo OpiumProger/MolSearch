@@ -1,0 +1,225 @@
+{
+    "header": {
+        "type": "esummary",
+        "version": "0.3"
+    },
+    "result": {
+        "uids": [
+            "40450573"
+        ],
+        "40450573": {
+            "uid": "40450573",
+            "pubdate": "2025 Aug",
+            "epubdate": "2025 Jun 1",
+            "source": "J Clin Oncol",
+            "authors": [
+                {
+                    "name": "Stein MN",
+                    "authtype": "Author",
+                    "clusterid": ""
+                },
+                {
+                    "name": "Vinceneux A",
+                    "authtype": "Author",
+                    "clusterid": ""
+                },
+                {
+                    "name": "Robbrecht D",
+                    "authtype": "Author",
+                    "clusterid": ""
+                },
+                {
+                    "name": "Doger B",
+                    "authtype": "Author",
+                    "clusterid": ""
+                },
+                {
+                    "name": "Autio KA",
+                    "authtype": "Author",
+                    "clusterid": ""
+                },
+                {
+                    "name": "Schweizer MT",
+                    "authtype": "Author",
+                    "clusterid": ""
+                },
+                {
+                    "name": "Calvo E",
+                    "authtype": "Author",
+                    "clusterid": ""
+                },
+                {
+                    "name": "Medina L",
+                    "authtype": "Author",
+                    "clusterid": ""
+                },
+                {
+                    "name": "Van Dongen M",
+                    "authtype": "Author",
+                    "clusterid": ""
+                },
+                {
+                    "name": "Deville JL",
+                    "authtype": "Author",
+                    "clusterid": ""
+                },
+                {
+                    "name": "Bernard-Tessier A",
+                    "authtype": "Author",
+                    "clusterid": ""
+                },
+                {
+                    "name": "Ghosh D",
+                    "authtype": "Author",
+                    "clusterid": ""
+                },
+                {
+                    "name": "Shotts K",
+                    "authtype": "Author",
+                    "clusterid": ""
+                },
+                {
+                    "name": "Shen F",
+                    "authtype": "Author",
+                    "clusterid": ""
+                },
+                {
+                    "name": "Jaiprasart P",
+                    "authtype": "Author",
+                    "clusterid": ""
+                },
+                {
+                    "name": "Chaudhary R",
+                    "authtype": "Author",
+                    "clusterid": ""
+                },
+                {
+                    "name": "Wu S",
+                    "authtype": "Author",
+                    "clusterid": ""
+                },
+                {
+                    "name": "Cartee L",
+                    "authtype": "Author",
+                    "clusterid": ""
+                },
+                {
+                    "name": "Schnepp R",
+                    "authtype": "Author",
+                    "clusterid": ""
+                },
+                {
+                    "name": "Gaut D",
+                    "authtype": "Author",
+                    "clusterid": ""
+                },
+                {
+                    "name": "Lauring J",
+                    "authtype": "Author",
+                    "clusterid": ""
+                },
+                {
+                    "name": "Wang SC",
+                    "authtype": "Author",
+                    "clusterid": ""
+                },
+                {
+                    "name": "Villalobos VM",
+                    "authtype": "Author",
+                    "clusterid": ""
+                },
+                {
+                    "name": "Baldini C",
+                    "authtype": "Author",
+                    "clusterid": ""
+                }
+            ],
+            "lastauthor": "Baldini C",
+            "title": "Pasritamig, a First-in-Class, Bispecific T-Cell Engager Targeting Human Kallikrein 2, in Metastatic Castration-Resistant Prostate Cancer: A Phase I Study.",
+            "sorttitle": "pasritamig a first in class bispecific t cell engager targeting human kallikrein 2 in metastatic castration resistant prostate cancer a phase i study",
+            "volume": "43",
+            "issue": "22",
+            "pages": "2515-2526",
+            "lang": [
+                "eng"
+            ],
+            "nlmuniqueid": "8309333",
+            "issn": "0732-183X",
+            "essn": "1527-7755",
+            "pubtype": [
+                "Journal Article",
+                "Clinical Trial, Phase I",
+                "Multicenter Study",
+                "Research Support, N.I.H., Extramural",
+                "Research Support, Non-U.S. Gov't"
+            ],
+            "recordstatus": "PubMed - indexed for MEDLINE",
+            "pubstatus": "256",
+            "articleids": [
+                {
+                    "idtype": "pubmed",
+                    "idtypen": 1,
+                    "value": "40450573"
+                },
+                {
+                    "idtype": "pmc",
+                    "idtypen": 8,
+                    "value": "PMC12288886"
+                },
+                {
+                    "idtype": "pmcid",
+                    "idtypen": 5,
+                    "value": "pmc-id: PMC12288886;"
+                },
+                {
+                    "idtype": "doi",
+                    "idtypen": 3,
+                    "value": "10.1200/JCO-25-00678"
+                }
+            ],
+            "history": [
+                {
+                    "pubstatus": "medline",
+                    "date": "2025/07/30 00:31"
+                },
+                {
+                    "pubstatus": "pubmed",
+                    "date": "2025/06/02 03:17"
+                },
+                {
+                    "pubstatus": "entrez",
+                    "date": "2025/06/01 08:03"
+                },
+                {
+                    "pubstatus": "pmc-release",
+                    "date": "2025/06/01 00:00"
+                }
+            ],
+            "references": [],
+            "attributes": [
+                "Has Abstract"
+            ],
+            "pmcrefcount": 21,
+            "fulljournalname": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology",
+            "elocationid": "doi: 10.1200/JCO-25-00678",
+            "doctype": "citation",
+            "srccontriblist": [],
+            "booktitle": "",
+            "medium": "",
+            "edition": "",
+            "publisherlocation": "",
+            "publishername": "",
+            "srcdate": "",
+            "reportnumber": "",
+            "availablefromurl": "",
+            "locationlabel": "",
+            "doccontriblist": [],
+            "docdate": "",
+            "bookname": "",
+            "chapter": "",
+            "sortpubdate": "2025/08/01 00:00",
+            "sortfirstauthor": "Stein MN",
+            "vernaculartitle": ""
+        }
+    }
+}

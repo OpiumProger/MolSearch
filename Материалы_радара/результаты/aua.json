@@ -1,0 +1,13 @@
+{
+  "source": "AUA / SUO",
+  "checked_on": "2026-11-26",
+  "query_file": "../запросы/aua.json",
+  "status": "reference",
+  "evidence_url": "https://www.auanet.org/documents/Guidelines/PDF/2023%20Guidelines/APC%20Unabridged%20FINAL%20061223.pdf",
+  "observation": {
+    "guideline": "Advanced Prostate Cancer: AUA/SUO Guideline",
+    "published_year": 2020,
+    "amended_year": 2023
+  },
+  "interpretation": "Сохранена конкретная историческая редакция для воспроизводимого сравнения."
+}

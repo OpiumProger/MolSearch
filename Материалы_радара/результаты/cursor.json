@@ -1,0 +1,12 @@
+{
+  "source": "Курсор",
+  "checked_on": "2026-11-26",
+  "query_file": "../запросы/cursor.json",
+  "status": "access_required",
+  "evidence_url": "https://cursor.ru/",
+  "observation": {
+    "rows": null,
+    "required": "доступ к модулю и право экспорта"
+  },
+  "interpretation": "Лицензированная выгрузка не предоставлена. Для публичной проверки используйте ЕИС и документы приёмки."
+}

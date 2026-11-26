@@ -1,0 +1,9 @@
+{
+  "source": "NCI CTCAE",
+  "method": "lookup",
+  "entry_url": "https://dctd.cancer.gov/research/ctep-trials/for-sites/adverse-events",
+  "query": "CTCAE v6.0; CTCAE v5.0 to v6.0 mapping",
+  "steps": "Выберите указанную в протоколе версию перечня. Найдите термин нежелательного явления и критерий степени. Если объединяете исследования с разными версиями, сохраните исходный термин и таблицу соответствий.",
+  "save_fields": "версия CTCAE, термин, степень, число пациентов, знаменатель безопасности",
+  "control_url": "https://dctd.cancer.gov/about/news-events/news/2026-news/ctcae-updated-version-6"
+}

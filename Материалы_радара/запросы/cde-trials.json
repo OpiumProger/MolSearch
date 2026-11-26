@@ -1,0 +1,9 @@
+{
+  "source": "CDE Drug Trials",
+  "method": "lookup",
+  "entry_url": "https://www.chinadrugtrials.org.cn/",
+  "query": "前列腺癌 | SHR3680; контроль CTR20211892",
+  "steps": "В разделе 试验公示和查询 ищите сначала 前列腺癌, затем SHR3680 и 瑞维鲁胺 по отдельности. Для контрольного примера введите точный CTR20211892. Нажмите на номер, сверьте 适应症 с целью выпуска.",
+  "save_fields": "登记号 (CTR), 方案编号 (протокол), 适应症 (показание), 试验分期 (фаза), 试验状态 (статус)",
+  "control_url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=CTR20211892"
+}

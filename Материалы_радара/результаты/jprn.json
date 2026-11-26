@@ -1,0 +1,14 @@
+{
+  "source": "JPRN",
+  "checked_on": "2026-11-26",
+  "query_file": "../запросы/jprn.json",
+  "status": "verified",
+  "evidence_url": "https://rctportal.mhlw.go.jp/detail/jr?trial_id=jRCT2031240484",
+  "observation": {
+    "source_registry": "jRCT",
+    "trial_id": "jRCT2031240484",
+    "intervention": "JNJ-78278343",
+    "phase": "1"
+  },
+  "interpretation": "Запись JPRN подтверждает наличие исследования в японском поиске. Совпадение ID с jRCT учитывают один раз."
+}

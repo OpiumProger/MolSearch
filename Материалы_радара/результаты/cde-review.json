@@ -1,0 +1,19 @@
+{
+  "source": "CDE — рассмотрение заявок",
+  "checked_on": "2026-11-26",
+  "query_file": "../запросы/cde-review.json",
+  "status": "reference",
+  "evidence_url": "https://www.cde.org.cn/xzsl/zcfwzl/listpage/468ac0b258a94b4201aaf09107c4a47d",
+  "observation": {
+    "procedure": "публичное рассмотрение включения препарата в программу breakthrough therapy",
+    "published_fields": [
+      "препарат",
+      "заявитель",
+      "планируемое показание",
+      "дата заявки",
+      "обоснование"
+    ],
+    "product_event": null
+  },
+  "interpretation": "Сохранён результат запроса о процедуре. Перечень полей нужен для импорта сообщений, а присвоение статуса конкретному препарату требует отдельной записи."
+}

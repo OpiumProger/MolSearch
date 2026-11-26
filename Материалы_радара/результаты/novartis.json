@@ -1,0 +1,18 @@
+{
+  "source_sha256": "5f8145d8034842f15ea7615e92746265fd7668dcaf9107aa3bd58c053806cbd7",
+  "period": "Full year 2025 product sales",
+  "header": [
+    "Brands",
+    "Net Sales (USD m)",
+    "% change (USD)",
+    "% change (cc 1 )",
+    "Brand classification by therapeutic area or established brands"
+  ],
+  "row": [
+    "Pluvicto",
+    "1,994",
+    "43",
+    "42",
+    "Oncology"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "source": "NMPA",
+  "method": "lookup",
+  "entry_url": "https://datasearch.nmpa.gov.cn/datasearch/search-help.html",
+  "query": "瑞维鲁胺片",
+  "steps": "Ищите 瑞维鲁胺片 в китайском перечне инновационных препаратов или в базе отечественных лекарств. В сообщении об одобрении найдите 附条件批准 и сравните показание в тексте с карточкой продукта.",
+  "save_fields": "название на китайском, МНН, заявитель, тип решения, показание, дата публикации, дата решения по отдельному документу",
+  "control_url": "https://www.nmpa.gov.cn/directory/web/nmpa/zhuanti/cxylqx/cxypxx/20220629092644102.html"
+}

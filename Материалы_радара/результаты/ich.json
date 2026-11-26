@@ -1,0 +1,13 @@
+{
+  "source": "ICH",
+  "checked_on": "2026-11-26",
+  "query_file": "../запросы/ich.json",
+  "status": "reference",
+  "evidence_url": "https://database.ich.org/sites/default/files/E2A_Guideline.pdf",
+  "observation": {
+    "guideline": "ICH E2A",
+    "domain": "clinical safety data management",
+    "use": "определения для классификации событий безопасности"
+  },
+  "interpretation": "Серьёзность и степень тяжести кодируются раздельно."
+}

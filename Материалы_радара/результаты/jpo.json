@@ -1,0 +1,13 @@
+{
+  "source": "JPO / J-PlatPat",
+  "checked_on": "2026-11-26",
+  "query_file": "../запросы/jpo.json",
+  "status": "reference",
+  "evidence_url": "https://patents.google.com/patent/WO2004080976A1/en",
+  "observation": {
+    "lookup_id": "JP4027406B2",
+    "family_seed": "WO2004080976A1",
+    "national_legal_status": null
+  },
+  "interpretation": "Сохранён исходный номер из международного семейства. Действие патента в Японии по национальной карточке в этом примере не подтверждено."
+}

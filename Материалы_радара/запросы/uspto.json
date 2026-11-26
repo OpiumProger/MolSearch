@@ -1,0 +1,9 @@
+{
+  "source": "USPTO / PatentsView",
+  "method": "lookup",
+  "entry_url": "https://www.uspto.gov/ip-policy/economic-research/patentsview",
+  "query": "PatentsView → Open Data Portal → dataset",
+  "steps": "Из карточки USPTO перейдите в Open Data Portal и выберите набор нужного выпуска. Из американской записи в Orange Book возьмите номер патента, найдите его в наборе, присоедините assignee по идентификатору. Проверку действия оформите отдельно.",
+  "save_fields": "номер US-патента, выпуск набора, первоначальный заявитель и правообладатель с датой",
+  "control_url": "https://www.uspto.gov/subscription-center/2026/patentsview-migrating-uspto-open-data-portal-march-20"
+}

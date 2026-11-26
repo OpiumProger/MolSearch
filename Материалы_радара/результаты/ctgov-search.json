@@ -1,0 +1,633 @@
+{
+    "totalCount": 2481,
+    "studies": [
+        {
+            "protocolSection": {
+                "identificationModule": {
+                    "nctId": "NCT06864572",
+                    "briefTitle": "[68Ga]Ga-P17-079 in the Diagnosis and Treatment of Metastatic Prostate Cancer"
+                },
+                "statusModule": {
+                    "overallStatus": "ENROLLING_BY_INVITATION",
+                    "lastUpdatePostDateStruct": {
+                        "date": "2025-03-07"
+                    }
+                },
+                "sponsorCollaboratorsModule": {
+                    "leadSponsor": {
+                        "name": "Peking Union Medical College Hospital"
+                    }
+                },
+                "designModule": {
+                    "phases": [
+                        "EARLY_PHASE1"
+                    ]
+                },
+                "contactsLocationsModule": {
+                    "locations": [
+                        {
+                            "country": "China"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "protocolSection": {
+                "identificationModule": {
+                    "nctId": "NCT00337077",
+                    "briefTitle": "Eribulin Mesylate in Treating Patients With Metastatic Prostate Cancer That Did Not Respond to Hormone Therapy"
+                },
+                "statusModule": {
+                    "overallStatus": "COMPLETED",
+                    "lastUpdatePostDateStruct": {
+                        "date": "2014-06-23"
+                    }
+                },
+                "sponsorCollaboratorsModule": {
+                    "leadSponsor": {
+                        "name": "National Cancer Institute (NCI)"
+                    }
+                },
+                "designModule": {
+                    "phases": [
+                        "PHASE2"
+                    ]
+                },
+                "contactsLocationsModule": {
+                    "locations": [
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "protocolSection": {
+                "identificationModule": {
+                    "nctId": "NCT04227275",
+                    "briefTitle": "A Study of CART-PSMA-TGFβRDN in Patients With Metastatic Castration Resistant Prostate Cancer"
+                },
+                "statusModule": {
+                    "overallStatus": "TERMINATED",
+                    "lastUpdatePostDateStruct": {
+                        "date": "2023-08-21"
+                    }
+                },
+                "sponsorCollaboratorsModule": {
+                    "leadSponsor": {
+                        "name": "Tceleron Therapeutics, Inc."
+                    }
+                },
+                "designModule": {
+                    "phases": [
+                        "PHASE1"
+                    ]
+                },
+                "contactsLocationsModule": {
+                    "locations": [
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "protocolSection": {
+                "identificationModule": {
+                    "nctId": "NCT05268666",
+                    "briefTitle": "A Study of Orally Administered JBI-802, an LSD1/HDAC6 Inhibitor, in Patients With Advanced Solid Tumors"
+                },
+                "statusModule": {
+                    "overallStatus": "UNKNOWN",
+                    "lastUpdatePostDateStruct": {
+                        "date": "2023-06-15"
+                    }
+                },
+                "sponsorCollaboratorsModule": {
+                    "leadSponsor": {
+                        "name": "Jubilant Therapeutics Inc."
+                    }
+                },
+                "designModule": {
+                    "phases": [
+                        "PHASE1",
+                        "PHASE2"
+                    ]
+                },
+                "contactsLocationsModule": {
+                    "locations": [
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "protocolSection": {
+                "identificationModule": {
+                    "nctId": "NCT00183937",
+                    "briefTitle": "Study of Bortezomib and Docetaxel for Patients With Hormone Refractory Prostate Cancer"
+                },
+                "statusModule": {
+                    "overallStatus": "TERMINATED",
+                    "lastUpdatePostDateStruct": {
+                        "date": "2026-05-15"
+                    }
+                },
+                "sponsorCollaboratorsModule": {
+                    "leadSponsor": {
+                        "name": "University of Southern California"
+                    }
+                },
+                "designModule": {
+                    "phases": [
+                        "PHASE2"
+                    ]
+                },
+                "contactsLocationsModule": {
+                    "locations": [
+                        {
+                            "country": "United States"
+                        }
+                    ]
+                }
+            }
+        }
+    ],
+    "nextPageToken": "ZVNj7o2Elu8o3lpySsCopL7umpOQJJxqbPKk0A"
+}

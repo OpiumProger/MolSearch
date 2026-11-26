@@ -1,0 +1,13 @@
+{
+  "source": "PCCTC / PCWG",
+  "checked_on": "2026-11-26",
+  "query_file": "../запросы/pcwg.json",
+  "status": "reference",
+  "evidence_url": "https://www.pcctc.org/news/prostate-cancer-working-group-4-publishes-landmark-recommendations-in-the-journal-of-clinical-oncology/",
+  "observation": {
+    "criteria": "PCWG4",
+    "announcement_date": "2026-02-26",
+    "publication_venue": "Journal of Clinical Oncology"
+  },
+  "interpretation": "Новый документ служит словарём. Ранние протоколы сохраняют использованные ими определения."
+}
