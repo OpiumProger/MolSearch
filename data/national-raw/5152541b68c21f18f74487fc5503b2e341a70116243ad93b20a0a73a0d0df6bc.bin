@@ -1,0 +1,1264 @@
+<!DOCTYPE html>
+<html lang="ja" >
+
+<head>
+    <meta charset="utf-8">    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>臨床研究等提出・公開システム</title>
+    <!-- 20230830 SEC 要件16 研究検索結果CSVダウンロード mod start -->
+    
+	<link rel="stylesheet" href="/bootstrap/css/bootstrap.min.css?1709638640">
+	<link rel="stylesheet" href="/bootstrap/css/bootstrap-print.css?1709638640">
+	<link rel="stylesheet" href="/bootstrap/css/styles.css?1772782738">
+	<link rel="stylesheet" href="/fontawesome/css/all.min.css?1709638640">
+	<link rel="stylesheet" href="/css/h5.css?1709638640">
+    <!-- 20230830 SEC 要件16 研究検索結果CSVダウンロード mod end -->
+    </head>
+
+<body >
+    <div class="container" >
+        <!-- ヘッダー -->
+        <header class="jr-page-header">
+             
+                <p><a href="/"><img alt="jRCT ロゴ" src="/img/logo_color_mid.png" title="jRCT ロゴ" width="258" height="100" border="0"></a></p>
+                                </header>
+
+        <!-- 処理メッセージ表示 -->
+        <div role="alert" class="alert alert-dismissible fade show d-flex align-items-center alert-success"><i class="me-2 bi bi-check-circle-fill bi-xl"></i><div>123 studies</div><button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button></div>
+        <!-- 各画面の固有項目表示 -->
+        <!-- 20230830 SEC 要件16 研究検索結果CSVダウンロード add start -->
+<style>
+.clinicalTrialType-label {
+    padding: .5rem 1rem;
+    margin: 5px;
+    border: 1px solid;
+    border-radius: 10px;
+    background-color: rgba(0,0,0,.03);
+}
+</style>
+
+<div class="modal fade" id="modal-download" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="modalTitleLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+        <div class="modal-content">
+            <div class="card-header py-3">
+                <h2 class="modal-title" id="modalTitleLabel">
+                                            Download of search results                                    </h2>
+            </div>
+            <div class="modal-body" style="margin-left:20px; margin-right:20px;">
+                <fieldset>
+                    <div class="row">
+                                                    Number of downloads (upper limit: )                                            </div>
+                    <div class="row">
+                        <div class=" form-group radio" role="group" aria-labelledby="download-count-group-label"><div class="form-check"><input type="radio" name="download-count" value="0" for="download-count-all" id="download-count-0" class="form-check-input"><label class="form-check-label" for="download-count-0">All studies</label></div></div>                    </div>
+                    <div class="row">
+                        <div class="col-md-7">
+                            <div class=" form-group radio" role="group" aria-labelledby="download-count-group-label"><div class="form-check"><input type="radio" name="download-count" value="1" for="download-count-range" id="download-count-1" class="form-check-input"><label class="form-check-label" for="download-count-1">Select the range of search results</label></div></div>                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-1"></div>
+                        <div class="col-md-3">
+                            <div class=" form-group text"><input type="text" name="count_start" id="count_start" class="form-control"></div>                        </div>
+                                                <div class="col-md-1" style="margin-top:5px">
+                            ～                        </div>
+                        <div class="col-md-3">
+                            <div class=" form-group text"><input type="text" name="count_end" id="count_end" class="form-control"></div>                        </div>
+                                            </div>
+                    <hr>
+                    <div class="row">
+                                                    Agree to the terms of use and select the check box                                            </div>
+                    <div class="row">
+                                                    <a href="./pdf/download_terms.pdf" target="_blank" id="download-terms">Terms of Use</a>
+                                            </div>
+                    <div class="row">
+                        <div class="col-md-8">
+                            <input type="checkbox" name="terms_consent" value="1" id="terms_consent" class="form-check-input">                                                                <label class="form-check-label" for="terms-consent">I agree to the terms of use.</label>                                                        </div>
+                    </div>
+                </fieldset>
+            </div>
+            <div class="modal-footer">
+                                    <button type="button" class="btn btn-primary" id="btn-download">Download</button>                                &nbsp;&nbsp;&nbsp;
+                                    <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Cancel</button>                            </div>
+        </div>
+    </div>
+</div>
+<input type="hidden" name="message_01040" id="message_01040"><input type="hidden" name="message_01041" id="message_01041"><input type="hidden" name="message_01042" id="message_01042"><input type="hidden" name="message_01043" id="message_01043"><!-- 20231031 SEC 要件16 研究検索結果CSVダウンロード(英語文言修正) add start -->
+<input type="hidden" name="message_01044" id="message_01044"><input type="hidden" name="message_01045" id="message_01045"><input type="hidden" name="message_01046" id="message_01046"><input type="hidden" name="message_01047" id="message_01047"><!-- 20231031 SEC 要件16 研究検索結果CSVダウンロード(英語文言修正) add end -->
+<form method="post" accept-charset="utf-8" name="execDownload" style="display:none;" role="form" action="/search-results-download">    <input type="hidden" name="in_download-count" id="in_download-count">    <input type="hidden" name="in_count_start" id="in_count_start">    <input type="hidden" name="in_count_end" id="in_count_end">    <div id="indicator-target">
+        <button type="button" id="btn-indicator" class="btn btn-secondary">インジケータ表示</button>    </div>
+<div style="display:none;"><input type="hidden" name="_Token[fields]" autocomplete="off" value="337fa4d5eab74ef372d853da80359d3b83548337%3Ain_count_end%7Cin_count_start%7Cin_download-count"><input type="hidden" name="_Token[unlocked]" autocomplete="off" value=""></div></form><!-- 20230830 SEC 要件16 研究検索結果CSVダウンロード add end -->
+<!-- 20230815 SEC 要件03 検索機能追加 mod start -->
+<div class="row">
+    <div class="col-sm-6 col-md-6">
+            <div class="text-left" style="margin-bottom: 10px">
+                    <button type="button" class="btn btn-primary" id="btn-toggle-02">Close search filter</button>                </div>
+        </div>
+    <div class="col-sm-6 col-md-6">
+        <!-- form change language -->
+        <form method="get" accept-charset="utf-8" role="form" action="/search?language=en&amp;searched=1&amp;page=1&amp;free=pasritamig+JNJ-78278343&amp;free_op=1">        <input type="hidden" name="searched" value="1"><input type="hidden" name="page" value="1"><input type="hidden" name="free" value="pasritamig JNJ-78278343"><input type="hidden" name="free_op" value="1">                    <input type="hidden" name="language" value="jp">                            <input type="hidden" name="searched" value="1">                <input type="hidden" name="page" value="1">                        <div class="text-end" style="margin-bottom:10px">
+            <!-- 20230830 SEC 要件16 研究検索結果CSVダウンロード add start -->
+            <!-- 以下はphp処理のためphp形式でのコメントアウトを行っている -->
+                        <!-- 20230830 SEC 要件16 研究検索結果CSVダウンロード add end -->
+                <button class="btn btn-primary" type="submit">Japanese</button>            </div>
+                </form>    </div>
+</div>
+
+    <div class="row">
+        <div id="area-filter-v2" class="col-sm-3 col-md-3">
+            <div id="area-filter-v" aria-expanded="false">
+                <form method="post" accept-charset="utf-8" class="" novalidate="novalidate" role="form" action="/search?language=en&amp;searched=1&amp;page=1&amp;free=pasritamig+JNJ-78278343&amp;free_op=1">                <div class="text-end">
+                                    <button type="submit" class="btn btn-primary" name="button_type" value="confReg">Search</button>                                </div>
+                <div id="area-condition" class="card jr-card-default" style="width:100%; margin-right:0; margin-left:0; height:566px; overflow:auto;">
+                    <div class="card-body">
+                    <fieldset>
+                       <div class="row mb-3">
+                            <div>
+                                                            <label class="col-form-label" for="demo-1">Free Word Search</label>                                                        </div>
+                            <div>
+                                <input type="text" name="demo_1" id="demo-1" class="form-control" value="pasritamig JNJ-78278343">                            </div>
+                            <div>
+                                <div class="mb-3 form-group radio" role="group" aria-labelledby="others-group-label"><div class="form-check form-check-inline"><input type="radio" name="others" value="0" for="others-and" id="others-0" class="form-check-input"><label class="form-check-label" for="others-0">and</label></div><div class="form-check form-check-inline"><input type="radio" name="others" value="1" for="others-or" id="others-1" checked="checked" class="form-check-input"><label class="form-check-label selected" for="others-1">or</label></div></div>                            </div>
+                        </div>
+                        <div class="row mb-3">
+                            <div>
+                                                            <label class="col-form-label" for="reg-plobrem-1">Name of the target (disease)</label>                                                        </div>
+                            <div>
+                                <input type="text" name="reg_plobrem_1" id="reg-plobrem-1" class="form-control">                            </div>
+                            <div>
+                                <div class="mb-3 form-group radio" role="group" aria-labelledby="reg-plobrem-type-group-label"><div class="form-check form-check-inline"><input type="radio" name="reg_plobrem_type" value="0" for="reg-plobrem-and" id="reg_plobrem_type-0" class="form-check-input"><label class="form-check-label" for="reg_plobrem_type-0">and</label></div><div class="form-check form-check-inline"><input type="radio" name="reg_plobrem_type" value="1" for="reg-plobrem-or" id="reg_plobrem_type-1" class="form-check-input"><label class="form-check-label" for="reg_plobrem_type-1">or</label></div></div>                            </div>
+                        </div>
+                        <div class="row mb-3">
+                            <div>
+                                                            <label class="col-form-label" for="reg-recruitment">Study Recruitment status</label>                                                        </div>
+                            <div class="col-sm-11 offset-sm-1 col-md-11 offset-md-1" style="padding-left: initial;">
+                                <input type="checkbox" name="reg_recruitment[]" value="1" id="reg-recruitment-1" class="form-check-input">                                                            <label for="reg-recruitment-1">Pending</label>                                                        </div>
+                            <div class="col-sm-11 offset-sm-1 col-md-11 offset-md-1" style="padding-left: initial;">
+                                <input type="checkbox" name="reg_recruitment[]" value="2" id="reg-recruitment-2" class="form-check-input">                                                            <label for="reg-recruitment-2">Recruiting</label>                                                        </div>
+                            <div class="col-sm-11 offset-sm-1 col-md-11 offset-md-1" style="padding-left: initial;">
+                                <input type="checkbox" name="reg_recruitment[]" value="3" id="reg-recruitment-3" class="form-check-input">                                                            <label for="reg-recruitment-3">Suspended</label>                                                        </div>
+                            <div class="col-sm-11 offset-sm-1 col-md-11 offset-md-1" style="padding-left: initial;">
+                                <input type="checkbox" name="reg_recruitment[]" value="4" id="reg-recruitment-4" class="form-check-input">                                                            <label for="reg-recruitment-4">Not Recruiting</label>                                                        </div>
+                            <div class="col-sm-11 offset-sm-1 col-md-11 offset-md-1" style="padding-left: initial;">
+                                <input type="checkbox" name="reg_recruitment[]" value="5" id="reg-recruitment-5" class="form-check-input">                                                            <label for="reg-recruitment-5">Complete</label>                                                        </div>
+                        </div>
+                        <div class="row mb-3">
+                            <div>
+                                                            <label class="col-form-label" for="reg-address">Address of medical institution(s)</label>                                                        </div>
+                            <div>
+                                                            <select name="reg_region" id="reg-region" class="form-select"><option value="">‐‐ Prefectures ‐‐</option><option value="1">Hokkaido</option><option value="2">Aomori</option><option value="3">Iwate</option><option value="4">Miyagi</option><option value="5">Akita</option><option value="6">Yamagata</option><option value="7">Fukushima</option><option value="8">Ibaraki</option><option value="9">Tochigi</option><option value="10">Gunma</option><option value="11">Saitama</option><option value="12">Chiba</option><option value="13">Tokyo</option><option value="14">Kanagawa</option><option value="15">Niigata</option><option value="16">Toyama</option><option value="17">Ishikawa</option><option value="18">Fukui</option><option value="19">Yamanashi</option><option value="20">Nagano</option><option value="21">Gifu</option><option value="22">Shizuoka</option><option value="23">Aichi</option><option value="24">Mie</option><option value="25">Shiga</option><option value="26">Kyoto</option><option value="27">Osaka</option><option value="28">Hyogo</option><option value="29">Nara</option><option value="30">Wakayama</option><option value="31">Tottori</option><option value="32">Shimane</option><option value="33">Okayama</option><option value="34">Hiroshima</option><option value="35">Yamaguchi</option><option value="36">Tokushima</option><option value="37">Kagawa</option><option value="38">Ehime</option><option value="39">Kochi</option><option value="40">Fukuoka</option><option value="41">Saga</option><option value="42">Nagasaki</option><option value="43">Kumamoto</option><option value="44">Oita</option><option value="45">Miyazaki</option><option value="46">Kagoshima</option><option value="47">Okinawa</option></select>                                                        </div>
+                        </div>
+                        <div class="row mb-3">
+                            <div>
+                                                            <input type="text" name="reg_address" id="reg-address" placeholder="Address" class="form-control">                                                        </div>
+                        </div>
+                        <div class="row mb-3">
+                            <div>
+                                                            <label class="col-form-label" for="reg-medical-affilication-name">Medical institution name(s)</label>                                                        </div>
+                            <div>
+                                <input type="text" name="reg_medical_affilication_name" id="reg-medical-affilication-name" class="form-control">                            </div>
+                            <div class="col-sm-11 offset-sm-1 col-md-11 offset-md-1" style="padding-left: initial; padding-right: initial;">
+                                <input type="checkbox" name="reg_medical_affilication_type" value="1" id="reg-medical-affilication-type" inline="1" class="form-check-input">                                                            <label for="reg-medical-affilication-type">Including collaborative institutions</label>                                                        </div>
+                        </div>
+                        <div class="row mb-3">
+                            <div>
+                                                            <label class="col-form-label" for="reg-title-1">Study Title</label>                                                        </div>
+                            <div>
+                                <input type="text" name="reg_title_1" id="reg-title-1" class="form-control">                            </div>
+                            <div>
+                                <div class="mb-3 form-group radio" role="group" aria-labelledby="reg-title-type-group-label"><div class="form-check form-check-inline"><input type="radio" name="reg_title_type" value="0" for="reg-title-and" id="reg_title_type-0" class="form-check-input"><label class="form-check-label" for="reg_title_type-0">and</label></div><div class="form-check form-check-inline"><input type="radio" name="reg_title_type" value="1" for="reg-title-or" id="reg_title_type-1" class="form-check-input"><label class="form-check-label" for="reg_title_type-1">or</label></div></div>                            </div>
+                        </div>
+                        <div class="row mb-3">
+                            <div>
+                                                            <label class="col-form-label" for="reg-research-num">The clinical trial number</label>                                                        </div>
+                            <div>
+                                <input type="text" name="reg_research_num" id="reg-research-num" class="form-control">                            </div>
+                        </div>
+                        <div class="row mb-3">
+                            <div>
+                                                            <label class="col-form-label" for="">Study category</label>                                                        </div>
+                            <div class="col-sm-11 offset-sm-1 col-md-11 offset-md-1" style="padding-left: initial;">
+                                                            <label class="col-form-label text-start" for="">Clinical trials under the Japanese clinical trials act</label>                                                        </div>
+                            <div class="col-sm-10 offset-sm-2 col-md-10 offset-md-2" style="padding-left: initial;">
+                                <input type="checkbox" name="reg_is_specific[]" value="1" id="is-specific1" class="form-check-input">                                                            <label for="is-specific1">Specified clinical trials</label>                                                        </div>
+                            <div class="col-sm-10 offset-sm-2 col-md-10 offset-md-2" style="padding-left: initial;">
+                                <input type="checkbox" name="reg_is_specific[]" value="2" id="is-specific2" class="form-check-input">                                                            <label for="is-specific2">Non-specified clinical<br> trials</label>
+                                                        </div>
+                        </div>
+                        <div class="row mb-3">
+                            <div class="col-sm-11 offset-sm-1 col-md-11 offset-md-1" style="padding-left: initial;">
+                                                            <label class="col-form-label" for="">Other clinical studies</label>                                                        </div>
+                            <div class="col-sm-10 offset-sm-2 col-md-10 offset-md-2" style="padding-left: initial;">
+                                <input type="checkbox" name="reg_is_specific[]" value="4" id="is-specific4" class="form-check-input">                                                            <label for="is-specific4">Observational studies</label>                                                        </div>
+                            <div class="col-sm-10 offset-sm-2 col-md-10 offset-md-2" style="padding-left: initial;">
+                                <input type="checkbox" name="reg_is_specific[]" value="5" id="is-specific5" class="form-check-input">                                                            <label for="is-specific5">Surgical researches<br> and procedures</label>
+                                                        </div>
+                            <div class="col-sm-10 offset-sm-2 col-md-10 offset-md-2" style="padding-left: initial;">
+                                <input type="checkbox" name="reg_is_specific[]" value="6" id="is-specific6" class="form-check-input">                                                            <label for="is-specific6">Others</label>                                                        </div>
+                            <div class="col-sm-10 offset-sm-2 col-md-10 offset-md-2" style="padding-left: initial;">
+                                <input type="checkbox" name="reg_is_specific[]" value="11" id="is-specific11" class="form-check-input">                                                            <label for="is-specific11">Pending</label>                                                        </div>
+                        </div>
+                        <div class="row mb-3">
+                            <div class="col-sm-11 offset-sm-1 col-md-11 offset-md-1" style="padding-left: initial;">
+                                                            <label class="col-form-label" for="">Clinical trial</label>                                                        </div>
+                            <div class="col-sm-10 offset-sm-2 col-md-10 offset-md-2" style="padding-left: initial;">
+                                <input type="checkbox" name="reg_is_specific[]" value="3" id="is-specific3" class="form-check-input">                                                            <label for="is-specific3">Industry-sponsored clinical trial</label>                                                        </div>
+                            <div class="col-sm-10 offset-sm-2 col-md-10 offset-md-2" style="padding-left: initial;">
+                                <input type="checkbox" name="reg_is_specific[]" value="7" id="is-specific7" class="form-check-input">                                                            <label for="is-specific7">Investigator-initiated<br> clinical trial</label>
+                                                        </div>
+                            <div class="col-sm-10 offset-sm-2 col-md-10 offset-md-2" style="padding-left: initial;">
+                                <input type="checkbox" name="reg_is_specific[]" value="8" id="is-specific8" class="form-check-input">                                                            <label for="is-specific8">Post-marketing clinical trial</label>                                                        </div>
+                            <div class="col-sm-10 offset-sm-2 col-md-10 offset-md-2" style="padding-left: initial;">
+                                <input type="checkbox" name="reg_is_specific[]" value="9" id="is-specific9" class="form-check-input">                                                            <label for="is-specific9">Post-marketing surveillance</label>                                                        </div>
+                            <div class="col-sm-10 offset-sm-2 col-md-10 offset-md-2" style="padding-left: initial;">
+                                <input type="checkbox" name="reg_is_specific[]" value="10" id="is-specific10" class="form-check-input">                                                            <label for="is-specific10">Others</label>                                                        </div>
+                            <div class="col-sm-10 offset-sm-2 col-md-10 offset-md-2" style="padding-left: initial;">
+                                <input type="checkbox" name="reg_is_specific[]" value="12" id="is-specific12" class="form-check-input">                                                            <label for="is-specific12">Pending</label>                                                        </div>
+                            <div id="is-clinical-specific">
+                                <div class="col-sm-10 offset-sm-2 col-md-10 offset-md-2" style="padding-left: initial;">
+                                                                    <label style="margin-right: 15px;" for="is-clinical-specific">Classification of clinical trial</label>                                                                </div>
+                                <div class="col-sm-9 offset-sm-3 col-md-9 offset-md-3" style="padding-left: initial;">
+                                    <input type="checkbox" name="is_clinical_specific[]" value="1" id="is-clinical-specific1" class="form-check-input">                                                                    <label for="is-clinical-specific1">Pivotal clinical trial</label>                                                                </div>
+                                <div class="col-sm-9 offset-sm-3 col-md-9 offset-md-3" style="padding-left: initial;">
+                                    <input type="checkbox" name="is_clinical_specific[]" value="2" id="is-clinical-specific2" class="form-check-input">                                                                    <label for="is-clinical-specific2">Expanded clinical trial</label>                                                                </div>
+                                <div class="col-sm-9 offset-sm-3 col-md-9 offset-md-3" style="padding-left: initial;">
+                                    <input type="checkbox" name="is_clinical_specific[]" value="3" id="is-clinical-specific3" class="form-check-input">                                                                    <label for="is-clinical-specific3">Others</label>                                                                </div>
+                            </div>
+                        </div>
+                        <div class="row mb-3">
+                            <div class="col-sm-11 offset-sm-1 col-md-11 offset-md-1" style="padding-left: initial;">
+                                                            <label class="col-form-label" for="">Regenerative medicine research</label>                                                        </div>
+                            <div class="col-sm-10 offset-sm-2 col-md-10 offset-md-2" style="padding-left: initial;">
+                                <input type="checkbox" name="reg_classification[]" value="1" id="reg-classification1" class="form-check-input">                                                            <label for="reg-classification1">Class I regenerative medicine</label>                                                        </div>
+                            <div class="col-sm-10 offset-sm-2 col-md-10 offset-md-2" style="padding-left: initial;">
+                                <input type="checkbox" name="reg_classification[]" value="2" id="reg-classification2" class="form-check-input">                                                            <label for="reg-classification2">Class II regenerative medicine</label>                                                        </div>
+                            <div class="col-sm-10 offset-sm-2 col-md-10 offset-md-2" style="padding-left: initial;">
+                                <input type="checkbox" name="reg_classification[]" value="3" id="reg-classification3" class="form-check-input">                                                            <label for="reg-classification3">Class III regenerative medicine</label>                                                        </div>
+                        </div>
+                        <div class="row mb-3">
+                            <div>
+                                                            <label class="col-form-label" for="reg-inclusion-criteria-1">Inclusion Criteria</label>                                                        </div>
+                            <div>
+                                <input type="text" name="reg_inclusion_criteria_1" id="reg-inclusion-criteria-1" class="form-control">                            </div>
+                            <div>
+                                <div class="mb-3 form-group radio" role="group" aria-labelledby="reg-inclusion-criteria-type-group-label"><div class="form-check form-check-inline"><input type="radio" name="reg_inclusion_criteria_type" value="0" for="reg_inclusion_criteria-and" id="reg_inclusion_criteria_type-0" class="form-check-input"><label class="form-check-label" for="reg_inclusion_criteria_type-0">and</label></div><div class="form-check form-check-inline"><input type="radio" name="reg_inclusion_criteria_type" value="1" for="reg_inclusion_criteria-or" id="reg_inclusion_criteria_type-1" class="form-check-input"><label class="form-check-label" for="reg_inclusion_criteria_type-1">or</label></div></div>                            </div>
+                        </div>
+                        <div class="row mb-3">
+                            <div>
+                                                            <label class="col-form-label text-start" for="reg-medical-product-1">Name of Pharmaceuticals, Medical Devices and Regenerative Medicine Products or Cell used Regenerative medical</label>                                                        </div>
+                            <div>
+                                <input type="text" name="reg_medical_product_1" id="reg-medical-product-1" class="form-control">                            </div>
+                            <div>
+                                <div class="mb-3 form-group radio" role="group" aria-labelledby="reg-medical-product-type-group-label"><div class="form-check form-check-inline"><input type="radio" name="reg_medical_product_type" value="0" for="reg_medical_product-and" id="reg_medical_product_type-0" class="form-check-input"><label class="form-check-label" for="reg_medical_product_type-0">and</label></div><div class="form-check form-check-inline"><input type="radio" name="reg_medical_product_type" value="1" for="reg_medical_product-or" id="reg_medical_product_type-1" class="form-check-input"><label class="form-check-label" for="reg_medical_product_type-1">or</label></div></div>                            </div>
+                        </div>
+                        <div class="row mb-3">
+                            <div>
+                                                            <label class="col-form-label" for="reg-inter-contents-1">Intervention(s)</label>                                                        </div>
+                            <div>
+                                <input type="text" name="reg_inter_contents_1" id="reg-inter-contents-1" class="form-control">                            </div>
+                            <div>
+                                <div class="mb-3 form-group radio" role="group" aria-labelledby="reg-inter-contents-type-group-label"><div class="form-check form-check-inline"><input type="radio" name="reg_inter_contents_type" value="0" for="reg_inter_contents-and" id="reg_inter_contents_type-0" class="form-check-input"><label class="form-check-label" for="reg_inter_contents_type-0">and</label></div><div class="form-check form-check-inline"><input type="radio" name="reg_inter_contents_type" value="1" for="reg_inter_contents-or" id="reg_inter_contents_type-1" class="form-check-input"><label class="form-check-label" for="reg_inter_contents_type-1">or</label></div></div>                            </div>
+                        </div>
+                        <div class="row mb-3">
+                            <div>
+                                                            <label class="col-form-label" for="reg-com-name-1">Name of IRB</label>                                                        </div>
+                            <div>
+                                <input type="text" name="reg_com_name_1" id="reg-com-name1" class="form-control">                            </div>
+                            <div>
+                                <div class="mb-3 form-group radio" role="group" aria-labelledby="reg-com-name-type-group-label"><div class="form-check form-check-inline"><input type="radio" name="reg_com_name_type" value="0" for="reg_com_name-and" id="reg_com_name_type-0" class="form-check-input"><label class="form-check-label" for="reg_com_name_type-0">and</label></div><div class="form-check form-check-inline"><input type="radio" name="reg_com_name_type" value="1" for="reg_com_name-or" id="reg_com_name_type-1" class="form-check-input"><label class="form-check-label" for="reg_com_name_type-1">or</label></div></div>                            </div>
+                        </div>
+                    </fieldset>
+                    </div>
+                </div>
+                <div style="display:none;"><input type="hidden" name="_Token[fields]" autocomplete="off" value="4f87f09c65fed205aee13921941050349a4c7116%3A"><input type="hidden" name="_Token[unlocked]" autocomplete="off" value="button_type"></div></form>            </div>
+
+        </div>
+
+        <div id="area-list" class="col-sm-9 col-md-9">
+
+        <!-- 20230911 SEC 要件17 類義語一覧 add start -->
+                <!-- 20230911 SEC 要件17 類義語一覧 add end -->
+    
+                    <form method="post" accept-charset="utf-8" class="" name="form" role="form" action="/search?language=en&amp;searched=1&amp;page=1&amp;free=pasritamig+JNJ-78278343&amp;free_op=1">            <div class="card jr-card-default">
+                <div class="card-header py-3">
+                    <h3 class="panel-text">
+                                            Registration information
+                                        </h3>
+                </div>
+                <div class="card-body" style="height:485px; overflow:auto;">
+                    <table class="table table-sm table-search">
+                    <thead>
+                        <tr>
+                                                    <th scope="col" class="wid15" style="word-break: normal;">Trial ID</th>
+                            <th scope="col" class="wid30" style="word-break: normal;">Scientific Title</th>
+                            <th scope="col" class="wid15" style="width:13%; word-break: normal;" >Health Condition(s) or Problem(s) Studied</th>
+                            <th scope="col" style="width:10%; word-break: normal;" >Recruitment status</th>
+                            <th scope="col" class="text-center" style="width:12%; word-break: normal;" >Last modified on</th>
+                            <th scope="col" class="text-center" style="width:5%; word-break: normal;" >Details</th>
+                                                </tr>
+                    </thead>
+                    <tbody>
+                                            <tr>
+                            <td>
+                            jRCT2011260060</td>
+                            <td class="space">A Phase 3 Randomized Trial Comparing Ramantamig and Daratumumab (Ramantamig-D) Versus Daratumumab...</td>
+                            <td class="space">Multiple Myeloma</td>
+                            <td>Pending</td>
+                            <td class="text-center" >
+                            Nov. 18, 2026                            </td>
+                            <td class="text-end">
+                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod start -->
+                            <a href="#" class="btn btn-primary" onclick="document.post_6b084515ef087120313728.submit(); event.returnValue = false; return false;">View</a>                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod end -->
+                            </td>
+                        </tr>
+                                                                                            <tr>
+                            <td>
+                            jRCT2031260671</td>
+                            <td class="space">A Phase 3, Randomized, Open-label, Multicenter Trial of Amivantamab as Sequential Therapy followi...</td>
+                            <td class="space">Squamous Cell Carcinoma of Head and Neck</td>
+                            <td>Pending</td>
+                            <td class="text-center" >
+                            Nov. 12, 2026                            </td>
+                            <td class="text-end">
+                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod start -->
+                            <a href="#" class="btn btn-primary" onclick="document.post_6b084515ef164442516779.submit(); event.returnValue = false; return false;">View</a>                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod end -->
+                            </td>
+                        </tr>
+                                                                                            <tr>
+                            <td>
+                            jRCT2031260654</td>
+                            <td class="space">A Phase 3 Randomized, Double-blind, Placebo-controlled Study of JNJ-101556143, a Regulated Induce...</td>
+                            <td class="space">Prostatic Neoplasm</td>
+                            <td>Pending</td>
+                            <td class="text-center" >
+                            Nov. 06, 2026                            </td>
+                            <td class="text-end">
+                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod start -->
+                            <a href="#" class="btn btn-primary" onclick="document.post_6b084515ef1cd924426891.submit(); event.returnValue = false; return false;">View</a>                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod end -->
+                            </td>
+                        </tr>
+                                                                                            <tr>
+                            <td>
+                            jRCT2071260101</td>
+                            <td class="space">A Phase 3 Randomized Study Comparing Ramantamig Plus Daratumumab Versus Investigator&#039;s Choic...</td>
+                            <td class="space">Multiple Myeloma</td>
+                            <td>Pending</td>
+                            <td class="text-center" >
+                            Oct. 20, 2026                            </td>
+                            <td class="text-end">
+                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod start -->
+                            <a href="#" class="btn btn-primary" onclick="document.post_6b084515ef22a759799512.submit(); event.returnValue = false; return false;">View</a>                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod end -->
+                            </td>
+                        </tr>
+                                                                                            <tr>
+                            <td>
+                            jRCT2031260554</td>
+                            <td class="space">A Phase 2, Open-label, Multicenter, Single-arm Trial of JNJ-101556143, an Androgen Receptor-targe...</td>
+                            <td class="space">Prostatic Neoplasms</td>
+                            <td>Recruiting</td>
+                            <td class="text-center" >
+                            Nov. 12, 2026                            </td>
+                            <td class="text-end">
+                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod start -->
+                            <a href="#" class="btn btn-primary" onclick="document.post_6b084515ef282936793257.submit(); event.returnValue = false; return false;">View</a>                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod end -->
+                            </td>
+                        </tr>
+                                                                                            <tr>
+                            <td>
+                            jRCT2031260450</td>
+                            <td class="space">A Phase 2b, Multicenter, Randomized, Double-blind, Placebo-controlled, Dose ranging Trial to Eval...</td>
+                            <td class="space">Asthma</td>
+                            <td>Recruiting</td>
+                            <td class="text-center" >
+                            Nov. 18, 2026                            </td>
+                            <td class="text-end">
+                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod start -->
+                            <a href="#" class="btn btn-primary" onclick="document.post_6b084515ef2ea821003844.submit(); event.returnValue = false; return false;">View</a>                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod end -->
+                            </td>
+                        </tr>
+                                                                                            <tr>
+                            <td>
+                            jRCT2031260211</td>
+                            <td class="space">A Randomized, Double-blind, Multicenter, Placebo-controlled Study to Evaluate the Efficacy, Safet...</td>
+                            <td class="space">Depressive Disorder, Treatment-Resistant</td>
+                            <td>Pending</td>
+                            <td class="text-center" >
+                            June. 10, 2026                            </td>
+                            <td class="text-end">
+                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod start -->
+                            <a href="#" class="btn btn-primary" onclick="document.post_6b084515ef341792748721.submit(); event.returnValue = false; return false;">View</a>                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod end -->
+                            </td>
+                        </tr>
+                                                                                            <tr>
+                            <td>
+                            jRCT2041260049</td>
+                            <td class="space">A Phase 1 Study of JNJ-89402638 for Unresectable Metastatic Colorectal Cancer and Other Gastroint...</td>
+                            <td class="space">Colorectal Neoplasms, Gastrointestinal Neoplasms</td>
+                            <td>Pending</td>
+                            <td class="text-center" >
+                            Aug. 05, 2026                            </td>
+                            <td class="text-end">
+                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod start -->
+                            <a href="#" class="btn btn-primary" onclick="document.post_6b084515ef395107976433.submit(); event.returnValue = false; return false;">View</a>                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod end -->
+                            </td>
+                        </tr>
+                                                                                            <tr>
+                            <td>
+                            jRCT2071260024</td>
+                            <td class="space">A Phase 3, Randomized, Double-blind, and Active-controlled Multicenter Study to Evaluate the Effi...</td>
+                            <td class="space">Crohn Disease</td>
+                            <td>Recruiting</td>
+                            <td class="text-center" >
+                            Nov. 06, 2026                            </td>
+                            <td class="text-end">
+                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod start -->
+                            <a href="#" class="btn btn-primary" onclick="document.post_6b084515ef3e7520998355.submit(); event.returnValue = false; return false;">View</a>                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod end -->
+                            </td>
+                        </tr>
+                                                                                            <tr>
+                            <td>
+                            jRCT2031260126</td>
+                            <td class="space">A Phase 3 Randomized, Double-blind, and Active controlled, Multi-center Study to Evaluate the Eff...</td>
+                            <td class="space">Colitis, Ulcerative</td>
+                            <td>Recruiting</td>
+                            <td class="text-center" >
+                            Nov. 06, 2026                            </td>
+                            <td class="text-end">
+                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod start -->
+                            <a href="#" class="btn btn-primary" onclick="document.post_6b084515ef446150580990.submit(); event.returnValue = false; return false;">View</a>                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod end -->
+                            </td>
+                        </tr>
+                                                                                            <tr>
+                            <td>
+                            jRCT2031260129</td>
+                            <td class="space">A First-in-Human Study of the Safety, Pharmacokinetics, and Pharmacodynamics of JNJ-88549968, a T...</td>
+                            <td class="space">Neoplasm</td>
+                            <td>Recruiting</td>
+                            <td class="text-center" >
+                            Sept. 10, 2026                            </td>
+                            <td class="text-end">
+                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod start -->
+                            <a href="#" class="btn btn-primary" onclick="document.post_6b084515ef4a5718921152.submit(); event.returnValue = false; return false;">View</a>                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod end -->
+                            </td>
+                        </tr>
+                                                                                            <tr>
+                            <td>
+                            jRCT2011260002</td>
+                            <td class="space">A Phase 3 Randomized Study Comparing JNJ-79635322 Versus Teclistamab in Participants With Relapse...</td>
+                            <td class="space">Multiple Myeloma</td>
+                            <td>Recruiting</td>
+                            <td class="text-center" >
+                            Oct. 02, 2026                            </td>
+                            <td class="text-end">
+                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod start -->
+                            <a href="#" class="btn btn-primary" onclick="document.post_6b084515ef4f8263620992.submit(); event.returnValue = false; return false;">View</a>                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod end -->
+                            </td>
+                        </tr>
+                                                                                            <tr>
+                            <td>
+                            jRCT2031250823</td>
+                            <td class="space">A Phase 1 Study of JNJ-87189401 (PSMA-CD28 Bispecific Antibody) Combined with JNJ-78278343 (KLK2-...</td>
+                            <td class="space">Prostatic Neoplasms</td>
+                            <td>Recruiting</td>
+                            <td class="text-center" >
+                            Mar. 30, 2026                            </td>
+                            <td class="text-end">
+                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod start -->
+                            <a href="#" class="btn btn-primary" onclick="document.post_6b084515ef548059934335.submit(); event.returnValue = false; return false;">View</a>                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod end -->
+                            </td>
+                        </tr>
+                                                                                            <tr>
+                            <td>
+                            jRCT2031250789</td>
+                            <td class="space">A Phase 3, Randomized, Double-blind, Placebo-controlled, Multicenter Study of Nipocalimab in Adul...</td>
+                            <td class="space">Lupus Erythematosus, Systemic</td>
+                            <td>Recruiting</td>
+                            <td class="text-center" >
+                            Aug. 21, 2026                            </td>
+                            <td class="text-end">
+                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod start -->
+                            <a href="#" class="btn btn-primary" onclick="document.post_6b084515ef5a1465888456.submit(); event.returnValue = false; return false;">View</a>                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod end -->
+                            </td>
+                        </tr>
+                                                                                            <tr>
+                            <td>
+                            jRCT2031250731</td>
+                            <td class="space">A Phase 3 Randomized Study Comparing JNJ-79635322 and an Anti- BCMAxCD3 Bispecific Antibody in Pa...</td>
+                            <td class="space">Multiple Myeloma
+</td>
+                            <td>Recruiting</td>
+                            <td class="text-center" >
+                            Aug. 14, 2026                            </td>
+                            <td class="text-end">
+                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod start -->
+                            <a href="#" class="btn btn-primary" onclick="document.post_6b084515ef5f2682633018.submit(); event.returnValue = false; return false;">View</a>                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod end -->
+                            </td>
+                        </tr>
+                                                                                            <tr>
+                            <td>
+                            jRCT2031250716</td>
+                            <td class="space">A Study of JNJ-90301900 in Combination with Concurrent Chemoradiation Therapy in Participants wit...</td>
+                            <td class="space">Squamous Cell Carcinoma of Head and Neck</td>
+                            <td>Recruiting</td>
+                            <td class="text-center" >
+                            Aug. 31, 2026                            </td>
+                            <td class="text-end">
+                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod start -->
+                            <a href="#" class="btn btn-primary" onclick="document.post_6b084515ef643505456018.submit(); event.returnValue = false; return false;">View</a>                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod end -->
+                            </td>
+                        </tr>
+                                                                                            <tr>
+                            <td>
+                            jRCT2031250700</td>
+                            <td class="space">A Phase 2b, Multicenter, Randomized, Double-Blind, Placebo-Controlled, Dose-Ranging Study to Eval...</td>
+                            <td class="space">Arthritis, Psoriatic</td>
+                            <td>Recruiting</td>
+                            <td class="text-center" >
+                            July. 01, 2026                            </td>
+                            <td class="text-end">
+                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod start -->
+                            <a href="#" class="btn btn-primary" onclick="document.post_6b084515ef693487475751.submit(); event.returnValue = false; return false;">View</a>                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod end -->
+                            </td>
+                        </tr>
+                                                                                            <tr>
+                            <td>
+                            jRCT2031250701</td>
+                            <td class="space">A Phase 2, Open-label Study of JNJ-79635322 in Participants With Relapsed or Refractory Multiple ...</td>
+                            <td class="space">Multiple Myeloma</td>
+                            <td>Pending</td>
+                            <td class="text-center" >
+                            Feb. 02, 2026                            </td>
+                            <td class="text-end">
+                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod start -->
+                            <a href="#" class="btn btn-primary" onclick="document.post_6b084515ef6e3695491028.submit(); event.returnValue = false; return false;">View</a>                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod end -->
+                            </td>
+                        </tr>
+                                                                                            <tr>
+                            <td>
+                            jRCT2031250657</td>
+                            <td class="space">A Phase 2b, Multicenter, Randomized, Double-blind, Placebo-Controlled, Dose-Ranging Study to Eval...</td>
+                            <td class="space">Dermatitis, Atopic</td>
+                            <td>Not Recruiting</td>
+                            <td class="text-center" >
+                            June. 22, 2026                            </td>
+                            <td class="text-end">
+                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod start -->
+                            <a href="#" class="btn btn-primary" onclick="document.post_6b084515ef734235485305.submit(); event.returnValue = false; return false;">View</a>                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod end -->
+                            </td>
+                        </tr>
+                                                                                            <tr>
+                            <td>
+                            jRCT2031250582</td>
+                            <td class="space">A Phase 3 Randomized, Open-label Study of Pasritamig (JNJ-78278343), a T-cell-redirecting Agent T...</td>
+                            <td class="space">Prostatic Neoplasms, Castration-Resistant</td>
+                            <td>Recruiting</td>
+                            <td class="text-center" >
+                            Aug. 14, 2026                            </td>
+                            <td class="text-end">
+                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod start -->
+                            <a href="#" class="btn btn-primary" onclick="document.post_6b084515ef784953426220.submit(); event.returnValue = false; return false;">View</a>                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod end -->
+                            </td>
+                        </tr>
+                                                                                            <tr>
+                            <td>
+                            jRCT2011250045</td>
+                            <td class="space">A Phase 3, Randomized, Open-Label, Multicenter Study of Amivantamab in Addition to Carboplatin an...</td>
+                            <td class="space">Squamous Cell Carcinoma of Head and Neck</td>
+                            <td>Pending</td>
+                            <td class="text-center" >
+                            Nov. 25, 2025                            </td>
+                            <td class="text-end">
+                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod start -->
+                            <a href="#" class="btn btn-primary" onclick="document.post_6b084515ef7d5262506428.submit(); event.returnValue = false; return false;">View</a>                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod end -->
+                            </td>
+                        </tr>
+                                                                                            <tr>
+                            <td>
+                            jRCT2071250075</td>
+                            <td class="space">A Phase 2b/3 Randomized, Double-blind, Placebo-Controlled, Parallel Group, Multicenter Protocol t...</td>
+                            <td class="space">Crohn Disease</td>
+                            <td>Recruiting</td>
+                            <td class="text-center" >
+                            Mar. 27, 2026                            </td>
+                            <td class="text-end">
+                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod start -->
+                            <a href="#" class="btn btn-primary" onclick="document.post_6b084515ef824733647536.submit(); event.returnValue = false; return false;">View</a>                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod end -->
+                            </td>
+                        </tr>
+                                                                                            <tr>
+                            <td>
+                            jRCT2071250074</td>
+                            <td class="space">A Phase 3 Randomized, Double-blind, Placebo-Controlled, Parallel Group, Multicenter Protocol in A...</td>
+                            <td class="space">Colitis, Ulcerative</td>
+                            <td>Not Recruiting</td>
+                            <td class="text-center" >
+                            Oct. 23, 2026                            </td>
+                            <td class="text-end">
+                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod start -->
+                            <a href="#" class="btn btn-primary" onclick="document.post_6b084515ef874313873511.submit(); event.returnValue = false; return false;">View</a>                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod end -->
+                            </td>
+                        </tr>
+                                                                                            <tr>
+                            <td>
+                            jRCT2011250030</td>
+                            <td class="space">A Phase 3, Randomized, Open-label, Multicenter Study Evaluating the Efficacy and Safety of TAR-21...</td>
+                            <td class="space">Non-Muscle Invasive Bladder Neoplasms</td>
+                            <td>Recruiting</td>
+                            <td class="text-center" >
+                            Sept. 04, 2026                            </td>
+                            <td class="text-end">
+                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod start -->
+                            <a href="#" class="btn btn-primary" onclick="document.post_6b084515ef8ca074067715.submit(); event.returnValue = false; return false;">View</a>                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod end -->
+                            </td>
+                        </tr>
+                                                                                            <tr>
+                            <td>
+                            jRCT2031250341</td>
+                            <td class="space">A Phase 3 Randomized, Double-blind, Placebo-controlled Study of Pasritamig (JNJ-78278343), a T ce...</td>
+                            <td class="space">Metastatic Castration-resistant Prostatic Neoplasms</td>
+                            <td>Recruiting</td>
+                            <td class="text-center" >
+                            Sept. 14, 2026                            </td>
+                            <td class="text-end">
+                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod start -->
+                            <a href="#" class="btn btn-primary" onclick="document.post_6b084515ef91f252497115.submit(); event.returnValue = false; return false;">View</a>                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod end -->
+                            </td>
+                        </tr>
+                                                                                            <tr>
+                            <td>
+                            jRCT1050250104</td>
+                            <td class="space">Patient-Reported Outcomes for Symptom Control in Myasthenia Gravis from the Patient Perspective: ...</td>
+                            <td class="space">generalized Myasthenia Gravis</td>
+                            <td>Recruiting</td>
+                            <td class="text-center" >
+                            Jan. 19, 2026                            </td>
+                            <td class="text-end">
+                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod start -->
+                            <a href="#" class="btn btn-primary" onclick="document.post_6b084515ef970691885009.submit(); event.returnValue = false; return false;">View</a>                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod end -->
+                            </td>
+                        </tr>
+                                                                                            <tr>
+                            <td>
+                            jRCT2051250029</td>
+                            <td class="space">A Phase 3 Randomized, Double-Blind, Placebo-Controlled, Study of Bleximenib, Venetoclax and Azaci...</td>
+                            <td class="space">Leukemia,Myeloid,Acute
+</td>
+                            <td>Recruiting</td>
+                            <td class="text-center" >
+                            Oct. 02, 2026                            </td>
+                            <td class="text-end">
+                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod start -->
+                            <a href="#" class="btn btn-primary" onclick="document.post_6b084515ef9bf056161374.submit(); event.returnValue = false; return false;">View</a>                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod end -->
+                            </td>
+                        </tr>
+                                                                                            <tr>
+                            <td>
+                            jRCT2041250006</td>
+                            <td class="space">Phase 1/2 Study of Erdafitinib Intravesical Delivery System (TAR-210) in Participants With Non-Mu...</td>
+                            <td class="space">Non-Muscle-Invasive Bladder Cancer (NMIBC)
+Muscle-Invasive Bladder Cancer (MIBC)</td>
+                            <td>Not Recruiting</td>
+                            <td class="text-center" >
+                            June. 30, 2026                            </td>
+                            <td class="text-end">
+                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod start -->
+                            <a href="#" class="btn btn-primary" onclick="document.post_6b084515efa0f814899220.submit(); event.returnValue = false; return false;">View</a>                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod end -->
+                            </td>
+                        </tr>
+                                                                                            <tr>
+                            <td>
+                            jRCT2031250006</td>
+                            <td class="space">A Phase 1b/2, Open-label Study of Amivantamab Monotherapy and Amivantamab in Addition to Other Th...</td>
+                            <td class="space">Squamous Cell Carcinoma of Head and Neck</td>
+                            <td>Not Recruiting</td>
+                            <td class="text-center" >
+                            Mar. 09, 2026                            </td>
+                            <td class="text-end">
+                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod start -->
+                            <a href="#" class="btn btn-primary" onclick="document.post_6b084515efa5f638976634.submit(); event.returnValue = false; return false;">View</a>                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod end -->
+                            </td>
+                        </tr>
+                                                                                            <tr>
+                            <td>
+                            jRCT2031240728</td>
+                            <td class="space">A Phase 2b, Multicenter, Randomized, Double-blind, Placebo-and Active-controlled, Dose-ranging St...</td>
+                            <td class="space">Dermatitis, Atopic</td>
+                            <td>Complete</td>
+                            <td class="text-center" >
+                            June. 30, 2026                            </td>
+                            <td class="text-end">
+                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod start -->
+                            <a href="#" class="btn btn-primary" onclick="document.post_6b084515efaae713938779.submit(); event.returnValue = false; return false;">View</a>                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod end -->
+                            </td>
+                        </tr>
+                                                                                            <tr>
+                            <td>
+                            jRCT2041240191</td>
+                            <td class="space">An Open-Label, Rollover Platform Study for Continued Study Treatment and Ongoing Safety Monitoring</td>
+                            <td class="space">Leukemia, Myeloid, Acute
+Leukemia, Lymphocytic, Chronic, B-Cell
+Lymphoma, Non-Hodgkin</td>
+                            <td>Not Recruiting</td>
+                            <td class="text-center" >
+                            June. 30, 2025                            </td>
+                            <td class="text-end">
+                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod start -->
+                            <a href="#" class="btn btn-primary" onclick="document.post_6b084515efafd720779994.submit(); event.returnValue = false; return false;">View</a>                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod end -->
+                            </td>
+                        </tr>
+                                                                                            <tr>
+                            <td>
+                            jRCT2011240065</td>
+                            <td class="space">A Phase 3, Multicenter, Randomized, Double-blind, Placebo-controlled Study Evaluating the Efficac...</td>
+                            <td class="space">Arthritis, Psoriatic</td>
+                            <td>Not Recruiting</td>
+                            <td class="text-center" >
+                            Feb. 20, 2026                            </td>
+                            <td class="text-end">
+                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod start -->
+                            <a href="#" class="btn btn-primary" onclick="document.post_6b084515efb4c769272819.submit(); event.returnValue = false; return false;">View</a>                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod end -->
+                            </td>
+                        </tr>
+                                                                                            <tr>
+                            <td>
+                            jRCT2011240063</td>
+                            <td class="space">A Phase 3, Multicenter, Randomized, Double-blind, Placebo-controlled Study Evaluating the Efficac...</td>
+                            <td class="space">Arthritis, Psoriatic</td>
+                            <td>Not Recruiting</td>
+                            <td class="text-center" >
+                            Sept. 07, 2026                            </td>
+                            <td class="text-end">
+                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod start -->
+                            <a href="#" class="btn btn-primary" onclick="document.post_6b084515efb9b933845083.submit(); event.returnValue = false; return false;">View</a>                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod end -->
+                            </td>
+                        </tr>
+                                                                                            <tr>
+                            <td>
+                            jRCT2051240239</td>
+                            <td class="space">A Randomized, Open-label Phase 3 Study of Amivantamab + FOLFIRI Versus Cetuximab/Bevacizumab + FO...</td>
+                            <td class="space">Colorectal Neoplasms</td>
+                            <td>Recruiting</td>
+                            <td class="text-center" >
+                            May. 27, 2026                            </td>
+                            <td class="text-end">
+                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod start -->
+                            <a href="#" class="btn btn-primary" onclick="document.post_6b084515efbea058463069.submit(); event.returnValue = false; return false;">View</a>                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod end -->
+                            </td>
+                        </tr>
+                                                                                            <tr>
+                            <td>
+                            jRCT2031240484</td>
+                            <td class="space">A Phase 1 Study of JNJ-78278343, a T-Cell-Redirecting Agent Targeting Human Kallikrein 2 (KLK2), ...</td>
+                            <td class="space">Prostatic Neoplasms</td>
+                            <td>Not Recruiting</td>
+                            <td class="text-center" >
+                            Jan. 07, 2026                            </td>
+                            <td class="text-end">
+                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod start -->
+                            <a href="#" class="btn btn-primary" onclick="document.post_6b084515efc38955988452.submit(); event.returnValue = false; return false;">View</a>                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod end -->
+                            </td>
+                        </tr>
+                                                                                            <tr>
+                            <td>
+                            jRCT2031240455</td>
+                            <td class="space">A Randomized, Open-label Phase 3 Study of Amivantamab and mFOLFOX6 or FOLFIRI Versus Cetuximab an...</td>
+                            <td class="space">Colorectal Neoplasms</td>
+                            <td>Recruiting</td>
+                            <td class="text-center" >
+                            April. 16, 2026                            </td>
+                            <td class="text-end">
+                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod start -->
+                            <a href="#" class="btn btn-primary" onclick="document.post_6b084515efc88100929111.submit(); event.returnValue = false; return false;">View</a>                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod end -->
+                            </td>
+                        </tr>
+                                                                                            <tr>
+                            <td>
+                            jRCT2031240382</td>
+                            <td class="space">A Multicenter, Randomized, Placebo-Controlled, Double-Blind, Parallel-Group Study, to Assess Effi...</td>
+                            <td class="space">Alzheimer Disease</td>
+                            <td>Not Recruiting</td>
+                            <td class="text-center" >
+                            July. 06, 2026                            </td>
+                            <td class="text-end">
+                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod start -->
+                            <a href="#" class="btn btn-primary" onclick="document.post_6b084515efcd9723437346.submit(); event.returnValue = false; return false;">View</a>                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod end -->
+                            </td>
+                        </tr>
+                                                                                            <tr>
+                            <td>
+                            jRCT2031240254</td>
+                            <td class="space">A Phase 1, First-in-human Study of JNJ-80948543, a T-cell Redirecting Antibody, in Participants w...</td>
+                            <td class="space">Lymphoma, Non-Hodgkin
+Leukemia, Lymphocytic, Chronic, B-Cell</td>
+                            <td>Not Recruiting</td>
+                            <td class="text-center" >
+                            Mar. 25, 2026                            </td>
+                            <td class="text-end">
+                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod start -->
+                            <a href="#" class="btn btn-primary" onclick="document.post_6b084515efd28332622434.submit(); event.returnValue = false; return false;">View</a>                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod end -->
+                            </td>
+                        </tr>
+                                                                                            <tr>
+                            <td>
+                            jRCT2011240023</td>
+                            <td class="space">A Phase 1/2, First-in-Human Study of the Menin-KMT2A (MLL1) Inhibitor Bleximenib in Participants ...</td>
+                            <td class="space">Acute Leukemias
+Acute Myeloid Leukemia
+Acute Lymphoblastic Leukemia</td>
+                            <td>Not Recruiting</td>
+                            <td class="text-center" >
+                            Mar. 23, 2026                            </td>
+                            <td class="text-end">
+                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod start -->
+                            <a href="#" class="btn btn-primary" onclick="document.post_6b084515efd78495907613.submit(); event.returnValue = false; return false;">View</a>                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod end -->
+                            </td>
+                        </tr>
+                                                                                            <tr>
+                            <td>
+                            jRCT2031240200</td>
+                            <td class="space">A Phase 1, First-in-Human, Dose Escalation Study of JNJ-88998377 in Participants With Relapsed/Re...</td>
+                            <td class="space">Lymphoma, Non-Hodgkin
+Refractory B-Cell NHL
+Relapsed B-cell NHL
+</td>
+                            <td>Recruiting</td>
+                            <td class="text-center" >
+                            Oct. 17, 2025                            </td>
+                            <td class="text-end">
+                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod start -->
+                            <a href="#" class="btn btn-primary" onclick="document.post_6b084515efdc7574491712.submit(); event.returnValue = false; return false;">View</a>                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod end -->
+                            </td>
+                        </tr>
+                                                                                            <tr>
+                            <td>
+                            jRCT2051240071</td>
+                            <td class="space">Phase 1, First-in-Human, Dose Escalation Study of JNJ-79635322, a Trispecific Antibody, in Partic...</td>
+                            <td class="space">&quot;Relapsed or Refractory Multiple Myeloma
+Previously Treated Amyloid Light-chain (AL) Amyloi...</td>
+                            <td>Pending</td>
+                            <td class="text-center" >
+                            June. 21, 2024                            </td>
+                            <td class="text-end">
+                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod start -->
+                            <a href="#" class="btn btn-primary" onclick="document.post_6b084515efe17985140907.submit(); event.returnValue = false; return false;">View</a>                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod end -->
+                            </td>
+                        </tr>
+                                                                                            <tr>
+                            <td>
+                            jRCT2031240100</td>
+                            <td class="space">A Phase 3, Randomized Study Evaluating the Efficacy and Safety of TAR-210 Erdafitinib Intravesica...</td>
+                            <td class="space">Non-Muscle Invasive Bladder Cancer</td>
+                            <td>Recruiting</td>
+                            <td class="text-center" >
+                            Mar. 04, 2026                            </td>
+                            <td class="text-end">
+                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod start -->
+                            <a href="#" class="btn btn-primary" onclick="document.post_6b084515efe67509309046.submit(); event.returnValue = false; return false;">View</a>                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod end -->
+                            </td>
+                        </tr>
+                                                                                            <tr>
+                            <td>
+                            jRCT2011240009</td>
+                            <td class="space">A Phase 3, Randomized, Open-label, Multi-center Study Evaluating the Efficacy and Safety of TAR-2...</td>
+                            <td class="space">Non-Muscle Invasive Bladder Neoplasms</td>
+                            <td>Not Recruiting</td>
+                            <td class="text-center" >
+                            Nov. 06, 2025                            </td>
+                            <td class="text-end">
+                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod start -->
+                            <a href="#" class="btn btn-primary" onclick="document.post_6b084515efec6641237122.submit(); event.returnValue = false; return false;">View</a>                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod end -->
+                            </td>
+                        </tr>
+                                                                                            <tr>
+                            <td>
+                            jRCT2041240016</td>
+                            <td class="space">A Phase 3 Randomized, Placebo-Controlled, Double-Blind, Multicenter Study to Evaluate the Efficac...</td>
+                            <td class="space">Hemolytic Disease of the Fetus and Newborn</td>
+                            <td>Recruiting</td>
+                            <td class="text-center" >
+                            June. 22, 2026                            </td>
+                            <td class="text-end">
+                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod start -->
+                            <a href="#" class="btn btn-primary" onclick="document.post_6b084515eff19870459544.submit(); event.returnValue = false; return false;">View</a>                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod end -->
+                            </td>
+                        </tr>
+                                                                                            <tr>
+                            <td>
+                            jRCT2031240026</td>
+                            <td class="space"> A Phase 3 Randomized Study Comparing Talquetamab in Combination With Pomalidomide (Tal-P), Talqu...</td>
+                            <td class="space">Multiple Myeloma</td>
+                            <td>Not Recruiting</td>
+                            <td class="text-center" >
+                            Oct. 24, 2025                            </td>
+                            <td class="text-end">
+                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod start -->
+                            <a href="#" class="btn btn-primary" onclick="document.post_6b084515eff6b998461951.submit(); event.returnValue = false; return false;">View</a>                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod end -->
+                            </td>
+                        </tr>
+                                                                                            <tr>
+                            <td>
+                            jRCT2031230640</td>
+                            <td class="space">A Phase 1b/2 Dose Escalation and Expansion Study of the Combination of the Bispecific T Cell Redi...</td>
+                            <td class="space">Multiple Myeloma</td>
+                            <td>Not Recruiting</td>
+                            <td class="text-center" >
+                            Feb. 20, 2026                            </td>
+                            <td class="text-end">
+                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod start -->
+                            <a href="#" class="btn btn-primary" onclick="document.post_6b084515effbb573541324.submit(); event.returnValue = false; return false;">View</a>                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod end -->
+                            </td>
+                        </tr>
+                                                                                            <tr>
+                            <td>
+                            jRCT2031230594</td>
+                            <td class="space">A Phase 3 Multicenter, Randomized, Double-blind, Placebo-controlled and Deucravacitinib Active Co...</td>
+                            <td class="space">Plaque psoriasis
+</td>
+                            <td>Not Recruiting</td>
+                            <td class="text-center" >
+                            Feb. 27, 2025                            </td>
+                            <td class="text-end">
+                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod start -->
+                            <a href="#" class="btn btn-primary" onclick="document.post_6b084515f000a138314551.submit(); event.returnValue = false; return false;">View</a>                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod end -->
+                            </td>
+                        </tr>
+                                                                                            <tr>
+                            <td>
+                            jRCT2071230104</td>
+                            <td class="space">A Phase 3, Multicenter, Open-label Study to Evaluate the Efficacy and Safety of JNJ-77242113 for ...</td>
+                            <td class="space">Generalized Pustular Psoriasis
+Erythrodermic Psoriasis
+</td>
+                            <td>Not Recruiting</td>
+                            <td class="text-center" >
+                            Jan. 21, 2025                            </td>
+                            <td class="text-end">
+                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod start -->
+                            <a href="#" class="btn btn-primary" onclick="document.post_6b084515f005a296937089.submit(); event.returnValue = false; return false;">View</a>                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod end -->
+                            </td>
+                        </tr>
+                                                                                            <tr>
+                            <td>
+                            jRCT2031230434</td>
+                            <td class="space">A Phase 3 Multicenter, Randomized, Double-blind, Placebo-controlled Study to Evaluate the Efficac...</td>
+                            <td class="space">Plaque psoriasis
+</td>
+                            <td>Not Recruiting</td>
+                            <td class="text-center" >
+                            Feb. 14, 2025                            </td>
+                            <td class="text-end">
+                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod start -->
+                            <a href="#" class="btn btn-primary" onclick="document.post_6b084515f00a8200231691.submit(); event.returnValue = false; return false;">View</a>                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod end -->
+                            </td>
+                        </tr>
+                                                                                            <tr>
+                            <td>
+                            jRCT2041230093</td>
+                            <td class="space">A Phase 1/2 Study Evaluating the Safety and Efficacy of Amivantamab and Capmatinib Combination Th...</td>
+                            <td class="space">Carcinoma, Non-Small-Cell Lung</td>
+                            <td>Not Recruiting</td>
+                            <td class="text-center" >
+                            Jan. 24, 2025                            </td>
+                            <td class="text-end">
+                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod start -->
+                            <a href="#" class="btn btn-primary" onclick="document.post_6b084515f00f7817285773.submit(); event.returnValue = false; return false;">View</a>                            <!-- 20231003 SEC 要件08 トップ画面・検索画面のUI調整 mod end -->
+                            </td>
+                        </tr>
+                                                                                        </tbody>
+                    </table>
+                </div>
+                <div class="d-flex justify-content-center" style="height:70.5px;">
+                    <nav aria-label="Page navigation">
+                        <ul class="pagination">
+                            <li class="page-item active" aria-current="page"><a class="page-link" href="#">1</a></li><li class="page-item"><a class="page-link" href="/search?language=en&amp;searched=1&amp;free=pasritamig+JNJ-78278343&amp;free_op=1&amp;page=2&amp;sort=record_cert_date">2</a></li><li class="page-item"><a class="page-link" href="/search?language=en&amp;searched=1&amp;free=pasritamig+JNJ-78278343&amp;free_op=1&amp;page=3&amp;sort=record_cert_date">3</a></li>                        </ui>
+                    </nav>
+                </div>
+            </div>
+            <div style="display:none;"><input type="hidden" name="_Token[fields]" autocomplete="off" value="0e7ab38716154adc44ee4eae9368baef8daf5f8a%3A"><input type="hidden" name="_Token[unlocked]" autocomplete="off" value=""></div></form>            <form name="post_6b084515ef087120313728" style="display:none;" method="post" target="_blank" action="/en-latest-detail/jRCT2011260060"><input type="hidden" name="_method" value="POST"><input type="hidden" name="language" value="en"><div style="display:none;"><input type="hidden" name="_Token[fields]" autocomplete="off" value="eeb33f202b83437c2fcf6fd3e9623fdf756effdf%3Alanguage"><input type="hidden" name="_Token[unlocked]" autocomplete="off" value=""></div></form><form name="post_6b084515ef164442516779" style="display:none;" method="post" target="_blank" action="/en-latest-detail/jRCT2031260671"><input type="hidden" name="_method" value="POST"><input type="hidden" name="language" value="en"><div style="display:none;"><input type="hidden" name="_Token[fields]" autocomplete="off" value="33823408a9ecd5d4bedff3682e490c51f191ef1a%3Alanguage"><input type="hidden" name="_Token[unlocked]" autocomplete="off" value=""></div></form><form name="post_6b084515ef1cd924426891" style="display:none;" method="post" target="_blank" action="/en-latest-detail/jRCT2031260654"><input type="hidden" name="_method" value="POST"><input type="hidden" name="language" value="en"><div style="display:none;"><input type="hidden" name="_Token[fields]" autocomplete="off" value="9b9942e0ebe3db1199b65fbf0f719af010d47bb1%3Alanguage"><input type="hidden" name="_Token[unlocked]" autocomplete="off" value=""></div></form><form name="post_6b084515ef22a759799512" style="display:none;" method="post" target="_blank" action="/en-latest-detail/jRCT2071260101"><input type="hidden" name="_method" value="POST"><input type="hidden" name="language" value="en"><div style="display:none;"><input type="hidden" name="_Token[fields]" autocomplete="off" value="4db5da53b9cef9f1c19d4f655e2ee576759e3455%3Alanguage"><input type="hidden" name="_Token[unlocked]" autocomplete="off" value=""></div></form><form name="post_6b084515ef282936793257" style="display:none;" method="post" target="_blank" action="/en-latest-detail/jRCT2031260554"><input type="hidden" name="_method" value="POST"><input type="hidden" name="language" value="en"><div style="display:none;"><input type="hidden" name="_Token[fields]" autocomplete="off" value="ce742ad07b4c9b2c473dd6a6de51599fba5022fd%3Alanguage"><input type="hidden" name="_Token[unlocked]" autocomplete="off" value=""></div></form><form name="post_6b084515ef2ea821003844" style="display:none;" method="post" target="_blank" action="/en-latest-detail/jRCT2031260450"><input type="hidden" name="_method" value="POST"><input type="hidden" name="language" value="en"><div style="display:none;"><input type="hidden" name="_Token[fields]" autocomplete="off" value="12f122cedae2a3005f4c492ff5335aa8607ace63%3Alanguage"><input type="hidden" name="_Token[unlocked]" autocomplete="off" value=""></div></form><form name="post_6b084515ef341792748721" style="display:none;" method="post" target="_blank" action="/en-latest-detail/jRCT2031260211"><input type="hidden" name="_method" value="POST"><input type="hidden" name="language" value="en"><div style="display:none;"><input type="hidden" name="_Token[fields]" autocomplete="off" value="033b88c45778b0cfc57ab06fd5fdb092d4145543%3Alanguage"><input type="hidden" name="_Token[unlocked]" autocomplete="off" value=""></div></form><form name="post_6b084515ef395107976433" style="display:none;" method="post" target="_blank" action="/en-latest-detail/jRCT2041260049"><input type="hidden" name="_method" value="POST"><input type="hidden" name="language" value="en"><div style="display:none;"><input type="hidden" name="_Token[fields]" autocomplete="off" value="a680abaf1b01bf1a3ae542ce5ba390320bbc65ed%3Alanguage"><input type="hidden" name="_Token[unlocked]" autocomplete="off" value=""></div></form><form name="post_6b084515ef3e7520998355" style="display:none;" method="post" target="_blank" action="/en-latest-detail/jRCT2071260024"><input type="hidden" name="_method" value="POST"><input type="hidden" name="language" value="en"><div style="display:none;"><input type="hidden" name="_Token[fields]" autocomplete="off" value="9f84559dbfc049ac3e4228137944b53fbd1c814e%3Alanguage"><input type="hidden" name="_Token[unlocked]" autocomplete="off" value=""></div></form><form name="post_6b084515ef446150580990" style="display:none;" method="post" target="_blank" action="/en-latest-detail/jRCT2031260126"><input type="hidden" name="_method" value="POST"><input type="hidden" name="language" value="en"><div style="display:none;"><input type="hidden" name="_Token[fields]" autocomplete="off" value="ec67e2c11e1b6bb38ac96dd56cc669a5104d7794%3Alanguage"><input type="hidden" name="_Token[unlocked]" autocomplete="off" value=""></div></form><form name="post_6b084515ef4a5718921152" style="display:none;" method="post" target="_blank" action="/en-latest-detail/jRCT2031260129"><input type="hidden" name="_method" value="POST"><input type="hidden" name="language" value="en"><div style="display:none;"><input type="hidden" name="_Token[fields]" autocomplete="off" value="0890a2da23b6cecb97a76e1de68cf5fde1d23fff%3Alanguage"><input type="hidden" name="_Token[unlocked]" autocomplete="off" value=""></div></form><form name="post_6b084515ef4f8263620992" style="display:none;" method="post" target="_blank" action="/en-latest-detail/jRCT2011260002"><input type="hidden" name="_method" value="POST"><input type="hidden" name="language" value="en"><div style="display:none;"><input type="hidden" name="_Token[fields]" autocomplete="off" value="8000277f9e3df6304c7db5ffdae2e09d497eb5ef%3Alanguage"><input type="hidden" name="_Token[unlocked]" autocomplete="off" value=""></div></form><form name="post_6b084515ef548059934335" style="display:none;" method="post" target="_blank" action="/en-latest-detail/jRCT2031250823"><input type="hidden" name="_method" value="POST"><input type="hidden" name="language" value="en"><div style="display:none;"><input type="hidden" name="_Token[fields]" autocomplete="off" value="8637ba7397b679c0490cbe67f1dfec950996e9df%3Alanguage"><input type="hidden" name="_Token[unlocked]" autocomplete="off" value=""></div></form><form name="post_6b084515ef5a1465888456" style="display:none;" method="post" target="_blank" action="/en-latest-detail/jRCT2031250789"><input type="hidden" name="_method" value="POST"><input type="hidden" name="language" value="en"><div style="display:none;"><input type="hidden" name="_Token[fields]" autocomplete="off" value="9021ad56feccdf5853901d2d0a18363b5ea49f30%3Alanguage"><input type="hidden" name="_Token[unlocked]" autocomplete="off" value=""></div></form><form name="post_6b084515ef5f2682633018" style="display:none;" method="post" target="_blank" action="/en-latest-detail/jRCT2031250731"><input type="hidden" name="_method" value="POST"><input type="hidden" name="language" value="en"><div style="display:none;"><input type="hidden" name="_Token[fields]" autocomplete="off" value="abad9dd791d6fcc97c2cc28c3cb8069d30a14181%3Alanguage"><input type="hidden" name="_Token[unlocked]" autocomplete="off" value=""></div></form><form name="post_6b084515ef643505456018" style="display:none;" method="post" target="_blank" action="/en-latest-detail/jRCT2031250716"><input type="hidden" name="_method" value="POST"><input type="hidden" name="language" value="en"><div style="display:none;"><input type="hidden" name="_Token[fields]" autocomplete="off" value="4b3bc23bc5e8da0a0e4cac231f9c61ecbf9405f7%3Alanguage"><input type="hidden" name="_Token[unlocked]" autocomplete="off" value=""></div></form><form name="post_6b084515ef693487475751" style="display:none;" method="post" target="_blank" action="/en-latest-detail/jRCT2031250700"><input type="hidden" name="_method" value="POST"><input type="hidden" name="language" value="en"><div style="display:none;"><input type="hidden" name="_Token[fields]" autocomplete="off" value="ded8ba1efcbccd58b629b7e0def669df0278a213%3Alanguage"><input type="hidden" name="_Token[unlocked]" autocomplete="off" value=""></div></form><form name="post_6b084515ef6e3695491028" style="display:none;" method="post" target="_blank" action="/en-latest-detail/jRCT2031250701"><input type="hidden" name="_method" value="POST"><input type="hidden" name="language" value="en"><div style="display:none;"><input type="hidden" name="_Token[fields]" autocomplete="off" value="bad17c23f71e2155608980454e06e9b946e7e64e%3Alanguage"><input type="hidden" name="_Token[unlocked]" autocomplete="off" value=""></div></form><form name="post_6b084515ef734235485305" style="display:none;" method="post" target="_blank" action="/en-latest-detail/jRCT2031250657"><input type="hidden" name="_method" value="POST"><input type="hidden" name="language" value="en"><div style="display:none;"><input type="hidden" name="_Token[fields]" autocomplete="off" value="8712a35d0733fb6791abd35d0b11ed0e9c17681e%3Alanguage"><input type="hidden" name="_Token[unlocked]" autocomplete="off" value=""></div></form><form name="post_6b084515ef784953426220" style="display:none;" method="post" target="_blank" action="/en-latest-detail/jRCT2031250582"><input type="hidden" name="_method" value="POST"><input type="hidden" name="language" value="en"><div style="display:none;"><input type="hidden" name="_Token[fields]" autocomplete="off" value="dedbd6c7aefbcb41433143d5752a57948fc124b0%3Alanguage"><input type="hidden" name="_Token[unlocked]" autocomplete="off" value=""></div></form><form name="post_6b084515ef7d5262506428" style="display:none;" method="post" target="_blank" action="/en-latest-detail/jRCT2011250045"><input type="hidden" name="_method" value="POST"><input type="hidden" name="language" value="en"><div style="display:none;"><input type="hidden" name="_Token[fields]" autocomplete="off" value="68486f16ea2eedbb44092897ebeacb35fcee3325%3Alanguage"><input type="hidden" name="_Token[unlocked]" autocomplete="off" value=""></div></form><form name="post_6b084515ef824733647536" style="display:none;" method="post" target="_blank" action="/en-latest-detail/jRCT2071250075"><input type="hidden" name="_method" value="POST"><input type="hidden" name="language" value="en"><div style="display:none;"><input type="hidden" name="_Token[fields]" autocomplete="off" value="d6a602a7d7a261eaaf74f2bcfbba704829d09a6a%3Alanguage"><input type="hidden" name="_Token[unlocked]" autocomplete="off" value=""></div></form><form name="post_6b084515ef874313873511" style="display:none;" method="post" target="_blank" action="/en-latest-detail/jRCT2071250074"><input type="hidden" name="_method" value="POST"><input type="hidden" name="language" value="en"><div style="display:none;"><input type="hidden" name="_Token[fields]" autocomplete="off" value="fecbe73499859324967fdfd46e28b60165eba585%3Alanguage"><input type="hidden" name="_Token[unlocked]" autocomplete="off" value=""></div></form><form name="post_6b084515ef8ca074067715" style="display:none;" method="post" target="_blank" action="/en-latest-detail/jRCT2011250030"><input type="hidden" name="_method" value="POST"><input type="hidden" name="language" value="en"><div style="display:none;"><input type="hidden" name="_Token[fields]" autocomplete="off" value="6adef6eb34ee0ba239c08395bed2cbef07e02c7c%3Alanguage"><input type="hidden" name="_Token[unlocked]" autocomplete="off" value=""></div></form><form name="post_6b084515ef91f252497115" style="display:none;" method="post" target="_blank" action="/en-latest-detail/jRCT2031250341"><input type="hidden" name="_method" value="POST"><input type="hidden" name="language" value="en"><div style="display:none;"><input type="hidden" name="_Token[fields]" autocomplete="off" value="0919607f00455cc9ad0bd8c8058e50544169b0b4%3Alanguage"><input type="hidden" name="_Token[unlocked]" autocomplete="off" value=""></div></form><form name="post_6b084515ef970691885009" style="display:none;" method="post" target="_blank" action="/en-latest-detail/jRCT1050250104"><input type="hidden" name="_method" value="POST"><input type="hidden" name="language" value="en"><div style="display:none;"><input type="hidden" name="_Token[fields]" autocomplete="off" value="77832f2be7d4d4f762c2cada1d07d8889df92a9e%3Alanguage"><input type="hidden" name="_Token[unlocked]" autocomplete="off" value=""></div></form><form name="post_6b084515ef9bf056161374" style="display:none;" method="post" target="_blank" action="/en-latest-detail/jRCT2051250029"><input type="hidden" name="_method" value="POST"><input type="hidden" name="language" value="en"><div style="display:none;"><input type="hidden" name="_Token[fields]" autocomplete="off" value="634426599b4c0629cceb5b2b6e180b61d7256fb1%3Alanguage"><input type="hidden" name="_Token[unlocked]" autocomplete="off" value=""></div></form><form name="post_6b084515efa0f814899220" style="display:none;" method="post" target="_blank" action="/en-latest-detail/jRCT2041250006"><input type="hidden" name="_method" value="POST"><input type="hidden" name="language" value="en"><div style="display:none;"><input type="hidden" name="_Token[fields]" autocomplete="off" value="ca8df9efa6eaa7fe9b85abae21ff7a7ac0521ee1%3Alanguage"><input type="hidden" name="_Token[unlocked]" autocomplete="off" value=""></div></form><form name="post_6b084515efa5f638976634" style="display:none;" method="post" target="_blank" action="/en-latest-detail/jRCT2031250006"><input type="hidden" name="_method" value="POST"><input type="hidden" name="language" value="en"><div style="display:none;"><input type="hidden" name="_Token[fields]" autocomplete="off" value="635ac72b8ff77e732ac13cf6ab5f08f07530ebb0%3Alanguage"><input type="hidden" name="_Token[unlocked]" autocomplete="off" value=""></div></form><form name="post_6b084515efaae713938779" style="display:none;" method="post" target="_blank" action="/en-latest-detail/jRCT2031240728"><input type="hidden" name="_method" value="POST"><input type="hidden" name="language" value="en"><div style="display:none;"><input type="hidden" name="_Token[fields]" autocomplete="off" value="4eaceb9826499502da9d6e1e51810264df33eb75%3Alanguage"><input type="hidden" name="_Token[unlocked]" autocomplete="off" value=""></div></form><form name="post_6b084515efafd720779994" style="display:none;" method="post" target="_blank" action="/en-latest-detail/jRCT2041240191"><input type="hidden" name="_method" value="POST"><input type="hidden" name="language" value="en"><div style="display:none;"><input type="hidden" name="_Token[fields]" autocomplete="off" value="cdb0d352178152958d782f9d691c9d4282fddf7e%3Alanguage"><input type="hidden" name="_Token[unlocked]" autocomplete="off" value=""></div></form><form name="post_6b084515efb4c769272819" style="display:none;" method="post" target="_blank" action="/en-latest-detail/jRCT2011240065"><input type="hidden" name="_method" value="POST"><input type="hidden" name="language" value="en"><div style="display:none;"><input type="hidden" name="_Token[fields]" autocomplete="off" value="ec3e8a515e91d681405732aec54e7d310ff8801e%3Alanguage"><input type="hidden" name="_Token[unlocked]" autocomplete="off" value=""></div></form><form name="post_6b084515efb9b933845083" style="display:none;" method="post" target="_blank" action="/en-latest-detail/jRCT2011240063"><input type="hidden" name="_method" value="POST"><input type="hidden" name="language" value="en"><div style="display:none;"><input type="hidden" name="_Token[fields]" autocomplete="off" value="9a9afee48a655eea56ca3a43f0dd0f1d0e0a9112%3Alanguage"><input type="hidden" name="_Token[unlocked]" autocomplete="off" value=""></div></form><form name="post_6b084515efbea058463069" style="display:none;" method="post" target="_blank" action="/en-latest-detail/jRCT2051240239"><input type="hidden" name="_method" value="POST"><input type="hidden" name="language" value="en"><div style="display:none;"><input type="hidden" name="_Token[fields]" autocomplete="off" value="7804da8aa34618b8d7521bc61d469614b6685ecc%3Alanguage"><input type="hidden" name="_Token[unlocked]" autocomplete="off" value=""></div></form><form name="post_6b084515efc38955988452" style="display:none;" method="post" target="_blank" action="/en-latest-detail/jRCT2031240484"><input type="hidden" name="_method" value="POST"><input type="hidden" name="language" value="en"><div style="display:none;"><input type="hidden" name="_Token[fields]" autocomplete="off" value="4be0973e65c266c72fa4e616ecff48a348cf32d6%3Alanguage"><input type="hidden" name="_Token[unlocked]" autocomplete="off" value=""></div></form><form name="post_6b084515efc88100929111" style="display:none;" method="post" target="_blank" action="/en-latest-detail/jRCT2031240455"><input type="hidden" name="_method" value="POST"><input type="hidden" name="language" value="en"><div style="display:none;"><input type="hidden" name="_Token[fields]" autocomplete="off" value="8d7fb0c80b06c48c2018d30290d11eded89da607%3Alanguage"><input type="hidden" name="_Token[unlocked]" autocomplete="off" value=""></div></form><form name="post_6b084515efcd9723437346" style="display:none;" method="post" target="_blank" action="/en-latest-detail/jRCT2031240382"><input type="hidden" name="_method" value="POST"><input type="hidden" name="language" value="en"><div style="display:none;"><input type="hidden" name="_Token[fields]" autocomplete="off" value="8d5377012c707e040e6828112342ccf3b75491c8%3Alanguage"><input type="hidden" name="_Token[unlocked]" autocomplete="off" value=""></div></form><form name="post_6b084515efd28332622434" style="display:none;" method="post" target="_blank" action="/en-latest-detail/jRCT2031240254"><input type="hidden" name="_method" value="POST"><input type="hidden" name="language" value="en"><div style="display:none;"><input type="hidden" name="_Token[fields]" autocomplete="off" value="1b23bde5c0ccf3bccc5bc222bc12f7656fb43e06%3Alanguage"><input type="hidden" name="_Token[unlocked]" autocomplete="off" value=""></div></form><form name="post_6b084515efd78495907613" style="display:none;" method="post" target="_blank" action="/en-latest-detail/jRCT2011240023"><input type="hidden" name="_method" value="POST"><input type="hidden" name="language" value="en"><div style="display:none;"><input type="hidden" name="_Token[fields]" autocomplete="off" value="66d5cab7a262e6125b137aec58b3792fdd19d1b6%3Alanguage"><input type="hidden" name="_Token[unlocked]" autocomplete="off" value=""></div></form><form name="post_6b084515efdc7574491712" style="display:none;" method="post" target="_blank" action="/en-latest-detail/jRCT2031240200"><input type="hidden" name="_method" value="POST"><input type="hidden" name="language" value="en"><div style="display:none;"><input type="hidden" name="_Token[fields]" autocomplete="off" value="f26905348fa14a18bdcf88874f127fc1847d6edf%3Alanguage"><input type="hidden" name="_Token[unlocked]" autocomplete="off" value=""></div></form><form name="post_6b084515efe17985140907" style="display:none;" method="post" target="_blank" action="/en-latest-detail/jRCT2051240071"><input type="hidden" name="_method" value="POST"><input type="hidden" name="language" value="en"><div style="display:none;"><input type="hidden" name="_Token[fields]" autocomplete="off" value="55a66239673bdd4e8e23cc4d50c7ef0475e3cff1%3Alanguage"><input type="hidden" name="_Token[unlocked]" autocomplete="off" value=""></div></form><form name="post_6b084515efe67509309046" style="display:none;" method="post" target="_blank" action="/en-latest-detail/jRCT2031240100"><input type="hidden" name="_method" value="POST"><input type="hidden" name="language" value="en"><div style="display:none;"><input type="hidden" name="_Token[fields]" autocomplete="off" value="114be6bc8fb2a41c1e59369a45ff5c6549869f53%3Alanguage"><input type="hidden" name="_Token[unlocked]" autocomplete="off" value=""></div></form><form name="post_6b084515efec6641237122" style="display:none;" method="post" target="_blank" action="/en-latest-detail/jRCT2011240009"><input type="hidden" name="_method" value="POST"><input type="hidden" name="language" value="en"><div style="display:none;"><input type="hidden" name="_Token[fields]" autocomplete="off" value="02c97f4de12fcd16d143d8c427c249ba5fa45e3c%3Alanguage"><input type="hidden" name="_Token[unlocked]" autocomplete="off" value=""></div></form><form name="post_6b084515eff19870459544" style="display:none;" method="post" target="_blank" action="/en-latest-detail/jRCT2041240016"><input type="hidden" name="_method" value="POST"><input type="hidden" name="language" value="en"><div style="display:none;"><input type="hidden" name="_Token[fields]" autocomplete="off" value="7d9f5394045f02ab0ad93b25232073989d0eefe2%3Alanguage"><input type="hidden" name="_Token[unlocked]" autocomplete="off" value=""></div></form><form name="post_6b084515eff6b998461951" style="display:none;" method="post" target="_blank" action="/en-latest-detail/jRCT2031240026"><input type="hidden" name="_method" value="POST"><input type="hidden" name="language" value="en"><div style="display:none;"><input type="hidden" name="_Token[fields]" autocomplete="off" value="69b97378b6b8afd1a64daaaf1b52ac3c80b55b25%3Alanguage"><input type="hidden" name="_Token[unlocked]" autocomplete="off" value=""></div></form><form name="post_6b084515effbb573541324" style="display:none;" method="post" target="_blank" action="/en-latest-detail/jRCT2031230640"><input type="hidden" name="_method" value="POST"><input type="hidden" name="language" value="en"><div style="display:none;"><input type="hidden" name="_Token[fields]" autocomplete="off" value="be0d1c840ff15ae0cf4f1fc2da1477b5a84e98e5%3Alanguage"><input type="hidden" name="_Token[unlocked]" autocomplete="off" value=""></div></form><form name="post_6b084515f000a138314551" style="display:none;" method="post" target="_blank" action="/en-latest-detail/jRCT2031230594"><input type="hidden" name="_method" value="POST"><input type="hidden" name="language" value="en"><div style="display:none;"><input type="hidden" name="_Token[fields]" autocomplete="off" value="3e777849c41599bf664bc5cb7d046031db3192f2%3Alanguage"><input type="hidden" name="_Token[unlocked]" autocomplete="off" value=""></div></form><form name="post_6b084515f005a296937089" style="display:none;" method="post" target="_blank" action="/en-latest-detail/jRCT2071230104"><input type="hidden" name="_method" value="POST"><input type="hidden" name="language" value="en"><div style="display:none;"><input type="hidden" name="_Token[fields]" autocomplete="off" value="3fe442ee83ad9d9a8413d794597a70dc964992d5%3Alanguage"><input type="hidden" name="_Token[unlocked]" autocomplete="off" value=""></div></form><form name="post_6b084515f00a8200231691" style="display:none;" method="post" target="_blank" action="/en-latest-detail/jRCT2031230434"><input type="hidden" name="_method" value="POST"><input type="hidden" name="language" value="en"><div style="display:none;"><input type="hidden" name="_Token[fields]" autocomplete="off" value="33ede1aee7c19a915f97ed839820297bf599a7fa%3Alanguage"><input type="hidden" name="_Token[unlocked]" autocomplete="off" value=""></div></form><form name="post_6b084515f00f7817285773" style="display:none;" method="post" target="_blank" action="/en-latest-detail/jRCT2041230093"><input type="hidden" name="_method" value="POST"><input type="hidden" name="language" value="en"><div style="display:none;"><input type="hidden" name="_Token[fields]" autocomplete="off" value="4aefe98a42f9c525b92ed538aafd3c87d44a0491%3Alanguage"><input type="hidden" name="_Token[unlocked]" autocomplete="off" value=""></div></form>        
+        </div>
+    </div>
+
+<!-- 20230815 SEC 要件03 検索機能追加 mod end -->
+
+
+<!-- 20230815 SEC 要件03 検索機能追加 add start -->
+<!-- 20230815 SEC 要件03 検索機能追加 add end -->
+<!-- 20230830 SEC 要件16 研究検索結果CSVダウンロード add start -->
+<!-- 20230830 SEC 要件16 研究検索結果CSVダウンロード add end -->
+
+        <!-- ページトップへ -->
+        <button class="btn btn-info" id="page-top">画面トップへ</button>
+
+        <!-- フッター -->
+        <footer class="page-footer">
+                                    <p class="text-center margin-top10">For inqueries here<img alt="システム問い合わせ" src="/img/mail.png" title="システム問い合わせ" width="181" height="25" border="0">
+            <!--20250709 NPS スポット対応「利用規約」の追加 mod start-->
+            <br>Click <strong><a href="/agreement">here</a></strong> for the agreement (only Japanese)
+            <!--20250709 NPS スポット対応「利用規約」の追加 mod end-->
+            <br>Click <strong><a href="/privacy-policy">here </a></strong> for the privacy policy (only Japanese)
+                            <p id="copyright">Copyright　&copy; Ministry of Health, Labour and Welfare, All Rights reserved.</p>
+        </footer>
+    </div>
+
+    <!--[if lt IE 9]>
+         <script src="/js/html5shiv.min.js"></script>
+         <script src="/js/respond.min.js"></script>
+    <![endif]-->
+    <!-- 20230830 SEC 要件16 研究検索結果CSVダウンロード mod start -->
+    
+	<script src="/bootstrap/js/bootstrap.min.js?1709638640"></script>
+	<script src="/js/jquery-1.12.4.min.js?1772782738"></script>
+	<script src="/js/jquery-migrate-1.4.1.min.js?1772782738"></script>
+	<script src="/js/common.js?1772782738"></script>
+	<script src="/js/jquery.selection.js?1772782738"></script>
+	<script src="/js/ejs-h5mod.js?1772782738"></script>
+	<script src="/js/h5.js?1772782738"></script>
+    <!-- 20230830 SEC 要件16 研究検索結果CSVダウンロード mod end -->
+
+    <script>$('input[type=radio]').each(function(){
+    var name = $(this).attr('name');
+    if($('input[name=' + name+ ']:checked').val() == null){
+        $('[name=' + name+ '][value="0"]').prop('checked', true);
+    }
+});
+</script><script>$(function() {
+
+    // 検索条件開閉ボタン押下時
+    $("#btn-toggle-02").click(function() {
+        if ($("#area-list").hasClass("col-sm-9 col-md-9")) {
+            $("#area-filter-v2").toggle("fast", 
+              function() {
+                $("#area-list").toggleClass("col-sm-9 col-md-9");
+                $("#area-list").toggleClass("col-sm-12 col-md-12");
+              }
+            );
+        } else {
+            $("#area-list").toggleClass("col-sm-12 col-md-12");
+            $("#area-list").toggleClass("col-sm-9 col-md-9");
+            $("#area-filter-v2").toggle("fast");
+        }
+
+            if ($(this).text() == 'Close search filter') {
+            $(this).text('Open search filter');
+        } else {
+            $(this).text('Close search filter');
+        }
+        });
+
+    <!-- 20230911 SEC 要件17 類義語一覧 add start -->
+    // 類義語一覧開閉
+    $("#btn-toggle-synonym").click(function() {
+        $(this).toggleClass("fa-chevron-down");
+        $(this).toggleClass("fa-chevron-up");
+
+        var labelObj = $("#toggle-synonym-label");
+            if (labelObj.text() == 'Hide synonym') {
+            labelObj.text('Open synonym');
+        } else {
+            labelObj.text('Hide synonym');
+        }
+        });
+    <!-- 20230911 SEC 要件17 類義語一覧 add end -->
+
+    <!-- 20230830 SEC 要件16 研究検索結果CSVダウンロード add start -->
+    // ダウンロードボタン押下時（ダウンロードダイアログ表示）
+    $("#btn-download-dialog").click(function() {
+        // ダウンロードダイアログの初期化
+        $("#download-count-0").prop('checked', true);
+        ctlDisabled($("#count_start"), true, true);
+        ctlDisabled($("#count_end"), true, true);
+        $("#terms_consent").prop('checked', false);
+        ctlDisabled($("#terms_consent"), true, false);
+        ctlDisabled($("#btn-download"), true, false);
+    });
+
+    // 件数範囲押下時
+    $('input[name="download-count"]').click(function() {
+        if ($(this).val() == '0') {
+            // 全件の場合
+            ctlDisabled($("#count_start"), true, true);
+            ctlDisabled($("#count_end"), true, true);
+        } else {
+            // 範囲指定の場合
+            ctlDisabled($("#count_start"), false, false);
+            ctlDisabled($("#count_end"), false, false);
+        }
+    });
+
+    // 利用規約押下時
+    $("#download-terms").click(function() {
+        // 利用規約の確認を活性化
+        ctlDisabled($("#terms_consent"), false, false);
+    });
+
+    // 利用規約確認押下時
+    $("#terms_consent").click(function() {
+        if (document.getElementById('terms_consent').checked) {
+            // チェックONの場合
+            ctlDisabled($("#btn-download"), false, false);
+        } else {
+           // チェックOFFの場合
+            ctlDisabled($("#btn-download"), true, false);
+        }
+    });
+
+    // ダウンロードボタン押下時
+    $("#btn-download").click(function() {
+        // 入力チェック
+        if (!checkInput()) {
+            return false;
+        }
+
+        // ダウンロードダイアログを閉じる
+        $('#modal-download').modal('toggle');
+
+        // 入力値の設定
+        $("#in_download-count").val($("input[type=radio][name=download-count]:checked").val());
+        $("#in_count_start").val($("#count_start").val());
+        $("#in_count_end").val($("#count_end").val());
+
+        // インジケータ処理
+        $("#btn-indicator").click();
+
+        return true;
+    });
+
+    // インジケータ表示範囲を管理するコントローラ
+    var indicatorController = {
+        __name: 'indicatorAllController',
+
+        // インジケータ表示ボタン押下イベント
+        '#btn-indicator click': function() {
+
+            // インジケータ表示
+            var indicator = this.indicator({
+                message: '処理中...',
+                target : document.body
+            }).show();
+
+            deleteCookie();
+
+            // ダウンロード実行
+            document.execDownload.submit();
+
+            // ダウンロード処理が終了したら、インジケータ除去
+            var onComplete = function() {
+                if (getCookieValue() == 'complete') {
+                    deleteCookie();
+                    // インジケータ除去
+                    indicator.hide();
+                } else {
+                    setTimeout(onComplete, 1000);
+                }
+            }
+            onComplete();
+        }
+    };
+
+    // div範囲とコントローラの紐づけ
+    h5.core.controller('#indicator-target', indicatorController);
+    <!-- 20230830 SEC 要件16 研究検索結果CSVダウンロード add end -->
+
+});
+</script><script>
+// 入力チェック
+function checkInput() {
+    var downloadCount = $("input[type=radio][name=download-count]:checked").val();
+    var countStart = $("#count_start").val();
+    var countEnd = $("#count_end").val();
+    var csvDownloadLimit = ;
+    var message_01040 =  $("#message_01040").val();
+    var message_01041 =  $("#message_01041").val();
+    var message_01042 =  $("#message_01042").val();
+    var message_01043 =  $("#message_01043").val();
+<!-- 20231031 SEC 要件16 研究検索結果CSVダウンロード(英語文言修正) add start -->
+    var message_01044 =  $("#message_01044").val();
+    var message_01045 =  $("#message_01045").val();
+    var message_01046 =  $("#message_01046").val();
+    var message_01047 =  $("#message_01047").val();
+<!-- 20231031 SEC 要件16 研究検索結果CSVダウンロード(英語文言修正) add end -->
+
+    if (downloadCount == '0') {
+        // 全件の場合
+        return true;
+    }
+
+<!-- 20231031 SEC 要件16 研究検索結果CSVダウンロード(英語文言修正) add start -->
+        if (countStart == '') {
+        alert(message_01046.replace('%s', '範囲指定開始件数'));
+        return false;
+    }
+
+    if (countEnd == '') {
+        alert(message_01046.replace('%s', '範囲指定終了件数'));
+        return false;
+    }
+
+    countStart = Number(countStart);
+    countEnd = Number(countEnd);
+
+    if (!Number.isInteger(countStart) || countStart < 1) {
+        alert(message_01047.replace('%s', '範囲指定開始件数'));
+        return false;
+    }
+
+    if (!Number.isInteger(countEnd) || countEnd < 1) {
+        alert(message_01047.replace('%s', '範囲指定終了件数'));
+        return false;
+    }
+
+    if (countStart > countEnd) {
+        alert(message_01045);
+        return false;
+    }
+
+    if ((countEnd - countStart) >= csvDownloadLimit) {
+        alert(message_01044);
+        return false;
+    }
+
+    var maxCount = ;
+    if (countStart > maxCount) {
+        alert(message_01044);
+        return false;
+    }
+    <!-- 20231031 SEC 要件16 研究検索結果CSVダウンロード(英語文言修正) add end -->
+
+    return true;
+}
+
+// 非活性制御
+function ctlDisabled(obj, isDisabled, isClear) {
+    if (isDisabled) {
+        obj.prop('disabled', true);
+        obj.disableSelection();
+        obj.addClass('disabled');
+        if (isClear) {
+            obj.val('');
+        }
+
+    } else {
+        obj.prop('disabled', false);
+        obj.enableSelection();
+        obj.removeClass('disabled');
+    }
+}
+
+// クッキー値取得
+function getCookieValue() {
+    var result = '',
+        key = 'searchResultsCsvDownloaded=',
+        _cookie = document.cookie,
+        _s = _cookie.indexOf(key),
+        _e = _cookie.indexOf(';',_s);
+
+    _e = _e === -1 ? _cookie.length : _e;
+    return decodeURIComponent(_cookie.substring(_s,_e)).replace(key,'');
+}
+
+// クッキー削除
+function deleteCookie() {
+    document.cookie = "searchResultsCsvDownloaded=; max-age=0";
+}
+</script>
+    </body>
+
+</html>

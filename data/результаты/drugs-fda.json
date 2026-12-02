@@ -1,0 +1,14 @@
+{
+  "source": "Drugs@FDA — таблицы и решения",
+  "checked_on": "2026-11-26",
+  "query_file": "../запросы/drugs-fda.json",
+  "status": "unavailable",
+  "evidence_url": "https://www.fda.gov/media/89850/download",
+  "observation": {
+    "http_status": 401,
+    "bulk_records_retrieved": null,
+    "working_alternative": "openfda.json",
+    "application_number": "NDA215833"
+  },
+  "interpretation": "Прямое скачивание ZIP в этой среде вернуло HTTP 401. Сохранён факт сбоя и ссылка на успешный JSON-ответ по той же заявке. Полный архив и ответ по одной заявке имеют разный охват."
+}

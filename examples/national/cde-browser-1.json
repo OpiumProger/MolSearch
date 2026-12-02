@@ -1,0 +1,209 @@
+{
+  "run_id": "browser-a0f1d84f49f38d5e4501f194",
+  "mode": "browser",
+  "query": "JNJ-78278343",
+  "finished_at": "2026-11-26T14:47:57.030713+00:00",
+  "label": "cde-trials · браузерный срез",
+  "results": [
+    {
+      "source_id": "cde-trials",
+      "status": "browser_snapshot",
+      "records": [
+        {
+          "id": "CTR20262267",
+          "title": "JNJ-87189401 联合JNJ-78278343 治疗晚期前列腺癌的研究",
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml",
+          "raw": {
+            "_connector": "national-v1",
+            "source_id": "cde-trials",
+            "kind": "trial",
+            "identifiers": [
+              "trial:CTR20262267"
+            ],
+            "title": "JNJ-87189401 联合JNJ-78278343 治疗晚期前列腺癌的研究",
+            "source_url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml",
+            "fields": {
+              "source_row": "1 CTR20262267 进行中 招募中 Pasritamig注射液 晚期前列腺肿瘤 JNJ-87189401 联合JNJ-78278343 治疗晚期前列腺癌的研究",
+              "countries": [
+                "China"
+              ],
+              "status": "进行中 招募中",
+              "interventions": [
+                {
+                  "name": "Pasritamig注射液"
+                }
+              ],
+              "conditions": [
+                "晚期前列腺肿瘤"
+              ],
+              "source_query": "JNJ-78278343"
+            },
+            "events": []
+          },
+          "evidence": [
+            {
+              "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml",
+              "sha256": "149a828c424290f43bba0bf1b5ccf61cd33cf6434812e16152b9ca63b78a12a8",
+              "captured_at": "2026-11-26T14:47:57.030713+00:00",
+              "retrieved_at": null,
+              "capture_method": "browser_dom_supplied",
+              "verification": "not_a_signed_http_response",
+              "file": "national-raw/149a828c424290f43bba0bf1b5ccf61cd33cf6434812e16152b9ca63b78a12a8.html"
+            }
+          ]
+        },
+        {
+          "id": "CTR20255206",
+          "title": "比较Pasritamig联合多西他赛和多西他赛治疗转移性去势抵抗性前列腺癌(KLK2-PASenger)",
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml",
+          "raw": {
+            "_connector": "national-v1",
+            "source_id": "cde-trials",
+            "kind": "trial",
+            "identifiers": [
+              "trial:CTR20255206"
+            ],
+            "title": "比较Pasritamig联合多西他赛和多西他赛治疗转移性去势抵抗性前列腺癌(KLK2-PASenger)",
+            "source_url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml",
+            "fields": {
+              "source_row": "2 CTR20255206 进行中 招募中 Pasritamig注射液 转移性去势抵抗性前列腺癌 比较Pasritamig联合多西他赛和多西他赛治疗转移性去势抵抗性前列腺癌(KLK2-PASenger)",
+              "countries": [
+                "China"
+              ],
+              "status": "进行中 招募中",
+              "interventions": [
+                {
+                  "name": "Pasritamig注射液"
+                }
+              ],
+              "conditions": [
+                "转移性去势抵抗性前列腺癌"
+              ],
+              "source_query": "JNJ-78278343"
+            },
+            "events": []
+          },
+          "evidence": [
+            {
+              "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml",
+              "sha256": "149a828c424290f43bba0bf1b5ccf61cd33cf6434812e16152b9ca63b78a12a8",
+              "captured_at": "2026-11-26T14:47:57.030713+00:00",
+              "retrieved_at": null,
+              "capture_method": "browser_dom_supplied",
+              "verification": "not_a_signed_http_response",
+              "file": "national-raw/149a828c424290f43bba0bf1b5ccf61cd33cf6434812e16152b9ca63b78a12a8.html"
+            }
+          ]
+        },
+        {
+          "id": "CTR20254394",
+          "title": "比较Pasritamig和安慰剂作为转移性去势抵抗性前列腺癌（mCRPC）的后线治疗",
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml",
+          "raw": {
+            "_connector": "national-v1",
+            "source_id": "cde-trials",
+            "kind": "trial",
+            "identifiers": [
+              "trial:CTR20254394"
+            ],
+            "title": "比较Pasritamig和安慰剂作为转移性去势抵抗性前列腺癌（mCRPC）的后线治疗",
+            "source_url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml",
+            "fields": {
+              "source_row": "3 CTR20254394 进行中 招募中 Pasritamig注射液 转移性去势抵抗性前列腺癌 比较Pasritamig和安慰剂作为转移性去势抵抗性前列腺癌（mCRPC）的后线治疗",
+              "countries": [
+                "China"
+              ],
+              "status": "进行中 招募中",
+              "interventions": [
+                {
+                  "name": "Pasritamig注射液"
+                }
+              ],
+              "conditions": [
+                "转移性去势抵抗性前列腺癌"
+              ],
+              "source_query": "JNJ-78278343"
+            },
+            "events": []
+          },
+          "evidence": [
+            {
+              "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml",
+              "sha256": "149a828c424290f43bba0bf1b5ccf61cd33cf6434812e16152b9ca63b78a12a8",
+              "captured_at": "2026-11-26T14:47:57.030713+00:00",
+              "retrieved_at": null,
+              "capture_method": "browser_dom_supplied",
+              "verification": "not_a_signed_http_response",
+              "file": "national-raw/149a828c424290f43bba0bf1b5ccf61cd33cf6434812e16152b9ca63b78a12a8.html"
+            }
+          ]
+        },
+        {
+          "id": "CTR20243950",
+          "title": "一项关于JNJ-78278343（靶向人激肽释放酶2 [KLK2]的T细胞重定向药物）治疗晚期前列腺癌的研究",
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml",
+          "raw": {
+            "_connector": "national-v1",
+            "source_id": "cde-trials",
+            "kind": "trial",
+            "identifiers": [
+              "trial:CTR20243950"
+            ],
+            "title": "一项关于JNJ-78278343（靶向人激肽释放酶2 [KLK2]的T细胞重定向药物）治疗晚期前列腺癌的研究",
+            "source_url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml",
+            "fields": {
+              "source_row": "4 CTR20243950 进行中 招募完成 JNJ-78278343注射液 前列腺肿瘤 一项关于JNJ-78278343（靶向人激肽释放酶2 [KLK2]的T细胞重定向药物）治疗晚期前列腺癌的研究",
+              "countries": [
+                "China"
+              ],
+              "status": "进行中 招募完成",
+              "interventions": [
+                {
+                  "name": "JNJ-78278343注射液"
+                }
+              ],
+              "conditions": [
+                "前列腺肿瘤"
+              ],
+              "source_query": "JNJ-78278343"
+            },
+            "events": []
+          },
+          "evidence": [
+            {
+              "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml",
+              "sha256": "149a828c424290f43bba0bf1b5ccf61cd33cf6434812e16152b9ca63b78a12a8",
+              "captured_at": "2026-11-26T14:47:57.030713+00:00",
+              "retrieved_at": null,
+              "capture_method": "browser_dom_supplied",
+              "verification": "not_a_signed_http_response",
+              "file": "national-raw/149a828c424290f43bba0bf1b5ccf61cd33cf6434812e16152b9ca63b78a12a8.html"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml",
+          "sha256": "149a828c424290f43bba0bf1b5ccf61cd33cf6434812e16152b9ca63b78a12a8",
+          "captured_at": "2026-11-26T14:47:57.030713+00:00",
+          "retrieved_at": null,
+          "capture_method": "browser_dom_supplied",
+          "verification": "not_a_signed_http_response",
+          "file": "national-raw/149a828c424290f43bba0bf1b5ccf61cd33cf6434812e16152b9ca63b78a12a8.html"
+        }
+      ],
+      "returned": 4,
+      "total": null,
+      "has_more": true,
+      "query": "JNJ-78278343",
+      "scope": "Imported browser DOM for the stated query; source pagination not fully captured",
+      "notes": [
+        "Browser capture does not mean that unattended HTTP access is available"
+      ]
+    }
+  ],
+  "summary": {
+    "browser_snapshot": 1
+  }
+}

@@ -1,0 +1,4 @@
+reportlab>=4.4,<6
+pypdf>=5,<8
+beautifulsoup4>=4.12,<5
+json5>=0.9,<1

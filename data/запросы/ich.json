@@ -1,0 +1,9 @@
+{
+  "source": "ICH",
+  "method": "lookup",
+  "entry_url": "https://www.ich.org/page/efficacy-guidelines",
+  "query": "E2A Clinical Safety Data Management",
+  "steps": "Откройте раздел Efficacy и документ E2A. В нём найдите определения seriousness и expectedness. Сопоставьте формулировку источника с полями карточки безопасности.",
+  "save_fields": "версия документа, SAE, причинная связь, ожидаемость и степень по используемой шкале",
+  "control_url": "https://database.ich.org/sites/default/files/E2A_Guideline.pdf"
+}

@@ -1,0 +1,9 @@
+{
+  "source": "Drugs@FDA — таблицы и решения",
+  "method": "lookup",
+  "entry_url": "https://www.fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files",
+  "query": "Drugs@FDA Download File; контроль NDA 215833",
+  "steps": "Откройте Download File, выберите ZIP и распакуйте. В Products.txt найдите ApplNo 215833, соедините с Submissions.txt по ApplNo, а с ApplicationDocs.txt — также по типу и номеру подачи. При недоступности ZIP выполните скрипт openfda.sh из этого набора.",
+  "save_fields": "ApplNo как строка, номер продукта, тип и номер подачи, дата и документ решения",
+  "control_url": "https://www.fda.gov/media/89850/download"
+}

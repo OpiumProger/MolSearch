@@ -1,0 +1,14 @@
+{
+  "source": "ChiCTR",
+  "checked_on": "2026-11-26",
+  "query_file": "../запросы/chictr.json",
+  "status": "verified",
+  "evidence_url": "https://www.chictr.org.cn/hvshowproject.html?id=286951&v=1.0",
+  "observation": {
+    "trial_id": "ChiCTR2500111522",
+    "version": "V1.0",
+    "purpose": "ранняя диагностика РПЖ с использованием визуализации и биомаркеров",
+    "include_in_therapeutic_issue": false
+  },
+  "interpretation": "Пример по РПЖ относится к диагностике и помогает проверить отсев по типу исследования."
+}

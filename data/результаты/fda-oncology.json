@@ -1,0 +1,15 @@
+{
+  "source": "FDA — онкологические решения",
+  "checked_on": "2026-11-26",
+  "query_file": "../запросы/fda-oncology.json",
+  "status": "verified",
+  "evidence_url": "https://www.fda.gov/drugs/cancer-approvals/fda-expands-pluvictos-metastatic-castration-resistant-prostate-cancer-indication",
+  "observation": {
+    "application_number": "NDA215833",
+    "event_date": "2025-03-28",
+    "event": "расширение показания",
+    "trial_id": "NCT04689828",
+    "cohort": "PSMA+ mCRPC после ARPI, при возможности отложить таксаны"
+  },
+  "interpretation": "Одно расширение показания связывается с письмом FDA и PDF инструкции по той же заявке."
+}

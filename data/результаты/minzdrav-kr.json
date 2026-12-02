@@ -1,0 +1,14 @@
+{
+  "source": "Минздрав РФ — клинические рекомендации",
+  "checked_on": "2026-11-26",
+  "query_file": "../запросы/minzdrav-kr.json",
+  "status": "verified",
+  "evidence_url": "https://cr.minzdrav.gov.ru/view-cr/12_4",
+  "observation": {
+    "guideline_id": "12_4",
+    "condition": "рак предстательной железы",
+    "country": "RU",
+    "use": "сверка клинической когорты"
+  },
+  "interpretation": "ID версии позволяет повторить разметку. Показание по инструкции и финансирование проверяются отдельно."
+}

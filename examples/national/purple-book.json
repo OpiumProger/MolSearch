@@ -1,0 +1,228 @@
+{
+  "run_id": "23ea99011b7a459caed62b9d47f56f8f",
+  "mode": "search",
+  "query": "Keytruda",
+  "started_at": "2026-11-26T14:41:25.937936+00:00",
+  "finished_at": "2026-11-26T14:41:26.700206+00:00",
+  "since": null,
+  "until": null,
+  "results": [
+    {
+      "source_id": "purple-book",
+      "status": "ok",
+      "query": "Keytruda",
+      "records": [
+        {
+          "id": "125514|001||50MG|Single-Dose Vial|September 4, 2014",
+          "title": "Keytruda",
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/PurpleBook/2026/purplebook-search-October-data-download.csv",
+          "raw": {
+            "_connector": "national-v1",
+            "source_id": "purple-book",
+            "kind": "regulatory",
+            "identifiers": [
+              "regulatory:BLA125514"
+            ],
+            "title": "Keytruda",
+            "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/PurpleBook/2026/purplebook-search-October-data-download.csv",
+            "fields": {
+              "product": {
+                "N/R/U": "",
+                "Applicant": "MSD International Business GmbH",
+                "BLA Number": "125514",
+                "Proprietary Name": "Keytruda",
+                "Proper Name": "pembrolizumab",
+                "License Type": "351(a)",
+                "Strength": "50MG",
+                "Dosage Form": "For Injection",
+                "Route of Administration": "Intravenous",
+                "Product Presentation": "Single-Dose Vial",
+                "Marketing Status": "Disc",
+                "Licensure": "Licensed",
+                "Approval Date": "September 4, 2014",
+                "Inter. Approval Date": "",
+                "Ref. Product Proper Name": "",
+                "Ref. Product Proprietary Name": "",
+                "Supplement Number": "",
+                "Submission Type": "Original",
+                "Inter. Supplement Number": "",
+                "License Number": "2405",
+                "Product Number": "001",
+                "Center": "CDER",
+                "Date of First Licensure": "",
+                "Exclusivity Expiration Date": "",
+                "First Interchangeable Exclusivity Exp. Date": "",
+                "Ref. Product Exclusivity Exp. Date": "",
+                "Orphan Exclusivity Exp. Date": "January 25, 2031",
+                "Patent List Provided": ""
+              },
+              "brand_name": "Keytruda",
+              "inn": "pembrolizumab",
+              "bla_number": "125514",
+              "approval_date": "2014-09-04",
+              "csv_release_month": "2026-10",
+              "countries": [
+                "United States"
+              ]
+            },
+            "events": [
+              {
+                "type": "regulatory_event",
+                "value": "BLA product approval",
+                "event_date": "2014-09-04",
+                "publication_date": null
+              }
+            ]
+          },
+          "evidence": [
+            {
+              "url": "https://purplebooksearch.fda.gov/index.cfm?event=downloads",
+              "retrieved_at": "2026-11-26T14:41:26.289377+00:00",
+              "saved_at": 1795704086.2893918,
+              "sha256": "d3c11e273af93325c0fd29d25ef79c7fb58c25a7e176f2b7d3b71d99d0e747d0",
+              "content_type": "text/html;charset=UTF-8",
+              "http_status": 200,
+              "cached": false,
+              "file": "national-raw/d3c11e273af93325c0fd29d25ef79c7fb58c25a7e176f2b7d3b71d99d0e747d0.bin"
+            },
+            {
+              "url": "https://www.accessdata.fda.gov/drugsatfda_docs/PurpleBook/2026/purplebook-search-October-data-download.csv",
+              "retrieved_at": "2026-11-26T14:41:26.651701+00:00",
+              "saved_at": 1795704086.6517138,
+              "sha256": "f688373c4f1fd274fbfad55d2f7228d00dcea54672f2f17348c5c107ab9fadf1",
+              "content_type": "application/octet-stream",
+              "http_status": 200,
+              "cached": false,
+              "file": "national-raw/f688373c4f1fd274fbfad55d2f7228d00dcea54672f2f17348c5c107ab9fadf1.bin"
+            }
+          ]
+        },
+        {
+          "id": "125514|002|1|100MG/4ML (25MG/ML)|Single-Dose Vial|January 15, 2015",
+          "title": "Keytruda",
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/PurpleBook/2026/purplebook-search-October-data-download.csv",
+          "raw": {
+            "_connector": "national-v1",
+            "source_id": "purple-book",
+            "kind": "regulatory",
+            "identifiers": [
+              "regulatory:BLA125514"
+            ],
+            "title": "Keytruda",
+            "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/PurpleBook/2026/purplebook-search-October-data-download.csv",
+            "fields": {
+              "product": {
+                "N/R/U": "",
+                "Applicant": "MSD International Business GmbH",
+                "BLA Number": "125514",
+                "Proprietary Name": "Keytruda",
+                "Proper Name": "pembrolizumab",
+                "License Type": "351(a)",
+                "Strength": "100MG/4ML (25MG/ML)",
+                "Dosage Form": "Injection ",
+                "Route of Administration": "Intravenous",
+                "Product Presentation": "Single-Dose Vial",
+                "Marketing Status": "Rx",
+                "Licensure": "Licensed",
+                "Approval Date": "January 15, 2015",
+                "Inter. Approval Date": "",
+                "Ref. Product Proper Name": "",
+                "Ref. Product Proprietary Name": "",
+                "Supplement Number": "1",
+                "Submission Type": "Supplement",
+                "Inter. Supplement Number": "",
+                "License Number": "2405",
+                "Product Number": "002",
+                "Center": "CDER",
+                "Date of First Licensure": "",
+                "Exclusivity Expiration Date": "",
+                "First Interchangeable Exclusivity Exp. Date": "",
+                "Ref. Product Exclusivity Exp. Date": "",
+                "Orphan Exclusivity Exp. Date": "January 25, 2031",
+                "Patent List Provided": ""
+              },
+              "brand_name": "Keytruda",
+              "inn": "pembrolizumab",
+              "bla_number": "125514",
+              "approval_date": "2015-01-15",
+              "csv_release_month": "2026-10",
+              "countries": [
+                "United States"
+              ]
+            },
+            "events": [
+              {
+                "type": "regulatory_event",
+                "value": "BLA product approval",
+                "event_date": "2015-01-15",
+                "publication_date": null
+              }
+            ]
+          },
+          "evidence": [
+            {
+              "url": "https://purplebooksearch.fda.gov/index.cfm?event=downloads",
+              "retrieved_at": "2026-11-26T14:41:26.289377+00:00",
+              "saved_at": 1795704086.2893918,
+              "sha256": "d3c11e273af93325c0fd29d25ef79c7fb58c25a7e176f2b7d3b71d99d0e747d0",
+              "content_type": "text/html;charset=UTF-8",
+              "http_status": 200,
+              "cached": false,
+              "file": "national-raw/d3c11e273af93325c0fd29d25ef79c7fb58c25a7e176f2b7d3b71d99d0e747d0.bin"
+            },
+            {
+              "url": "https://www.accessdata.fda.gov/drugsatfda_docs/PurpleBook/2026/purplebook-search-October-data-download.csv",
+              "retrieved_at": "2026-11-26T14:41:26.651701+00:00",
+              "saved_at": 1795704086.6517138,
+              "sha256": "f688373c4f1fd274fbfad55d2f7228d00dcea54672f2f17348c5c107ab9fadf1",
+              "content_type": "application/octet-stream",
+              "http_status": 200,
+              "cached": false,
+              "file": "national-raw/f688373c4f1fd274fbfad55d2f7228d00dcea54672f2f17348c5c107ab9fadf1.bin"
+            }
+          ]
+        }
+      ],
+      "returned": 2,
+      "total": 4,
+      "has_more": true,
+      "evidence": [
+        {
+          "url": "https://purplebooksearch.fda.gov/index.cfm?event=downloads",
+          "retrieved_at": "2026-11-26T14:41:26.289377+00:00",
+          "saved_at": 1795704086.2893918,
+          "sha256": "d3c11e273af93325c0fd29d25ef79c7fb58c25a7e176f2b7d3b71d99d0e747d0",
+          "content_type": "text/html;charset=UTF-8",
+          "http_status": 200,
+          "cached": false,
+          "file": "national-raw/d3c11e273af93325c0fd29d25ef79c7fb58c25a7e176f2b7d3b71d99d0e747d0.bin"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/PurpleBook/2026/purplebook-search-October-data-download.csv",
+          "retrieved_at": "2026-11-26T14:41:26.651701+00:00",
+          "saved_at": 1795704086.6517138,
+          "sha256": "f688373c4f1fd274fbfad55d2f7228d00dcea54672f2f17348c5c107ab9fadf1",
+          "content_type": "application/octet-stream",
+          "http_status": 200,
+          "cached": false,
+          "file": "national-raw/f688373c4f1fd274fbfad55d2f7228d00dcea54672f2f17348c5c107ab9fadf1.bin"
+        }
+      ],
+      "scope": "Latest available CSV linked by FDA, including product/presentation rows",
+      "notes": [
+        "Current CSV discovered from FDA index; release month and actual approval dates are separate",
+        "Product presentations remain distinct"
+      ],
+      "connector": {
+        "country": "United States",
+        "channel": "official_csv",
+        "scope": "Latest available CSV linked by FDA, including product/presentation rows"
+      },
+      "dataset_url": "https://www.accessdata.fda.gov/drugsatfda_docs/PurpleBook/2026/purplebook-search-October-data-download.csv",
+      "release_month": "2026-10"
+    }
+  ],
+  "summary": {
+    "ok": 1
+  }
+}

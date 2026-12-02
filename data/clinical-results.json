@@ -1,0 +1,565 @@
+{
+  "schema": "clinical-v1",
+  "reviewed_at": "2026-11-26T15:24:10+00:00",
+  "method": "Структурированная выписка из первичных публикаций и регуляторных документов. Даты анализов не заменяются датой загрузки. Тезисы конгрессов обозначены отдельно. Это не систематический обзор и не сетевой метаанализ.",
+  "studies": [
+    {
+      "id": "pasritamig-phase1",
+      "candidate_id": "pasritamig",
+      "product": "Pasritamig",
+      "name": "NCT04898634 · I фаза",
+      "trial_id": "NCT04898634",
+      "phase": "I",
+      "population": "Метастатический кастрационно-резистентный РПЖ; ранее леченные пациенты",
+      "group": "mCRPC",
+      "line": "Медиана 4 предшествующих линий во всей группе; результат RP2D отдельно",
+      "biomarker": "Отбор по экспрессии KLK2 не проводился",
+      "treatment": "Pasritamig; RP2D внутривенно",
+      "control": "Контрольной группы нет",
+      "n_randomized": null,
+      "efficacy_n": [
+        33
+      ],
+      "safety_n": [
+        174,
+        45
+      ],
+      "headline": "PSA50 · 42,4%",
+      "numeric_value": 42.4,
+      "efficacy_summary": "14/33 при RP2D; rPFS 7,85 мес (95% ДИ 2,89–не оценён). Без контрольной группы.",
+      "dates": "Срез 07.03.2025 · публикация JCO 2025",
+      "effects": [
+        {
+          "endpoint": "PSA50",
+          "estimate": "14/33 (42,4%); подтверждённый ответ 12/33 (36,4%)",
+          "cutoff": "2025-03-07",
+          "source": "pas-jco"
+        },
+        {
+          "endpoint": "rPFS",
+          "median_months": [
+            7.85,
+            null
+          ],
+          "ci": [
+            2.89,
+            null
+          ],
+          "ci_level": 95,
+          "analysis": "RP2D efficacy n=33; без контроля",
+          "cutoff": "2025-03-07",
+          "source": "pas-jco"
+        }
+      ],
+      "safety": {
+        "headline": "Связанные с лечением НЯ ≥3 ст.: 9,8%",
+        "detail": "17/174, все дозы. При RP2D: CRS 4/45 (8,9%), только 1 степень; инфузионные реакции 11/45 (24,4%).",
+        "definition": "TRAEs — связанные с лечением события; это иной показатель, чем все НЯ или серьёзные НЯ.",
+        "grade": {
+          "definition": "TRAEs ≥3",
+          "events": [
+            17
+          ],
+          "n": [
+            174
+          ],
+          "percent": [
+            9.8
+          ]
+        },
+        "serious": null,
+        "source": "pas-jco",
+        "cutoff": "2025-03-07"
+      },
+      "limitations": "I фаза, небольшая группа RP2D и отсутствие контроля. PSA50 и rPFS не доказывают преимущество общей выживаемости. Знаменатели эффективности и безопасности различаются.",
+      "sources": [
+        {
+          "id": "pas-jco",
+          "catalog_id": "pmc",
+          "label": "JCO 2025 · I фаза · полный текст",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12288886/",
+          "type": "peer_reviewed_article",
+          "locator": "Abstract, Tables 2–4; doi:10.1200/JCO-25-00678"
+        }
+      ]
+    },
+    {
+      "id": "psmafore",
+      "candidate_id": "pluvicto",
+      "product": "Pluvicto",
+      "name": "PSMAfore · III фаза",
+      "trial_id": "NCT04689828",
+      "phase": "III",
+      "population": "PSMA+ метастатический кастрационно-резистентный РПЖ",
+      "group": "mCRPC",
+      "line": "Прогрессирование после одного ARPI; до таксанов",
+      "biomarker": "PSMA+ по ПЭТ",
+      "treatment": "¹⁷⁷Lu-PSMA-617",
+      "control": "Смена ARPI (абиратерон или энзалутамид)",
+      "n_randomized": [
+        234,
+        234
+      ],
+      "efficacy_n": [
+        234,
+        234
+      ],
+      "safety_n": [
+        227,
+        232
+      ],
+      "headline": "rPFS · 11,6 vs 5,6 мес",
+      "numeric_value": 11.6,
+      "efficacy_summary": "Обновление: HR 0,49 (95% ДИ 0,39–0,61). OS 24,5 vs 23,1 мес; HR 0,91 (0,72–1,14), различие незначимо.",
+      "dates": "rPFS и безопасность: 27.02.2024 · финальная OS: 01.01.2025",
+      "effects": [
+        {
+          "endpoint": "rPFS",
+          "median_months": [
+            9.3,
+            5.6
+          ],
+          "hr": 0.41,
+          "ci": [
+            0.29,
+            0.56
+          ],
+          "ci_level": 95,
+          "p": "<0,0001",
+          "analysis": "Первичный анализ, n=233/234; один пациент рандомизирован после среза",
+          "cutoff": "2022-10-02",
+          "source": "psmafore-fda"
+        },
+        {
+          "endpoint": "rPFS",
+          "median_months": [
+            11.6,
+            5.59
+          ],
+          "hr": 0.49,
+          "ci": [
+            0.39,
+            0.61
+          ],
+          "ci_level": 95,
+          "analysis": "Обновлённый анализ; ITT n=234/234",
+          "cutoff": "2024-02-27",
+          "source": "psmafore-lancet"
+        },
+        {
+          "endpoint": "OS",
+          "median_months": [
+            24.5,
+            23.1
+          ],
+          "hr": 0.91,
+          "ci": [
+            0.72,
+            1.14
+          ],
+          "ci_level": 95,
+          "p": "не значимо",
+          "analysis": "Финальная OS; переход на Pluvicto у 60% контрольной группы",
+          "cutoff": "2025-01-01",
+          "source": "psmafore-fda"
+        }
+      ],
+      "safety": {
+        "headline": "Все НЯ 3–5 ст.: 35,7% vs 48,3%",
+        "detail": "81/227 vs 112/232. Серьёзные НЯ: 46/227 (20,3%) vs 75/232 (32,3%).",
+        "definition": "Все причины; безопасность n=227/232. НЯ ≥3 степени и серьёзность события — разные характеристики. Основные риски: миелосупрессия, почечная и лучевая токсичность.",
+        "grade": {
+          "definition": "Все НЯ grade 3–5",
+          "events": [
+            81,
+            112
+          ],
+          "n": [
+            227,
+            232
+          ],
+          "percent": [
+            35.7,
+            48.3
+          ]
+        },
+        "serious": {
+          "events": [
+            46,
+            75
+          ],
+          "n": [
+            227,
+            232
+          ],
+          "percent": [
+            20.3,
+            32.3
+          ]
+        },
+        "source": "psmafore-pmda",
+        "cutoff": "2024-02-27"
+      },
+      "limitations": "Открытое исследование; контроль — смена ARPI, а не химиотерапия. rPFS улучшена, статистически значимого выигрыша OS нет; crossover осложняет интерпретацию OS. Первичный и обновлённый анализы rPFS не смешиваются.",
+      "sources": [
+        {
+          "id": "psmafore-lancet",
+          "catalog_id": "pubmed",
+          "label": "Lancet 2024 · PSMAfore · PMID 39293462",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39293462/",
+          "type": "peer_reviewed_article",
+          "locator": "Findings: updated third data cutoff"
+        },
+        {
+          "id": "psmafore-fda",
+          "catalog_id": "fda-oncology",
+          "label": "FDA · PSMAfore: rPFS и финальная OS",
+          "url": "https://www.fda.gov/drugs/cancer-approvals/fda-expands-pluvictos-metastatic-castration-resistant-prostate-cancer-indication",
+          "type": "regulatory_summary",
+          "locator": "Efficacy; подтверждение дат OS — UK SmPC 14.07.2026"
+        },
+        {
+          "id": "psmafore-pmda",
+          "catalog_id": "pmda",
+          "label": "PMDA · PSMAfore: безопасность, таблица 21",
+          "url": "https://www.pmda.go.jp/drugs/2025/P20250912003/172695000_30700AMI00003_A100_1.pdf",
+          "type": "regulatory_assessment",
+          "locator": "Table 21; DCO 27-Feb-2024; рандомизированная терапия, не диагностика"
+        },
+        {
+          "id": "psmafore-smpc",
+          "catalog_id": "pmda",
+          "label": "UK SmPC · PSMAfore: даты анализов",
+          "url": "https://www.medicines.org.uk/emc/product/13965/smpc",
+          "type": "prescribing_information",
+          "locator": "Section 5.1, PSMAfore; updated 14-Jul-2026"
+        }
+      ]
+    },
+    {
+      "id": "vision",
+      "candidate_id": "pluvicto",
+      "product": "Pluvicto",
+      "name": "VISION · III фаза",
+      "trial_id": "NCT03511664",
+      "phase": "III",
+      "population": "PSMA+ метастатический кастрационно-резистентный РПЖ",
+      "group": "mCRPC",
+      "line": "После ≥1 ARPI и 1–2 режимов таксанов",
+      "biomarker": "PSMA+ по ПЭТ",
+      "treatment": "¹⁷⁷Lu-PSMA-617 + разрешённая протоколом стандартная терапия",
+      "control": "Разрешённая протоколом стандартная терапия",
+      "n_randomized": [
+        551,
+        280
+      ],
+      "efficacy_n": [
+        551,
+        280
+      ],
+      "safety_n": [
+        529,
+        205
+      ],
+      "headline": "OS · 15,3 vs 11,3 мес",
+      "numeric_value": 15.3,
+      "efficacy_summary": "HR смерти 0,62 (95% ДИ 0,52–0,74; p<0,001). rPFS 8,7 vs 3,4 мес; HR 0,40 (99,2% ДИ 0,29–0,57).",
+      "dates": "Срез 27.01.2021 · медиана наблюдения 20,9 мес",
+      "effects": [
+        {
+          "endpoint": "OS",
+          "median_months": [
+            15.3,
+            11.3
+          ],
+          "hr": 0.62,
+          "ci": [
+            0.52,
+            0.74
+          ],
+          "ci_level": 95,
+          "p": "<0,001",
+          "analysis": "ITT n=551/280",
+          "cutoff": "2021-01-27",
+          "source": "vision-nejm"
+        },
+        {
+          "endpoint": "rPFS",
+          "median_months": [
+            8.7,
+            3.4
+          ],
+          "hr": 0.4,
+          "ci": [
+            0.29,
+            0.57
+          ],
+          "ci_level": 99.2,
+          "p": "<0,001",
+          "analysis": "Отдельная выборка n=385/196; после изменения мер по снижению выбывания",
+          "cutoff": "2021-01-27",
+          "source": "vision-nejm"
+        }
+      ],
+      "safety": {
+        "headline": "Все НЯ ≥3 ст.: 52,7% vs 38,0%",
+        "detail": "Популяция безопасности: 529 vs 205. Частота тяжёлых событий выше при добавлении радиолигандной терапии.",
+        "definition": "Все причины; это не доля связанных с препаратом событий. Стандартная терапия в протоколе не включала химиотерапию, иммунотерапию или радий-223.",
+        "grade": {
+          "definition": "Все НЯ ≥3",
+          "n": [
+            529,
+            205
+          ],
+          "percent": [
+            52.7,
+            38.0
+          ]
+        },
+        "serious": null,
+        "source": "vision-nejm",
+        "cutoff": "2021-01-27"
+      },
+      "limitations": "Более поздняя линия, чем PSMAfore. Результаты OS и rPFS имеют разные анализируемые выборки. Нельзя переносить медиану OS на пациентов CHART или сравнивать её напрямую с ранней фазой Pasritamig.",
+      "sources": [
+        {
+          "id": "vision-nejm",
+          "catalog_id": "pubmed",
+          "label": "NEJM 2021 · VISION · первичная публикация",
+          "url": "https://doi.org/10.1056/NEJMoa2107322",
+          "type": "peer_reviewed_article",
+          "locator": "Results and Table 2; NCT03511664"
+        }
+      ]
+    },
+    {
+      "id": "psmaddition",
+      "candidate_id": "pluvicto",
+      "product": "Pluvicto",
+      "name": "PSMAddition · III фаза",
+      "trial_id": "NCT04720157",
+      "phase": "III",
+      "population": "PSMA+ метастатический гормоночувствительный РПЖ",
+      "group": "mHSPC",
+      "line": "Гормоночувствительная стадия; добавление к ADT + ARPI",
+      "biomarker": "PSMA+ по ПЭТ",
+      "treatment": "¹⁷⁷Lu-PSMA-617 + ADT + ARPI",
+      "control": "ADT + ARPI",
+      "n_randomized": [
+        572,
+        572
+      ],
+      "efficacy_n": [
+        572,
+        572
+      ],
+      "safety_n": null,
+      "headline": "rPFS · HR 0,72",
+      "numeric_value": 0.72,
+      "efficacy_summary": "95% ДИ 0,58–0,90; p=0,002. Медиана rPFS не достигнута в обеих группах; OS незрелая в анализе FDA.",
+      "dates": "FDA: 31.07.2026 · безопасность: тезисы ASCO GU 2026 №18; дата среза в доступном тезисе не указана",
+      "effects": [
+        {
+          "endpoint": "rPFS",
+          "median_months": [
+            null,
+            null
+          ],
+          "hr": 0.72,
+          "ci": [
+            0.58,
+            0.9
+          ],
+          "ci_level": 95,
+          "p": "0,002",
+          "analysis": "Промежуточный анализ FDA; OS незрелая",
+          "cutoff": null,
+          "source": "psmaddition-fda"
+        }
+      ],
+      "safety": {
+        "headline": "Все НЯ ≥3 ст.: 50,7% vs 43,0%",
+        "detail": "Серьёзные НЯ: 26,6% vs 22,8%. Показатели опубликованы в тезисах ASCO GU 2026.",
+        "definition": "Все причины. Отдельный знаменатель безопасности в доступном тезисе не приведён; 572/572 — рандомизированная популяция, её не подставляем.",
+        "grade": {
+          "definition": "Все НЯ ≥3",
+          "n": null,
+          "percent": [
+            50.7,
+            43.0
+          ]
+        },
+        "serious": {
+          "n": null,
+          "percent": [
+            26.6,
+            22.8
+          ]
+        },
+        "source": "psmaddition-asco",
+        "cutoff": null
+      },
+      "limitations": "ARPI + ADT в контроле отличается от бикалутамида + ADT в CHART; здесь требуется PSMA+. Даже в mHSPC прямого сравнения с резвилутамидом нет. Безопасность из тезисов; OS незрелая в приведённом регуляторном анализе.",
+      "sources": [
+        {
+          "id": "psmaddition-fda",
+          "catalog_id": "fda-oncology",
+          "label": "FDA 31.07.2026 · PSMAddition",
+          "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-lutetium-lu-177-vipivotide-tetraxetan-androgen-receptor-pathway-inhibitor-therapy",
+          "type": "regulatory_summary",
+          "locator": "Efficacy and Safety"
+        },
+        {
+          "id": "psmaddition-asco",
+          "catalog_id": "pubmed",
+          "label": "ASCO GU 2026 · №18 · тезисы: безопасность PSMAddition",
+          "url": "https://ascopubs.org/doi/10.1200/JCO.2026.44.7_suppl.18",
+          "type": "conference_abstract",
+          "locator": "Results; не полнотекстовая статья"
+        }
+      ]
+    },
+    {
+      "id": "chart",
+      "candidate_id": "rezvilutamide",
+      "product": "Резвилутамид",
+      "name": "CHART · III фаза",
+      "trial_id": "NCT03520478",
+      "phase": "III",
+      "population": "Метастатический гормоночувствительный РПЖ с высокой опухолевой нагрузкой",
+      "group": "mHSPC",
+      "line": "Без предшествующей химиотерапии; ECOG 0–1",
+      "biomarker": "Отбор по PSMA не требовался",
+      "treatment": "Резвилутамид + ADT",
+      "control": "Бикалутамид + ADT",
+      "n_randomized": [
+        326,
+        328
+      ],
+      "efficacy_n": [
+        326,
+        328
+      ],
+      "safety_n": [
+        323,
+        324
+      ],
+      "headline": "OS · 78,8 vs 44,8 мес",
+      "numeric_value": 78.8,
+      "efficacy_summary": "Финальная OS: HR 0,59 (95% ДИ 0,47–0,73; p<0,0001). Обновление ASCO 2026, наблюдение 72,8 мес.",
+      "dates": "Финальная OS: срез 06.06.2025, тезисы ASCO 27.05.2026 · безопасность: публикация 2022",
+      "effects": [
+        {
+          "endpoint": "rPFS",
+          "median_months": [
+            null,
+            25.1
+          ],
+          "hr": 0.44,
+          "ci": [
+            0.33,
+            0.58
+          ],
+          "ci_level": 95,
+          "p": "<0,0001",
+          "analysis": "Независимый комитет; первичный промежуточный анализ; наблюдение 21,2 мес",
+          "cutoff": "2021-05-16",
+          "source": "chart-lancet"
+        },
+        {
+          "endpoint": "OS",
+          "median_months": [
+            null,
+            null
+          ],
+          "hr": 0.58,
+          "ci": [
+            0.44,
+            0.77
+          ],
+          "ci_level": 95,
+          "p": "0,0001",
+          "analysis": "Промежуточный анализ; наблюдение 29,3 мес",
+          "cutoff": "2022-02-28",
+          "source": "chart-lancet"
+        },
+        {
+          "endpoint": "OS",
+          "median_months": [
+            78.8,
+            44.8
+          ],
+          "hr": 0.59,
+          "ci": [
+            0.47,
+            0.73
+          ],
+          "ci_level": 95,
+          "p": "<0,0001",
+          "analysis": "Финальный анализ; наблюдение 72,8 мес; тезисы ASCO 2026",
+          "cutoff": "2025-06-06",
+          "source": "chart-asco"
+        },
+        {
+          "endpoint": "rPFS",
+          "median_months": [
+            81.0,
+            18.5
+          ],
+          "hr": 0.38,
+          "ci": [
+            0.3,
+            0.48
+          ],
+          "ci_level": 95,
+          "p": "<0,0001",
+          "analysis": "Оценка исследователя, а не независимого комитета; обновление ASCO 2026",
+          "cutoff": "2025-06-06",
+          "source": "chart-asco"
+        }
+      ],
+      "safety": {
+        "headline": "Серьёзные НЯ: 27,9% vs 21,3%",
+        "detail": "90/323 vs 69/324. НЯ ≥3 ст.: гипертензия 8% vs 7%; гипертриглицеридемия 7% vs 2%.",
+        "definition": "Все причины, исходная публикация 2022. Общая частота НЯ ≥3 ст. не дана в доступном абстракте; серьёзные НЯ не заменяют её. Связанных с лечением смертей: 0 vs 1.",
+        "grade": null,
+        "serious": {
+          "events": [
+            90,
+            69
+          ],
+          "n": [
+            323,
+            324
+          ],
+          "percent": [
+            27.9,
+            21.3
+          ]
+        },
+        "source": "chart-lancet",
+        "cutoff": "2022-02-28"
+      },
+      "limitations": "Контроль — бикалутамид + ADT; это не сравнение с другими современными ARPI. Финальный анализ 2026 доступен как тезисы, безопасность подробно взята из публикации 2022. Обновлённая rPFS оценивалась исследователем, исходная — независимым комитетом.",
+      "sources": [
+        {
+          "id": "chart-lancet",
+          "catalog_id": "pubmed",
+          "label": "Lancet Oncology 2022 · CHART · PMID 36075260",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36075260/",
+          "type": "peer_reviewed_article",
+          "locator": "Findings; doi:10.1016/S1470-2045(22)00507-1; абстракт проверен через Europe PMC"
+        },
+        {
+          "id": "chart-asco",
+          "catalog_id": "pubmed",
+          "label": "ASCO 2026 · №5090 · финальная OS CHART, тезисы",
+          "url": "https://ascopubs.org/doi/10.1200/JCO.2026.44.16_suppl.5090",
+          "type": "conference_abstract",
+          "locator": "Results and efficacy endpoints; published 27-May-2026"
+        }
+      ]
+    }
+  ],
+  "import_revision": 2
+}

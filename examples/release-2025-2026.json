@@ -1,0 +1,633 @@
+{
+  "events": [
+    {
+      "type": "registry_update",
+      "value": "RECRUITING",
+      "event_date": "2026-11-23",
+      "publication_date": "2026-11-23",
+      "id": "d7f54994b7f3ddf62483f7c1231f8e7e4d036b9b9d4299b122d1c39588005e7a",
+      "entity_id": "trial:NCT07945821",
+      "title": "A Study of Tagmokitug in Combination With Other Treatments in Participants With Advanced or Metastatic Solid Tumors",
+      "date_basis": "event_date",
+      "molecules": [
+        "pasritamig"
+      ],
+      "sources": [
+        "ctgov-search"
+      ],
+      "evidence_ids": [
+        "180b631a71a516e978120e0944eb7451b10fbe7d4eca2f50908e1c26182d2d78"
+      ],
+      "observations": [
+        {
+          "snapshot_id": "4203d5ec8ff34bb89fd5599a51400ca6",
+          "observed_at": "2026-11-26T13:58:04.445215+00:00",
+          "origin": "search",
+          "source_url": "https://clinicaltrials.gov/study/NCT07945821"
+        },
+        {
+          "snapshot_id": "d3d98e6da35f4001a1eef6f65747258b",
+          "observed_at": "2026-11-26T14:49:58.730428+00:00",
+          "origin": "search",
+          "source_url": "https://clinicaltrials.gov/study/NCT07945821"
+        }
+      ],
+      "effect_on_priority": "Требуется экспертная оценка"
+    },
+    {
+      "type": "registry_posted",
+      "value": "Новая запись реестра",
+      "event_date": "2026-11-18",
+      "publication_date": "2026-11-18",
+      "id": "a559d9dd2930c8fcbeeb333990a538c9e9eb54d456c181b17bee7bc335ccd178",
+      "entity_id": "trial:NCT07945821",
+      "title": "A Study of Tagmokitug in Combination With Other Treatments in Participants With Advanced or Metastatic Solid Tumors",
+      "date_basis": "event_date",
+      "molecules": [
+        "pasritamig"
+      ],
+      "sources": [
+        "ctgov-search"
+      ],
+      "evidence_ids": [
+        "180b631a71a516e978120e0944eb7451b10fbe7d4eca2f50908e1c26182d2d78"
+      ],
+      "observations": [
+        {
+          "snapshot_id": "4203d5ec8ff34bb89fd5599a51400ca6",
+          "observed_at": "2026-11-26T13:58:04.445215+00:00",
+          "origin": "search",
+          "source_url": "https://clinicaltrials.gov/study/NCT07945821"
+        },
+        {
+          "snapshot_id": "d3d98e6da35f4001a1eef6f65747258b",
+          "observed_at": "2026-11-26T14:49:58.730428+00:00",
+          "origin": "search",
+          "source_url": "https://clinicaltrials.gov/study/NCT07945821"
+        }
+      ],
+      "effect_on_priority": "Требуется экспертная оценка"
+    },
+    {
+      "type": "registry_posted",
+      "value": "jRCT registration",
+      "event_date": "2026-11-12",
+      "publication_date": "2026-11-12",
+      "id": "576501ddb249c092b73cb62591ae54972a929321daf73544fd0110e1945fa007",
+      "entity_id": "trial:JRCT2031260671",
+      "title": "A Phase 3, Randomized, Open-label, Multicenter Trial of Amivantamab as Sequential Therapy following Definitive, Platinum-based, Concurrent Chemoradiotherapy, in Participants with Unresected Locally Advanced Head and Neck Squamous Cell Carcinoma (OrigAMI-6)",
+      "date_basis": "event_date",
+      "molecules": [],
+      "sources": [
+        "jrct"
+      ],
+      "evidence_ids": [
+        "282cf9e06592a24c0dfc705c1abdcb353641bbd4a35977a9e9170533a110459d"
+      ],
+      "observations": [
+        {
+          "snapshot_id": "a3f8063959624de6ac7ddf24ee55da43",
+          "observed_at": "2026-11-26T14:41:31.490316+00:00",
+          "origin": "search",
+          "source_url": "https://jrct.mhlw.go.jp/en-latest-detail/jRCT2031260671"
+        }
+      ],
+      "effect_on_priority": "Требуется экспертная оценка"
+    },
+    {
+      "type": "registry_update",
+      "value": "Pending",
+      "event_date": "2026-11-12",
+      "publication_date": "2026-11-12",
+      "id": "9707a653b6ecc1b9a15bda311ce52ca3ad84439131c368078cb0805b055696cd",
+      "entity_id": "trial:JRCT2031260671",
+      "title": "A Phase 3, Randomized, Open-label, Multicenter Trial of Amivantamab as Sequential Therapy following Definitive, Platinum-based, Concurrent Chemoradiotherapy, in Participants with Unresected Locally Advanced Head and Neck Squamous Cell Carcinoma (OrigAMI-6)",
+      "date_basis": "event_date",
+      "molecules": [],
+      "sources": [
+        "jrct"
+      ],
+      "evidence_ids": [
+        "282cf9e06592a24c0dfc705c1abdcb353641bbd4a35977a9e9170533a110459d"
+      ],
+      "observations": [
+        {
+          "snapshot_id": "a3f8063959624de6ac7ddf24ee55da43",
+          "observed_at": "2026-11-26T14:41:31.490316+00:00",
+          "origin": "search",
+          "source_url": "https://jrct.mhlw.go.jp/en-latest-detail/jRCT2031260671"
+        }
+      ],
+      "effect_on_priority": "Требуется экспертная оценка"
+    },
+    {
+      "type": "registry_update",
+      "value": "ACTIVE_NOT_RECRUITING",
+      "event_date": "2026-11-03",
+      "publication_date": "2026-11-03",
+      "id": "254ab0c6043221d63541fbd0a5f630804096dadeb02524cf41a6c073ac5e89a5",
+      "entity_id": "trial:NCT04898634",
+      "title": "A Study of JNJ-78278343, a T-Cell-Redirecting Agent Targeting Human Kallikrein 2 (KLK2), for Advanced Prostate Cancer",
+      "date_basis": "event_date",
+      "molecules": [
+        "pasritamig"
+      ],
+      "sources": [
+        "ctgov-study"
+      ],
+      "evidence_ids": [
+        "5b425da5de4fb00d1db458daab51fb7286cc70c09e5a7f9cfd211aab6b02f2ba"
+      ],
+      "observations": [
+        {
+          "snapshot_id": "archive-2026-11-26",
+          "observed_at": "2026-11-26T13:51:33.013993+00:00",
+          "origin": "snapshot",
+          "source_url": "https://clinicaltrials.gov/study/NCT04898634"
+        },
+        {
+          "snapshot_id": "5ca9339dc0904efdbb098f0cde84a210",
+          "observed_at": "2026-11-26T13:55:48.864536+00:00",
+          "origin": "replay",
+          "source_url": "https://clinicaltrials.gov/study/NCT04898634"
+        }
+      ],
+      "effect_on_priority": "Требуется экспертная оценка"
+    },
+    {
+      "type": "registry_update",
+      "value": "RECRUITING",
+      "event_date": "2026-11-03",
+      "publication_date": "2026-11-03",
+      "id": "282a968a7a43e340227575165cd6e123c578a9c4d17ba89b6de10963dc7dff71",
+      "entity_id": "trial:NCT05818683",
+      "title": "A Study of Pasritamig (JNJ-78278343) in Combination With Other Agents for Metastatic Prostate Cancer",
+      "date_basis": "event_date",
+      "molecules": [
+        "pasritamig"
+      ],
+      "sources": [
+        "ctgov-search"
+      ],
+      "evidence_ids": [
+        "f933c21bb9bd6243f10c9e34d72afc27ee1a8dfc9ad3710964a0900c6335ebd1"
+      ],
+      "observations": [
+        {
+          "snapshot_id": "4203d5ec8ff34bb89fd5599a51400ca6",
+          "observed_at": "2026-11-26T13:58:04.445215+00:00",
+          "origin": "search",
+          "source_url": "https://clinicaltrials.gov/study/NCT05818683"
+        },
+        {
+          "snapshot_id": "d3d98e6da35f4001a1eef6f65747258b",
+          "observed_at": "2026-11-26T14:49:58.730428+00:00",
+          "origin": "search",
+          "source_url": "https://clinicaltrials.gov/study/NCT05818683"
+        }
+      ],
+      "effect_on_priority": "Требуется экспертная оценка"
+    },
+    {
+      "type": "registry_update",
+      "value": "JPRN record updated",
+      "event_date": "2026-08-14",
+      "publication_date": "2026-08-14",
+      "id": "9f5cd011d20ece8a3cc1af00f8751fb75328becfc690bb50fa3577edb66b44b6",
+      "entity_id": "trial:2025-522713-29-00",
+      "title": "患者様やご家族など一般の方向け臨床・治癒情報サイト 臨床研究情報ポータルサイト",
+      "date_basis": "event_date",
+      "molecules": [
+        "pasritamig"
+      ],
+      "sources": [
+        "jprn"
+      ],
+      "evidence_ids": [
+        "03071e87e5519dedcf2c89649b2d898b061e67d884db10b47825f448720ab0cf"
+      ],
+      "observations": [
+        {
+          "snapshot_id": "db25ab31ffe04a168ea2b7fe315a2f26",
+          "observed_at": "2026-11-26T14:41:25.166947+00:00",
+          "origin": "search",
+          "source_url": "https://rctportal.mhlw.go.jp/detail/jr?trial_id=jRCT2031250582"
+        }
+      ],
+      "effect_on_priority": "Требуется экспертная оценка"
+    },
+    {
+      "type": "regulatory_event",
+      "event_date": "2026-07-31",
+      "publication_date": null,
+      "value": "AP",
+      "submission_type": "SUPPL",
+      "submission_number": "37",
+      "documents": [
+        {
+          "id": "86783",
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/215833Orig1s037ltr.pdf",
+          "date": "20260804",
+          "type": "Letter"
+        },
+        {
+          "id": "86801",
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s037lbl.pdf",
+          "date": "20260804",
+          "type": "Label"
+        }
+      ],
+      "id": "1b95550cb6f8f32b064feced6e270f92ffb51ac126bb9be467b9fe4886f7dadc",
+      "entity_id": "regulatory:NDA215833",
+      "title": "NDA215833",
+      "date_basis": "event_date",
+      "molecules": [
+        "pluvicto"
+      ],
+      "sources": [
+        "drugs-fda",
+        "openfda"
+      ],
+      "evidence_ids": [
+        "269197ddcc21bd408fdd2cd011a28aa11fde45a2384e868972422f9223ca1d6e",
+        "d22a158694c0fb735d03fd215b96f6a41ba8790df4b0a52e4a10a94b7e4c9f57"
+      ],
+      "observations": [
+        {
+          "snapshot_id": "archive-2026-11-26",
+          "observed_at": "2026-11-26T13:51:33.013993+00:00",
+          "origin": "snapshot",
+          "source_url": "https://api.fda.gov/drug/drugsfda.json"
+        },
+        {
+          "snapshot_id": "5ca9339dc0904efdbb098f0cde84a210",
+          "observed_at": "2026-11-26T13:55:48.864536+00:00",
+          "origin": "replay",
+          "source_url": "https://api.fda.gov/drug/drugsfda.json"
+        },
+        {
+          "snapshot_id": "11edda4219794da3ac9feca9f5e1d2da",
+          "observed_at": "2026-11-26T14:41:29.441945+00:00",
+          "origin": "search",
+          "source_url": "https://www.fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files"
+        },
+        {
+          "snapshot_id": "b386de50d8fd41b1af3af66396fa1e0b",
+          "observed_at": "2026-11-26T14:49:58.765040+00:00",
+          "origin": "search",
+          "source_url": "https://api.fda.gov/drug/drugsfda.json"
+        }
+      ],
+      "effect_on_priority": "Требуется экспертная оценка"
+    },
+    {
+      "type": "registry_update",
+      "value": "TERMINATED",
+      "event_date": "2026-05-15",
+      "publication_date": "2026-05-15",
+      "id": "9f56eff4296412f74c491d28105b8027e9ad07511cbe73c740c7cbdbd488e66b",
+      "entity_id": "trial:NCT00183937",
+      "title": "Study of Bortezomib and Docetaxel for Patients With Hormone Refractory Prostate Cancer",
+      "date_basis": "event_date",
+      "molecules": [],
+      "sources": [
+        "ctgov-search"
+      ],
+      "evidence_ids": [
+        "247d01374f4b71a843534917d7fd12b5b5b880b100157f9c9a6c0bd3c839383d"
+      ],
+      "observations": [
+        {
+          "snapshot_id": "archive-2026-11-26",
+          "observed_at": "2026-11-26T13:51:33.013993+00:00",
+          "origin": "snapshot",
+          "source_url": "https://clinicaltrials.gov/study/NCT00183937"
+        }
+      ],
+      "effect_on_priority": "Требуется экспертная оценка"
+    },
+    {
+      "type": "regulatory_event",
+      "event_date": "2026-04-07",
+      "publication_date": null,
+      "value": "AP",
+      "submission_type": "SUPPL",
+      "submission_number": "35",
+      "documents": [
+        {
+          "id": "85656",
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/215833Orig1s035ltr.pdf",
+          "date": "20260409",
+          "type": "Letter"
+        },
+        {
+          "id": "85667",
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s035lbl.pdf",
+          "date": "20260410",
+          "type": "Label"
+        }
+      ],
+      "id": "822d8d3bdc7088bcb47776a3dd3d615806c33163b46442c88d69e43149735032",
+      "entity_id": "regulatory:NDA215833",
+      "title": "NDA215833",
+      "date_basis": "event_date",
+      "molecules": [
+        "pluvicto"
+      ],
+      "sources": [
+        "drugs-fda",
+        "openfda"
+      ],
+      "evidence_ids": [
+        "269197ddcc21bd408fdd2cd011a28aa11fde45a2384e868972422f9223ca1d6e",
+        "d22a158694c0fb735d03fd215b96f6a41ba8790df4b0a52e4a10a94b7e4c9f57"
+      ],
+      "observations": [
+        {
+          "snapshot_id": "archive-2026-11-26",
+          "observed_at": "2026-11-26T13:51:33.013993+00:00",
+          "origin": "snapshot",
+          "source_url": "https://api.fda.gov/drug/drugsfda.json"
+        },
+        {
+          "snapshot_id": "5ca9339dc0904efdbb098f0cde84a210",
+          "observed_at": "2026-11-26T13:55:48.864536+00:00",
+          "origin": "replay",
+          "source_url": "https://api.fda.gov/drug/drugsfda.json"
+        },
+        {
+          "snapshot_id": "11edda4219794da3ac9feca9f5e1d2da",
+          "observed_at": "2026-11-26T14:41:29.441945+00:00",
+          "origin": "search",
+          "source_url": "https://www.fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files"
+        },
+        {
+          "snapshot_id": "b386de50d8fd41b1af3af66396fa1e0b",
+          "observed_at": "2026-11-26T14:49:58.765040+00:00",
+          "origin": "search",
+          "source_url": "https://api.fda.gov/drug/drugsfda.json"
+        }
+      ],
+      "effect_on_priority": "Требуется экспертная оценка"
+    },
+    {
+      "type": "registry_posted",
+      "value": "CDE first public posting",
+      "event_date": "2026-01-09",
+      "publication_date": "2026-01-09",
+      "id": "ac559ecd0abb6671b8b8f0dd64a5fe56545ccb5dac3b4501e8c2a927e894caf9",
+      "entity_id": "trial:CTR20255206",
+      "title": "比较Pasritamig联合多西他赛和多西他赛治疗转移性去势抵抗性前列腺癌(KLK2-PASenger)",
+      "date_basis": "event_date",
+      "molecules": [
+        "pasritamig"
+      ],
+      "sources": [
+        "cde-trials"
+      ],
+      "evidence_ids": [
+        "f98dc067035cfd67667b5d277b4e6643c72918532dd018d1057ed32ba77eda93"
+      ],
+      "observations": [
+        {
+          "snapshot_id": "browser-0fc2aed778ca27904ae89eec",
+          "observed_at": "2026-11-26T14:40:57.596499+00:00",
+          "origin": "browser",
+          "source_url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml"
+        },
+        {
+          "snapshot_id": "browser-d28056922794f428ed11656e",
+          "observed_at": "2026-11-26T14:47:57.064036+00:00",
+          "origin": "browser",
+          "source_url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml"
+        }
+      ],
+      "effect_on_priority": "Требуется экспертная оценка"
+    },
+    {
+      "type": "registry_posted",
+      "value": "Национальная запись",
+      "event_date": "2025-12-18",
+      "publication_date": null,
+      "id": "dd03c1a603e8f3d4a6aa01d724195fd49716ba64002fdfe25a64461fd3fd1ce7",
+      "entity_id": "trial:2025-522713-29-00",
+      "title": "患者様やご家族など一般の方向け臨床・治癒情報サイト 臨床研究情報ポータルサイト",
+      "date_basis": "event_date",
+      "molecules": [
+        "pasritamig"
+      ],
+      "sources": [
+        "jrct"
+      ],
+      "evidence_ids": [
+        "f1c145922ac069782a9c507f2362b174fa770add089675a4cc5a1f30d800a21e"
+      ],
+      "observations": [
+        {
+          "snapshot_id": "archive-2026-11-26",
+          "observed_at": "2026-11-26T13:51:33.013993+00:00",
+          "origin": "snapshot",
+          "source_url": "https://jrct.mhlw.go.jp/en-latest-detail/jRCT2031250582"
+        }
+      ],
+      "effect_on_priority": "Требуется экспертная оценка"
+    },
+    {
+      "type": "regulatory_event",
+      "value": "PMDA Japanese approval list",
+      "event_date": "2025-09-19",
+      "publication_date": null,
+      "id": "c8489618d7bd2ca106aee7e2b921b97dc95b295c3d68e96448e6678d182058b5",
+      "entity_id": "regulatory:pmda-jp:プルヴィクト静注|ルテチウムビピボチドテトラキセタン（177Lu）",
+      "title": "プルヴィクト静注",
+      "date_basis": "event_date",
+      "molecules": [
+        "pluvicto"
+      ],
+      "sources": [
+        "pmda"
+      ],
+      "evidence_ids": [
+        "41a26cf097c5fc9b7b8fffdb19f4dc84cc75cc666317bd436cea3e6565827c78"
+      ],
+      "observations": [
+        {
+          "snapshot_id": "79e9b389e241468da3eef9d3535b2179",
+          "observed_at": "2026-11-26T14:45:00.340836+00:00",
+          "origin": "search",
+          "source_url": "https://www.pmda.go.jp/files/000277966.xlsx"
+        }
+      ],
+      "effect_on_priority": "Требуется экспертная оценка"
+    },
+    {
+      "type": "publication",
+      "value": "Публикация",
+      "event_date": null,
+      "publication_date": "2025-06-01",
+      "id": "4d92250f9f02155442b0160c1ef68ded8c1f33d86a4ab57b6ebe30fbfa8df86d",
+      "entity_id": "doi:10.1200/jco-25-00678",
+      "title": "Pasritamig, a First-in-Class, Bispecific T-Cell Engager Targeting Human Kallikrein 2, in Metastatic Castration-Resistant Prostate Cancer: A Phase I Study",
+      "date_basis": "publication_date",
+      "molecules": [
+        "pasritamig"
+      ],
+      "sources": [
+        "europe-pmc",
+        "openalex"
+      ],
+      "evidence_ids": [
+        "2b2898ccb34d2bf69a445bca709c156ecd31c47c7f2ebced24e9da6418a31571",
+        "3df5bd1d1ca8df8b723ccad881daa7a6b37c9af3696fbd07b4d277e6fe5abcbe"
+      ],
+      "observations": [
+        {
+          "snapshot_id": "archive-2026-11-26",
+          "observed_at": "2026-11-26T13:51:33.013993+00:00",
+          "origin": "snapshot",
+          "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search"
+        },
+        {
+          "snapshot_id": "archive-2026-11-26",
+          "observed_at": "2026-11-26T13:51:33.013993+00:00",
+          "origin": "snapshot",
+          "source_url": "https://api.openalex.org/works/https://doi.org/10.1200/JCO-25-00678"
+        },
+        {
+          "snapshot_id": "5ca9339dc0904efdbb098f0cde84a210",
+          "observed_at": "2026-11-26T13:55:48.864536+00:00",
+          "origin": "replay",
+          "source_url": "https://api.openalex.org/works/https://doi.org/10.1200/JCO-25-00678"
+        }
+      ],
+      "effect_on_priority": "Требуется экспертная оценка"
+    },
+    {
+      "type": "regulatory_event",
+      "event_date": "2025-03-28",
+      "publication_date": null,
+      "value": "AP",
+      "submission_type": "SUPPL",
+      "submission_number": "24",
+      "documents": [
+        {
+          "id": "81781",
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s021,024lbl.pdf",
+          "date": "20260302",
+          "type": "Label"
+        },
+        {
+          "id": "81896",
+          "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215833Orig1s021, s024ltr.pdf",
+          "date": "20250409",
+          "type": "Letter"
+        }
+      ],
+      "id": "4fd9359e1d2a0a45630aa102eee251b7860470a41f3edd511d0c345ec7b6369d",
+      "entity_id": "regulatory:NDA215833",
+      "title": "NDA215833",
+      "date_basis": "event_date",
+      "molecules": [
+        "pluvicto"
+      ],
+      "sources": [
+        "drugs-fda",
+        "fda-oncology",
+        "openfda"
+      ],
+      "evidence_ids": [
+        "269197ddcc21bd408fdd2cd011a28aa11fde45a2384e868972422f9223ca1d6e",
+        "5d5a9f4b9339d4711975ae45005f9f3d01520d41d8218b2d28e2f7ee37cf982a",
+        "d22a158694c0fb735d03fd215b96f6a41ba8790df4b0a52e4a10a94b7e4c9f57"
+      ],
+      "observations": [
+        {
+          "snapshot_id": "archive-2026-11-26",
+          "observed_at": "2026-11-26T13:51:33.013993+00:00",
+          "origin": "snapshot",
+          "source_url": "https://api.fda.gov/drug/drugsfda.json"
+        },
+        {
+          "snapshot_id": "archive-2026-11-26",
+          "observed_at": "2026-11-26T13:51:33.013993+00:00",
+          "origin": "snapshot",
+          "source_url": "https://api.fda.gov/drug/drugsfda.json"
+        },
+        {
+          "snapshot_id": "archive-2026-11-26",
+          "observed_at": "2026-11-26T13:51:33.013993+00:00",
+          "origin": "snapshot",
+          "source_url": "https://www.fda.gov/drugs/cancer-approvals/fda-expands-pluvictos-metastatic-castration-resistant-prostate-cancer-indication"
+        },
+        {
+          "snapshot_id": "5ca9339dc0904efdbb098f0cde84a210",
+          "observed_at": "2026-11-26T13:55:48.864536+00:00",
+          "origin": "replay",
+          "source_url": "https://api.fda.gov/drug/drugsfda.json"
+        },
+        {
+          "snapshot_id": "5ca9339dc0904efdbb098f0cde84a210",
+          "observed_at": "2026-11-26T13:55:48.864536+00:00",
+          "origin": "replay",
+          "source_url": "https://api.fda.gov/drug/drugsfda.json"
+        },
+        {
+          "snapshot_id": "11edda4219794da3ac9feca9f5e1d2da",
+          "observed_at": "2026-11-26T14:41:29.441945+00:00",
+          "origin": "search",
+          "source_url": "https://www.fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files"
+        },
+        {
+          "snapshot_id": "11edda4219794da3ac9feca9f5e1d2da",
+          "observed_at": "2026-11-26T14:41:29.441945+00:00",
+          "origin": "search",
+          "source_url": "https://www.fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files"
+        },
+        {
+          "snapshot_id": "b386de50d8fd41b1af3af66396fa1e0b",
+          "observed_at": "2026-11-26T14:49:58.765040+00:00",
+          "origin": "search",
+          "source_url": "https://api.fda.gov/drug/drugsfda.json"
+        },
+        {
+          "snapshot_id": "b386de50d8fd41b1af3af66396fa1e0b",
+          "observed_at": "2026-11-26T14:49:58.765040+00:00",
+          "origin": "search",
+          "source_url": "https://api.fda.gov/drug/drugsfda.json"
+        }
+      ],
+      "effect_on_priority": "Требуется экспертная оценка",
+      "description": "расширение показания"
+    },
+    {
+      "type": "clinical_cutoff",
+      "value": "Срез данных статьи",
+      "event_date": "2025-03-07",
+      "publication_date": null,
+      "id": "2ed21a0788e2fbd5c788651402d091a23de17668d1ce0f99956edc35a90d25e5",
+      "entity_id": "evidence:PMC12288886:cutoff:2025-03-07",
+      "title": "PubMed Central",
+      "date_basis": "event_date",
+      "molecules": [
+        "pasritamig"
+      ],
+      "sources": [
+        "pmc"
+      ],
+      "evidence_ids": [
+        "803231b69ebe42cac81c851c72cd0543241c9aec3e77c658305b0ac3aaee772b"
+      ],
+      "observations": [
+        {
+          "snapshot_id": "archive-2026-11-26",
+          "observed_at": "2026-11-26T13:51:33.013993+00:00",
+          "origin": "snapshot",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12288886/"
+        }
+      ],
+      "effect_on_priority": "Требуется экспертная оценка"
+    }
+  ],
+  "undated_observations_excluded": 10,
+  "note": "Дата обновления реестра не означает новый клинический результат. Неизвестная дата решения не заменяется датой публикации."
+}

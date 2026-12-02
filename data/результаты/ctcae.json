@@ -1,0 +1,13 @@
+{
+  "source": "NCI CTCAE",
+  "checked_on": "2026-11-26",
+  "query_file": "../запросы/ctcae.json",
+  "status": "reference",
+  "evidence_url": "https://dctd.cancer.gov/about/news-events/news/2026-news/ctcae-updated-version-6",
+  "observation": {
+    "vocabulary": "CTCAE",
+    "version": "6.0",
+    "mapping_available_from": "5.0"
+  },
+  "interpretation": "Запись справочника не устанавливает частоту явления. В досье она связывается с данными конкретной группы."
+}

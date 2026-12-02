@@ -1,0 +1,9 @@
+{
+  "source": "Официальное опубликование правовых актов",
+  "method": "lookup",
+  "entry_url": "https://publication.pravo.gov.ru/",
+  "query": "Постановление Правительства РФ от 29.12.2025 № 2188",
+  "steps": "Ищите по дате, номеру и органу. Сопоставьте заголовок документа и актуальные изменения. Для финансирования конкретной схемы укажите нужное приложение, регион и год тарифа.",
+  "save_fields": "номер, дата, период, редакция, приложение, вид помощи",
+  "control_url": "https://sfr.gov.ru/files/rehabilitation_centers/topaz/Prilojenie_5_Postanovlenie_Pravitelstva_Rossiyskoy_Federatsii_ot_29_dekabrya_2025_g_N_2188.pdf"
+}

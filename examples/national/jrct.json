@@ -1,0 +1,298 @@
+{
+  "run_id": "a3f8063959624de6ac7ddf24ee55da43",
+  "mode": "search",
+  "query": "pasritamig",
+  "started_at": "2026-11-26T14:41:23.515701+00:00",
+  "finished_at": "2026-11-26T14:41:31.490316+00:00",
+  "since": null,
+  "until": null,
+  "results": [
+    {
+      "source_id": "jrct",
+      "status": "ok",
+      "query": "pasritamig",
+      "records": [
+        {
+          "id": "jRCT2011260060",
+          "title": "A Phase 3 Randomized Trial Comparing Ramantamig and Daratumumab (Ramantamig-D) Versus Daratumumab, Bortezomib, Lenalidomide, and Dexamethasone (DVRd) Followed by Autologous Stem Cell Transplant (ASCT) and Daratumumab and Lenalidomide (DR) Maintenance (DVRd + high-dose therapy [HDT] + ASCT + DR) in Participants With Newly Diagnosed Multiple Myeloma Who Are Transplant Eligible (TRIlogy-6)",
+          "url": "https://jrct.mhlw.go.jp/en-latest-detail/jRCT2011260060",
+          "raw": {
+            "_connector": "national-v1",
+            "source_id": "jrct",
+            "kind": "trial",
+            "identifiers": [
+              "trial:JRCT2011260060"
+            ],
+            "title": "A Phase 3 Randomized Trial Comparing Ramantamig and Daratumumab (Ramantamig-D) Versus Daratumumab, Bortezomib, Lenalidomide, and Dexamethasone (DVRd) Followed by Autologous Stem Cell Transplant (ASCT) and Daratumumab and Lenalidomide (DR) Maintenance (DVRd + high-dose therapy [HDT] + ASCT + DR) in Participants With Newly Diagnosed Multiple Myeloma Who Are Transplant Eligible (TRIlogy-6)",
+            "source_url": "https://jrct.mhlw.go.jp/en-latest-detail/jRCT2011260060",
+            "fields": {
+              "status": "Pending",
+              "phases": [
+                "PHASE3"
+              ],
+              "phase_source_text": "3",
+              "first_posted_at": "2026-11-18",
+              "registry_updated_at": "2026-11-18",
+              "anticipated_start_date": "2027-01-22",
+              "sponsor": "Janssen Pharmaceutical K.K.",
+              "enrollment_target": "1000",
+              "conditions": [
+                "Multiple Myeloma"
+              ],
+              "intervention_text": "Arm: Experimental: Arm A: Ramantamig and Daratumumab (Ramantamig-D) Participants will receive subcutaneous (SC) dose of ramantamig-D. Active Comparator: Arm B: DVRd+ HDT+ ASCT+ DR Participants will receive Daratumumab, Bortezomib, Lenalidomide, and Dexamethasone (DVRd) along with High-Dose Therapy (HDT), Autologous Stem Cell Transplantation (ASCT) and Daratumumab and Lenalidomide (DR) maintenance for 2 years or until progressive disease (PD) or intolerable toxicity whichever occurs first. Participants will have the option to continue lenalidomide and/or daratumumab maintenance therapy beyond 2 years, until PD, at the investigator's discretion and sponsor approval. Drug: Ramantamig Ramantamig will be administered as subcutaneous (SC) injection. Other Names: - JNJ-79635322 Drug: Daratumumab Daratumumab will be administered as SC injection. Other Names: - JNJ-54767414 Drug: Bortezomib Bortezomib will be administered as SC injection. Drug: Lenalidomide Lenalidomide will be administered orally. Drug: Dexamethasone Dexamethasone will be administered orally or intravenously (IV). Drug: HDT+ASCT HDT and ASCT will be performed as per standard of care.",
+              "study_type": "Interventional",
+              "primary_outcomes_text": "1. Progression-Free Survival (PFS) PFS as assessed by a validated computerized algorithm is defined as the duration from the date of randomization to either confirmed progressive disease (PD) or death, whichever occurs first. PD will be determined according to international myeloma working group (IMWG) response criteria. Time Frame: Up to approximately 10 years 2. Percentage of Participants Achieving 12-Month Minimal Residual Disease (MRD)-Negative Complete Response (CR) 12-month MRD-negative CR is defined as participants who achieve MRD-negative status at 12 months (plus minus [+-] 3 months) from randomization, as determined by next-generation sequencing (NGS), prior to PD or subsequent antimyeloma therapy (including autologous stem cell transplantation [ASCT]). Time Frame: Up to approximately 12 months",
+              "secondary_ids": [],
+              "countries": [
+                "Japan"
+              ],
+              "source_fields": {
+                "Date of registration": "Nov. 18, 2026",
+                "Last modified on": "Nov. 18, 2026",
+                "Trial ID": "jRCT2011260060",
+                "Scientific Title": "A Phase 3 Randomized Trial Comparing Ramantamig and Daratumumab (Ramantamig-D) Versus Daratumumab, Bortezomib, Lenalidomide, and Dexamethasone (DVRd) Followed by Autologous Stem Cell Transplant (ASCT) and Daratumumab and Lenalidomide (DR) Maintenance (DVRd + high-dose therapy [HDT] + ASCT + DR) in Participants With Newly Diagnosed Multiple Myeloma Who Are Transplant Eligible (TRIlogy-6)",
+                "Public Title": "A Trial Comparing Ramantamig and Daratumumab (Ramantamig-D) Versus Daratumumab, Bortezomib, Lenalidomide, and Dexamethasone in Participants With Newly Diagnosed Multiple Myeloma Who Are Transplant Eligible",
+                "Contact for Scientific Queries": "Name",
+                "Affiliation": "Janssen Pharmaceutical K.K.",
+                "Address": "5-2, Nishi-kanda 3-chome, Chiyoda-ku, Tokyo",
+                "Telephone": "+81-120-183-275",
+                "E-mail": "DL-JANJP-JCO_TL_TSG_EMP@ITS.JNJ.com",
+                "Contact for Public Queries": "Name",
+                "Recruitment status": "Pending",
+                "Anticipated date of first enrollment": "Jan. 22, 2027",
+                "Target sample size": "1000",
+                "Study Type": "Interventional",
+                "Study Design": "allocation",
+                "masking": "open(masking not used)",
+                "control": "active control",
+                "assignment": "parallel assignment",
+                "purpose": "treatment purpose",
+                "Key inclusion & exclusion criteria": "Inclusion Criteria",
+                "Exclusion Criteria": "- History of uncontrolled illness, including but not limited to: a. Acute diffuse infiltrative pulmonary disease, b. chronic obstructive pulmonary disease (COPD) with an forced expiratory volume in 1 second (FEV1) less than (<)50 percent (%) of predicted, c. Moderate or severe persistent asthma within the past 2 years or uncontrolled asthma of any classification, d. Evidence of active systemic viral, fungal, or bacterial infection requiring systemic antiviral, antifungal, or antimicrobial therapy, e. Active autoimmune disease requiring systemic immunosuppressive therapy within 6 months before start of trial intervention. Exception: Participants with vitiligo, controlled type I diabetes, and prior autoimmune thyroid disease that is currently euthyroid based on clinical symptoms and laboratory testing are eligible regardless of when these conditions were diagnosed, f. Disabling psychiatric conditions (for example, alcohol or drug abuse), severe dementia, or altered mental status, g. Stroke, transient ischemic attack, or seizure within 6 months prior to randomization, h. Peripheral neuropathy or neuropathic pain Grade 2 or higher, as defined by the national cancer institute (NCI) common terminology criteria for adverse events (CTCAE) version 6.0 - Received any prior or current systemic therapy or stem cell transplant for any plasma cell dyscrasia, such as, but not limited to, smoldering MM, with the exception of emergency use of a short course of corticosteroids. Participants are allowed corticosteroids not exceeding greater than (>) 160 milligram (mg) of dexamethasone (or equivalent) within 14 days prior to trial intervention - Received a strong cytochrome P450 (CYP3A4) inducer within 5 half-lives prior to randomization - Concurrent use of any investigational agent within 30 days or 5 half-lives of the respective drug/investigational medicinal product (IMP) (whichever is longer) before randomization or currently enrolled in an investigational trial - Radiotherapy on measurable soft tissue plasmacytoma(s) is not permitted even in the setting of palliation for symptomatic management. However, if the radiation is given for palliative purposes and the radiation portal covers less than or equal to (<=) 5% of the bone marrow reserve, the participant is eligible irrespective of the end date of radiotherapy",
+                "Age Minimum": "18age old over",
+                "Age Maximum": "No limit",
+                "Gender": "Both",
+                "Health Condition(s) or Problem(s) Studied": "Multiple Myeloma",
+                "Intervention(s)": "Arm: Experimental: Arm A: Ramantamig and Daratumumab (Ramantamig-D) Participants will receive subcutaneous (SC) dose of ramantamig-D. Active Comparator: Arm B: DVRd+ HDT+ ASCT+ DR Participants will receive Daratumumab, Bortezomib, Lenalidomide, and Dexamethasone (DVRd) along with High-Dose Therapy (HDT), Autologous Stem Cell Transplantation (ASCT) and Daratumumab and Lenalidomide (DR) maintenance for 2 years or until progressive disease (PD) or intolerable toxicity whichever occurs first. Participants will have the option to continue lenalidomide and/or daratumumab maintenance therapy beyond 2 years, until PD, at the investigator's discretion and sponsor approval. Drug: Ramantamig Ramantamig will be administered as subcutaneous (SC) injection. Other Names: - JNJ-79635322 Drug: Daratumumab Daratumumab will be administered as SC injection. Other Names: - JNJ-54767414 Drug: Bortezomib Bortezomib will be administered as SC injection. Drug: Lenalidomide Lenalidomide will be administered orally. Drug: Dexamethasone Dexamethasone will be administered orally or intravenously (IV). Drug: HDT+ASCT HDT and ASCT will be performed as per standard of care.",
+                "Primary Outcome(s)": "1. Progression-Free Survival (PFS) PFS as assessed by a validated computerized algorithm is defined as the duration from the date of randomization to either confirmed progressive disease (PD) or death, whichever occurs first. PD will be determined according to international myeloma working group (IMWG) response criteria. Time Frame: Up to approximately 10 years 2. Percentage of Participants Achieving 12-Month Minimal Residual Disease (MRD)-Negative Complete Response (CR) 12-month MRD-negative CR is defined as participants who achieve MRD-negative status at 12 months (plus minus [+-] 3 months) from randomization, as determined by next-generation sequencing (NGS), prior to PD or subsequent antimyeloma therapy (including autologous stem cell transplantation [ASCT]). Time Frame: Up to approximately 12 months",
+                "Secondary Outcome(s)": "Refer to Appendix",
+                "Primary Sponsor": "Janssen Pharmaceutical K.K.",
+                "Name of Certified Review Board": "Sapporo Medical Association's IRB(Institutional Review Board)",
+                "E-Mail": "chiken@spmed.or.jp",
+                "Approval Status": "Approval",
+                "Date of approval": "Nov. 10, 2026",
+                "Plan to share IPD": "Yes",
+                "Plan description": "The data sharing policy of Johnson & Johnson Innovative Medicine is available at www.innovativemedicine.jnj.com/our-innovation/clinical-trials/transparency. As noted on this site, requests for access to the study data can be submitted through Yale Open Data Access (YODA) Project site at yoda.yale.edu",
+                "Countries of Recruitment（Except Japan）": "none"
+              },
+              "irb_approval_date": "2026-11-10",
+              "irb_note": "Date of approval belongs to the review board section; not marketing authorization"
+            },
+            "events": [
+              {
+                "type": "registry_posted",
+                "value": "jRCT registration",
+                "event_date": "2026-11-18",
+                "publication_date": "2026-11-18"
+              },
+              {
+                "type": "registry_update",
+                "value": "Pending",
+                "event_date": "2026-11-18",
+                "publication_date": "2026-11-18"
+              }
+            ]
+          },
+          "evidence": [
+            {
+              "url": "https://jrct.mhlw.go.jp/search?language=en&searched=1&page=1&free=pasritamig+JNJ-78278343&free_op=1",
+              "retrieved_at": "2026-11-26T14:41:28.106391+00:00",
+              "saved_at": 1795704088.106404,
+              "sha256": "5152541b68c21f18f74487fc5503b2e341a70116243ad93b20a0a73a0d0df6bc",
+              "content_type": "text/html; charset=UTF-8",
+              "http_status": 200,
+              "cached": false,
+              "file": "national-raw/5152541b68c21f18f74487fc5503b2e341a70116243ad93b20a0a73a0d0df6bc.bin"
+            },
+            {
+              "url": "https://jrct.mhlw.go.jp/en-latest-detail/jRCT2011260060",
+              "retrieved_at": "2026-11-26T14:41:30.083803+00:00",
+              "saved_at": 1795704090.0838184,
+              "sha256": "dd4160b43c727d8ea16b0afd86426d54c28105bbac3ee0664a97317d40da489f",
+              "content_type": "text/html; charset=UTF-8",
+              "http_status": 200,
+              "cached": false,
+              "file": "national-raw/dd4160b43c727d8ea16b0afd86426d54c28105bbac3ee0664a97317d40da489f.bin"
+            }
+          ]
+        },
+        {
+          "id": "jRCT2031260671",
+          "title": "A Phase 3, Randomized, Open-label, Multicenter Trial of Amivantamab as Sequential Therapy following Definitive, Platinum-based, Concurrent Chemoradiotherapy, in Participants with Unresected Locally Advanced Head and Neck Squamous Cell Carcinoma (OrigAMI-6)",
+          "url": "https://jrct.mhlw.go.jp/en-latest-detail/jRCT2031260671",
+          "raw": {
+            "_connector": "national-v1",
+            "source_id": "jrct",
+            "kind": "trial",
+            "identifiers": [
+              "trial:JRCT2031260671"
+            ],
+            "title": "A Phase 3, Randomized, Open-label, Multicenter Trial of Amivantamab as Sequential Therapy following Definitive, Platinum-based, Concurrent Chemoradiotherapy, in Participants with Unresected Locally Advanced Head and Neck Squamous Cell Carcinoma (OrigAMI-6)",
+            "source_url": "https://jrct.mhlw.go.jp/en-latest-detail/jRCT2031260671",
+            "fields": {
+              "status": "Pending",
+              "phases": [
+                "PHASE3"
+              ],
+              "phase_source_text": "3",
+              "first_posted_at": "2026-11-12",
+              "registry_updated_at": "2026-11-12",
+              "anticipated_start_date": "2027-02-16",
+              "sponsor": "Janssen Pharmaceutical K.K.",
+              "enrollment_target": "850",
+              "conditions": [
+                "Squamous Cell Carcinoma of Head and Neck"
+              ],
+              "intervention_text": "Experimental: Arm A: Amivantamab Participants will receive amivantamab. Active Comparator: Arm B: Observation Participants will undergo observation (Current SoC). Assigned Interventions Drug: JNJ-61186372 (Amivantamab) Amivantamab will be administered.",
+              "study_type": "Interventional",
+              "primary_outcomes_text": "1. Event-Free Survival (EFS) Assessed by Blinded Independent Central Review (BICR) EFS is defined as the time from randomization to the first occurrence of the EFS event determined by BICR. Time Frame: Up to 35 months",
+              "secondary_ids": [],
+              "countries": [
+                "Japan"
+              ],
+              "source_fields": {
+                "Date of registration": "Nov. 12, 2026",
+                "Last modified on": "Nov. 12, 2026",
+                "Trial ID": "jRCT2031260671",
+                "Scientific Title": "A Phase 3, Randomized, Open-label, Multicenter Trial of Amivantamab as Sequential Therapy following Definitive, Platinum-based, Concurrent Chemoradiotherapy, in Participants with Unresected Locally Advanced Head and Neck Squamous Cell Carcinoma (OrigAMI-6)",
+                "Public Title": "A Study of Amivantamab for Participants with Unresected Locally Advanced Head and Neck Cancer following Chemoradiotherapy",
+                "Contact for Scientific Queries": "Name",
+                "Affiliation": "Janssen Pharmaceutical K.K.",
+                "Address": "5-2, Nishi-kanda 3-chome, Chiyoda-ku, Tokyo",
+                "Telephone": "+81-120-183-275",
+                "E-mail": "DL-JANJP-JCO_TL_TSG_EMP@ITS.JNJ.com",
+                "Contact for Public Queries": "Name",
+                "Recruitment status": "Pending",
+                "Anticipated date of first enrollment": "Feb. 16, 2027",
+                "Target sample size": "850",
+                "Study Type": "Interventional",
+                "Study Design": "allocation",
+                "masking": "open(masking not used)",
+                "control": "no treatment control/standard of care control",
+                "assignment": "parallel assignment",
+                "purpose": "treatment purpose",
+                "Key inclusion & exclusion criteria": "Inclusion Criteria",
+                "Exclusion Criteria": "- Prior radiotherapy (RT), systemic therapy, targeted therapy, surgery, induction therapy, or neoadjuvant therapy for HNSCC that is not part of definitive concurrent chemoradiotherapy (CRT) - Prior use of any anti-epidermal growth factor receptor (EGFR) or anti-mesenchymal-epithelial transition (MET) therapy - Residual disease of L/A HNSCC at screening that needs immediate salvage surgery or neck dissection after definitive concurrent CRT administration - Have a distant metastasis of HNSCC at any time prior to randomization - L/A HNSCC was treated and is recurrent prior to randomization - Ongoing toxicities of CTCAE Grade greater than or equal to (>=)3 prior to randomization - History of uncontrolled illness",
+                "Age Minimum": "18age old over",
+                "Age Maximum": "No limit",
+                "Gender": "Both",
+                "Health Condition(s) or Problem(s) Studied": "Squamous Cell Carcinoma of Head and Neck",
+                "Intervention(s)": "Experimental: Arm A: Amivantamab Participants will receive amivantamab. Active Comparator: Arm B: Observation Participants will undergo observation (Current SoC). Assigned Interventions Drug: JNJ-61186372 (Amivantamab) Amivantamab will be administered.",
+                "Primary Outcome(s)": "1. Event-Free Survival (EFS) Assessed by Blinded Independent Central Review (BICR) EFS is defined as the time from randomization to the first occurrence of the EFS event determined by BICR. Time Frame: Up to 35 months",
+                "Secondary Outcome(s)": "2. Overall Survival (OS) OS is defined as time from the date of randomization to the date of death due to any cause. Time Frame: Up to 53 months 3. Progression-Free Survival (PFS) Using RECIST Version 1.1, as Assessed by BICR PFS is defined as the time from randomization until the date of objective disease progression or death (due to any cause), whichever comes first, based on BICR assessment using RECIST v1.1, regardless of treatment discontinuation or start of subsequent anticancer therapy. Time Frame: Up to 43 months 4. Time From Randomization to Loco-Regional Progression (TLRP by BICR) Locoregional progression is defined as the first occurrence of progression at the site of the primary tumor or the loco-regional lymph nodes, either according to RECIST 1.1 as assessed by BICR or based on clinical assessment by the investigator (confirmed histologically or cytologically), whichever occurs first. Time Frame: Up to 43 months 5. Time From Randomization to Distant Progression (TDP by BICR) Distant progression is defined as the first occurrence of progression at distant organ/tissue, either according to RECIST 1.1 as assessed by BICR or based on clinical assessment by the investigator (confirmed histologically or cytologically), whichever occurs first. Time Frame: Up to 43 months 6. Percentage of Participants With Radical Salvage Surgery Percentage of participants with radical salvage surgery will be reported. Time Frame: Up to 18 months 7. Progression-Free Survival 2 (PFS2) PFS2 is defined as the time from randomization until the date of second objective disease progression, (after initiation of subsequent systemic anticancer therapy), based on investigator assessment (after that used for PFS) or death, whichever comes first. Time Frame: Up to 43 months 8. Number of Participants with Treatment-Emergent Adverse Events (TEAEs) TEAE is defined as any new or worsening adverse event (AE) occurring at or after the initial administration of study treatment through the day of last dose plus 30 days, or through end of observation, or prior to the start of subsequent anticancer therapy, whichever is earlier. Time Frame: Up to 53 months 9. Number of Participants with Laboratory Abnormalities Blood samples will be collected to determine the laboratory (serum chemistry and hematology) abnormalities. Time Frame: Up to 53 months 10. Change from Baseline in Symptoms, Functioning, and Overall HRQoL, as Measured by the European Organisation for Research and Treatment of Cancer Quality of Life Questionnaire Head and Neck Module 43 (EORTC QLQ-HN43) Scale Score EORTC QLQ-HN43, is a self-administered, 43-item questionnaire measuring the health-related quality of life (HRQoL) of participants with head and neck cancer. EORTC QLQ-HN43 includes 19 scales (anxiety, body image, coughing, dry mouth and sticky saliva, neurological problems, opening mouth, pain in the mouth, social contact, problems with senses, shoulder problems, skin problems, swelling in the neck, social eating, speech, swallowing, sexuality, problems with teeth, weight loss, and problems with wound healing). Responses to items are rated on a 4-point Likert response scale ranging from 1 \"Not at all\" to 4 \"Very much\". Higher scores indicate worse health outcomes. Time Frame: Up to 53 months 11. Change from Baseline in Symptoms, Functioning, and Overall HRQoL, as Measured by the EORTC QLQ-30 Scale Score EORTC QLQ-C30, is a self-administered, 30-item questionnaire measuring the HRQoL of participants with cancer. EORTC QLQ-C30 includes 3 symptom scales (fatigue, pain, and nausea and vomiting), and 6 single items (dyspnea, insomnia, appetite loss, constipation, diarrhea, and financial difficulties). Responses to items 1-28 are rated on a 4-point Likert response scale ranging from 1 \"Not at all\" to 4 \"Very much\". Two global health status items are rated on a 7-point numeric rating scale from 1 \"Very Poor\" to 7 \"Excellent.\" Higher scores indicate greater functioning, better global health status, or more severe symptoms. Time Frame: Up to 53 months 12. Serum Concentration of Amivantamab Serum concentrations of amivantamab will be analyzed. Time Frame: Up to 18 months 13. Number of Participants with Serum Anti-Amivantamab Antibodies Participants who are positive to serum anti-amivantamab antibodies will be reported. Time Frame: Up to 18 months",
+                "Primary Sponsor": "Janssen Pharmaceutical K.K.",
+                "Name of Certified Review Board": "Tokyo Medical University Hospital Institutional Review Board",
+                "Approval Status": "Not approval",
+                "Plan to share IPD": "Yes",
+                "Plan description": "The data sharing policy of Johnson & Johnson Innovative Medicine is available at www.innovativemedicine.jnj.com/our-innovation/clinical-trials/transparency. As noted on this site, requests for access to the study data can be submitted through Yale Open Data Access (YODA) Project site at yoda.yale.edu",
+                "Countries of Recruitment（Except Japan）": "none"
+              },
+              "irb_note": "Date of approval belongs to the review board section; not marketing authorization"
+            },
+            "events": [
+              {
+                "type": "registry_posted",
+                "value": "jRCT registration",
+                "event_date": "2026-11-12",
+                "publication_date": "2026-11-12"
+              },
+              {
+                "type": "registry_update",
+                "value": "Pending",
+                "event_date": "2026-11-12",
+                "publication_date": "2026-11-12"
+              }
+            ]
+          },
+          "evidence": [
+            {
+              "url": "https://jrct.mhlw.go.jp/search?language=en&searched=1&page=1&free=pasritamig+JNJ-78278343&free_op=1",
+              "retrieved_at": "2026-11-26T14:41:28.106391+00:00",
+              "saved_at": 1795704088.106404,
+              "sha256": "5152541b68c21f18f74487fc5503b2e341a70116243ad93b20a0a73a0d0df6bc",
+              "content_type": "text/html; charset=UTF-8",
+              "http_status": 200,
+              "cached": false,
+              "file": "national-raw/5152541b68c21f18f74487fc5503b2e341a70116243ad93b20a0a73a0d0df6bc.bin"
+            },
+            {
+              "url": "https://jrct.mhlw.go.jp/en-latest-detail/jRCT2031260671",
+              "retrieved_at": "2026-11-26T14:41:31.457045+00:00",
+              "saved_at": 1795704091.4570546,
+              "sha256": "6de19ed467b2d303475323e03ed14aabc145d87d304da5afc0f913467064ed01",
+              "content_type": "text/html; charset=UTF-8",
+              "http_status": 200,
+              "cached": false,
+              "file": "national-raw/6de19ed467b2d303475323e03ed14aabc145d87d304da5afc0f913467064ed01.bin"
+            }
+          ]
+        }
+      ],
+      "returned": 2,
+      "total": 123,
+      "has_more": true,
+      "evidence": [
+        {
+          "url": "https://jrct.mhlw.go.jp/search?language=en&searched=1&page=1&free=pasritamig+JNJ-78278343&free_op=1",
+          "retrieved_at": "2026-11-26T14:41:28.106391+00:00",
+          "saved_at": 1795704088.106404,
+          "sha256": "5152541b68c21f18f74487fc5503b2e341a70116243ad93b20a0a73a0d0df6bc",
+          "content_type": "text/html; charset=UTF-8",
+          "http_status": 200,
+          "cached": false,
+          "file": "national-raw/5152541b68c21f18f74487fc5503b2e341a70116243ad93b20a0a73a0d0df6bc.bin"
+        },
+        {
+          "url": "https://jrct.mhlw.go.jp/en-latest-detail/jRCT2011260060",
+          "retrieved_at": "2026-11-26T14:41:30.083803+00:00",
+          "saved_at": 1795704090.0838184,
+          "sha256": "dd4160b43c727d8ea16b0afd86426d54c28105bbac3ee0664a97317d40da489f",
+          "content_type": "text/html; charset=UTF-8",
+          "http_status": 200,
+          "cached": false,
+          "file": "national-raw/dd4160b43c727d8ea16b0afd86426d54c28105bbac3ee0664a97317d40da489f.bin"
+        },
+        {
+          "url": "https://jrct.mhlw.go.jp/en-latest-detail/jRCT2031260671",
+          "retrieved_at": "2026-11-26T14:41:31.457045+00:00",
+          "saved_at": 1795704091.4570546,
+          "sha256": "6de19ed467b2d303475323e03ed14aabc145d87d304da5afc0f913467064ed01",
+          "content_type": "text/html; charset=UTF-8",
+          "http_status": 200,
+          "cached": false,
+          "file": "national-raw/6de19ed467b2d303475323e03ed14aabc145d87d304da5afc0f913467064ed01.bin"
+        }
+      ],
+      "scope": "jRCT public search and English trial cards",
+      "notes": [
+        "Dates filtered locally by registration/update after fetching records",
+        "Bounded to five result pages and five full detail cards; further rows keep only actual list fields",
+        "CSV bulk-download/consent flow is not used"
+      ],
+      "connector": {
+        "country": "Japan",
+        "channel": "public_html_search",
+        "scope": "jRCT public search and English trial cards"
+      },
+      "terms_used": [
+        "pasritamig",
+        "JNJ-78278343"
+      ],
+      "rows_examined": 2,
+      "period_filtered": false
+    }
+  ],
+  "summary": {
+    "ok": 1
+  }
+}

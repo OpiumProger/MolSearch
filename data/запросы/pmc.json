@@ -1,0 +1,9 @@
+{
+  "source": "PubMed Central",
+  "method": "lookup",
+  "entry_url": "https://pmc.ncbi.nlm.nih.gov/",
+  "query": "PMC12288886, таблица 4",
+  "steps": "Введите PMCID, откройте статью. В таблице 4 выберите столбец для рекомендованного режима и отдельно строки PSA50 и confirmed PSA50. Выборку для безопасности найдите в разделе Safety.",
+  "save_fields": "PMCID, таблица, группа анализа, дата среза, числитель, знаменатель и определение исхода",
+  "control_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12288886/"
+}

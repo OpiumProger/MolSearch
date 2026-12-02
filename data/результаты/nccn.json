@@ -1,0 +1,12 @@
+{
+  "source": "NCCN",
+  "checked_on": "2026-11-26",
+  "query_file": "../запросы/nccn.json",
+  "status": "unavailable",
+  "evidence_url": "https://www.nccn.org/guidelines/guidelines-detail?category=1&id=1459",
+  "observation": {
+    "licensed_guideline_obtained": false,
+    "version": null
+  },
+  "interpretation": "Профессиональный документ NCCN для этой проверки не получен. Для открытого примера разметки используйте RUSSCO."
+}

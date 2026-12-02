@@ -1,0 +1,9 @@
+{
+  "source": "jRCT",
+  "method": "lookup",
+  "entry_url": "https://jrct.mhlw.go.jp/search?language=en",
+  "query": "jRCT2031250582",
+  "steps": "Найдите номер в поле The clinical trial number. Для обзора введите JNJ-78278343, затем 前立腺癌. Откройте английскую карточку и сверьте научное название с японской версией.",
+  "save_fields": "Trial ID, дата первой регистрации, последнее изменение, фаза, препарат, контроль, когорта",
+  "control_url": "https://jrct.mhlw.go.jp/en-latest-detail/jRCT2031250582"
+}

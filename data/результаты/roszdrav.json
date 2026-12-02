@@ -1,0 +1,12 @@
+{
+  "source": "Росздравнадзор",
+  "checked_on": "2026-11-26",
+  "query_file": "../запросы/roszdrav.json",
+  "status": "reference",
+  "evidence_url": "https://www.roszdravnadzor.gov.ru/services/turnover",
+  "observation": {
+    "checked_resource": "сервис сведений о вводе в гражданский оборот",
+    "product_event": null
+  },
+  "interpretation": "Ввод конкретной серии и отзыв серии хранят отдельно от решения о регистрации. Подтверждённое событие по олапарибу в этом пакете отсутствует."
+}

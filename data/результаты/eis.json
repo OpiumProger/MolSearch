@@ -1,0 +1,16 @@
+{
+  "source": "ЕИС закупки",
+  "checked_on": "2026-11-26",
+  "query_file": "../запросы/eis.json",
+  "status": "unavailable",
+  "evidence_url": "https://zakupki.gov.ru/epz/order/notice/ea20/view/common-info.html?regNumber=0852500000126004439",
+  "observation": {
+    "notice_id": "0852500000126004439",
+    "hint_source": "https://zakupki.kontur.ru/0852500000126004439",
+    "accepted_quantity": null,
+    "accepted_amount_rub": null,
+    "contract_id": null,
+    "access_detail": "Прямой GET не прошёл проверку цепочки TLS. Официальная приёмка не прочитана."
+  },
+  "interpretation": "Номер извещения служит ориентиром поиска. Официальный документ исполнения получить в этой проверке не удалось. Пустые поля приёмки нельзя использовать как нулевую продажу."
+}

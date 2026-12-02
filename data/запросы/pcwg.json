@@ -1,0 +1,9 @@
+{
+  "source": "PCCTC / PCWG",
+  "method": "lookup",
+  "entry_url": "https://www.pcctc.org/",
+  "query": "PCWG4 recommendations prostate cancer 2026",
+  "steps": "Найдите объявление PCWG4 и перейдите к научной публикации. Для каждого исследования берите определение прогрессирования и версию, указанную авторами протокола.",
+  "save_fields": "поколение критериев, дата источника, протокольная версия, определение исхода",
+  "control_url": "https://www.pcctc.org/news/prostate-cancer-working-group-4-publishes-landmark-recommendations-in-the-journal-of-clinical-oncology/"
+}

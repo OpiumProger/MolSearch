@@ -1,0 +1,15 @@
+{
+  "source": "CTIS / EMA",
+  "checked_on": "2026-11-26",
+  "query_file": "../запросы/ctis.json",
+  "status": "verified",
+  "evidence_url": "https://euclinicaltrials.eu/ctis-public/view/2025-522713-29-00",
+  "observation": {
+    "euct": "2025-522713-29-00",
+    "protocol_code": "78278343PCR3003",
+    "combination": "pasritamig + docetaxel",
+    "comparator": "docetaxel",
+    "cohort": "mCRPC"
+  },
+  "interpretation": "Используйте европейский реестр для сверки идентичности международного протокола."
+}

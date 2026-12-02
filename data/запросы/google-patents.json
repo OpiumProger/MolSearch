@@ -1,0 +1,9 @@
+{
+  "source": "Google Patents",
+  "method": "lookup",
+  "entry_url": "https://patents.google.com/",
+  "query": "WO2004080976A1",
+  "steps": "Введите номер и перейдите в Country Status / Family. Для поиска по веществу дополните ключевые слова названием владельца, включая его прежние названия. Проверьте вид документа и приоритет.",
+  "save_fields": "WO, приоритет, национальные номера семьи, URL; статус перепроверить у ведомства",
+  "control_url": "https://patents.google.com/patent/WO2004080976A1/en"
+}

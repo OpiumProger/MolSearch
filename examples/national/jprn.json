@@ -1,0 +1,91 @@
+{
+  "run_id": "db25ab31ffe04a168ea2b7fe315a2f26",
+  "mode": "search",
+  "query": "jRCT2031250582",
+  "started_at": "2026-11-26T14:41:23.515889+00:00",
+  "finished_at": "2026-11-26T14:41:25.166947+00:00",
+  "since": null,
+  "until": null,
+  "results": [
+    {
+      "source_id": "jprn",
+      "status": "partial",
+      "query": "jRCT2031250582",
+      "records": [
+        {
+          "id": "jRCT2031250582",
+          "title": "患者様やご家族など一般の方向け臨床・治癒情報サイト 臨床研究情報ポータルサイト",
+          "url": "https://rctportal.mhlw.go.jp/detail/jr?trial_id=jRCT2031250582",
+          "raw": {
+            "_connector": "national-v1",
+            "source_id": "jprn",
+            "kind": "trial",
+            "identifiers": [
+              "trial:JRCT2031250582",
+              "trial:2025-522713-29-00",
+              "trial:NCT07225946"
+            ],
+            "title": "患者様やご家族など一般の方向け臨床・治癒情報サイト 臨床研究情報ポータルサイト",
+            "source_url": "https://rctportal.mhlw.go.jp/detail/jr?trial_id=jRCT2031250582",
+            "fields": {
+              "countries": [
+                "Japan"
+              ],
+              "first_posted_at": "2025-12-18",
+              "registry_updated_at": "2026-08-14",
+              "source_text": "転移性去勢抵抗性前立腺癌患者を対象としてヒトカリクレイン2 標的T 細胞リダイレクト抗体薬Pasritamig（JNJ-78278343）及びドセタキセルとドセタキセルを比較するランダム化非盲検第3相試験｜関連する治験情報【臨床研究情報ポータルサイト】 患者様やご家族など一般の方向け臨床・治癒情報サイト 臨床研究情報ポータルサイト ENGLISH 文字サイズ 標準 大きく 医療関係者の方向け 患者様・ご家族など一般の方向け 一般患者様向け 医療関係者向け ENGLISH クリップした情報 × 情報をクリップできます 治験情報をこちらのホームページで一時的にクリップすることが出来ます。 治験例 臨床研究実施計画番号 jRCT2031250582 最終情報更新日： 2026年8月14日 登録日：2025年12月18日 転移性去勢抵抗性前立腺癌患者を対象としてヒトカリクレイン2 標的T 細胞リダイレクト抗体薬Pasritamig（JNJ-78278343）及びドセタキセルとドセタキセルを比較するランダム化非盲検第3相試験 基本情報 進捗状況 参加者募集中 対象疾患 去勢抵抗性前立腺癌 試験開始日（予定日） 目標症例数 800 臨床研究実施国 研究のタイプ 介入の内容 JRCTで詳細を確認する 試験の内容 主要評価項目 1. CT/MRI又は骨スキャンにより測定される BICR が評価した画像診断に基づく無増悪生存期間（rPFS） CT/MRI又は骨スキャンによるrPFSはBICRによって評価され，ランダム化の日付から最初の画像診断に基づく疾患進行の日付，又は何らかの原因による死亡のいずれか早い方までの期間と定義する。 期間：最長約1年10カ月まで 副次評価項目 対象疾患 年齢（下限） 18 年齢（上限） 性別 男女両方 選択基準 除外基準 保険外併用療養費 保険外併用療養費の有無 関連情報 研究責任医師 研究責任医師以外の責任者 研究資金等の提供組織名称 他の臨床研究登録機関発行の研究番号 2025-522713-29-00 NCT07225946 問い合わせ窓口 担当者 所属機関 所属部署 郵便番号 住所 電話 FAX E-mail ※実施責任組織と研究実施場所が異なる場合があります。 詳しくは各お問い合わせ窓口の担当にお伺い下さい。 JRCTで詳細を確認する TOP このサイトについて 臨床研究について 利用規約 リンク集 お問い合わせ Copyright © Ministry of Health, Labour and Welfare, All Rights reserved. ここから先は、「 ほかサイト 」のウェブサイトとなります。[移動する]ボタンをクリックしますと別ウィンドウで表示がされます。こちらのページに戻る場合はブラウザのタブを選択ください。 移動しますか？ 移動する 移動しない 次回からこのメッセージを表示しない",
+              "discovery_source": "direct_identifier"
+            },
+            "events": [
+              {
+                "type": "registry_update",
+                "value": "JPRN record updated",
+                "event_date": "2026-08-14",
+                "publication_date": "2026-08-14"
+              }
+            ]
+          },
+          "evidence": [
+            {
+              "url": "https://rctportal.mhlw.go.jp/detail/jr?trial_id=jRCT2031250582",
+              "retrieved_at": "2026-11-26T14:41:25.142853+00:00",
+              "saved_at": 1795704085.1428642,
+              "sha256": "d554e90a4a54576cd420c159fcad14bd90b2237a17cc4bc6329ef1a420806a19",
+              "content_type": "text/html; charset=UTF-8",
+              "http_status": 200,
+              "cached": false,
+              "file": "national-raw/d554e90a4a54576cd420c159fcad14bd90b2237a17cc4bc6329ef1a420806a19.bin"
+            }
+          ]
+        }
+      ],
+      "returned": 1,
+      "total": null,
+      "has_more": false,
+      "evidence": [
+        {
+          "url": "https://rctportal.mhlw.go.jp/detail/jr?trial_id=jRCT2031250582",
+          "retrieved_at": "2026-11-26T14:41:25.142853+00:00",
+          "saved_at": 1795704085.1428642,
+          "sha256": "d554e90a4a54576cd420c159fcad14bd90b2237a17cc4bc6329ef1a420806a19",
+          "content_type": "text/html; charset=UTF-8",
+          "http_status": 200,
+          "cached": false,
+          "file": "national-raw/d554e90a4a54576cd420c159fcad14bd90b2237a17cc4bc6329ef1a420806a19.bin"
+        }
+      ],
+      "scope": "JPRN cards; keyword discovery through jRCT, not a complete independent JPRN search",
+      "notes": [
+        "Actual JPRN records fetched; keyword discovery is supplied by jRCT, so this is not an independent full JPRN search"
+      ],
+      "connector": {
+        "country": "Japan",
+        "channel": "public_html_cards",
+        "scope": "JPRN cards; keyword discovery through jRCT, not a complete independent JPRN search"
+      }
+    }
+  ],
+  "summary": {
+    "partial": 1
+  }
+}

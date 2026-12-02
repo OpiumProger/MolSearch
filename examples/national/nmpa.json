@@ -1,0 +1,97 @@
+{
+  "run_id": "6c49740f1d2644eaa793077716756afc",
+  "mode": "search",
+  "query": "Zuberitamab",
+  "started_at": "2026-11-26T14:41:25.174713+00:00",
+  "finished_at": "2026-11-26T14:41:26.218660+00:00",
+  "since": null,
+  "until": null,
+  "results": [
+    {
+      "source_id": "nmpa",
+      "status": "partial",
+      "query": "Zuberitamab",
+      "records": [
+        {
+          "id": "923520",
+          "title": "Zuberitamab Injection Approved for Marketing",
+          "url": "https://english.nmpa.gov.cn/2023-05/17/c_923520.htm",
+          "raw": {
+            "_connector": "national-v1",
+            "source_id": "nmpa",
+            "kind": "regulatory",
+            "identifiers": [
+              "regulatory:nmpa:923520"
+            ],
+            "title": "Zuberitamab Injection Approved for Marketing",
+            "source_url": "https://english.nmpa.gov.cn/2023-05/17/c_923520.htm",
+            "fields": {
+              "publication_date": "2023-05-17",
+              "source_section": "Drugs",
+              "abstract": "Recently, the Zuberitamab injection (Chinese trade name: 安瑞昔) of Zhejiang BioRay Biopharmaceutical Co., Ltd. is approved for marketing by China NMPA. This drug is indicated for the treatment of CD20 positive diffuse large B-cell lymphoma, not otherwise specified (DLBCL, NOS) for adult patients, and should be combined with standardized CHOP therapies (cyclophosphamide, doxorubicin, vincristine, prednisone).",
+              "original_publisher": "CCFDIE",
+              "countries": [
+                "China"
+              ],
+              "language": "en"
+            },
+            "events": [
+              {
+                "type": "regulatory_notice",
+                "value": "Published marketing-approval report",
+                "event_date": null,
+                "publication_date": "2023-05-17"
+              }
+            ]
+          },
+          "evidence": [
+            {
+              "url": "https://english.nmpa.gov.cn/dataservice/api/search?index=2%40NMPA&keywords=Zuberitamab&limit=2&page=1",
+              "retrieved_at": "2026-11-26T14:41:26.216520+00:00",
+              "saved_at": 1795704086.216531,
+              "sha256": "ed83ca8d5c2d3afaf9e0fb5d4bbde3edbb8d67314b6a7271d343053829176632",
+              "content_type": "application/json;charset=UTF-8",
+              "http_status": 200,
+              "cached": false,
+              "file": "national-raw/ed83ca8d5c2d3afaf9e0fb5d4bbde3edbb8d67314b6a7271d343053829176632.bin"
+            }
+          ]
+        }
+      ],
+      "returned": 1,
+      "total": null,
+      "has_more": false,
+      "evidence": [
+        {
+          "url": "https://english.nmpa.gov.cn/dataservice/api/search?index=2%40NMPA&keywords=Zuberitamab&limit=2&page=1",
+          "retrieved_at": "2026-11-26T14:41:26.216520+00:00",
+          "saved_at": 1795704086.216531,
+          "sha256": "ed83ca8d5c2d3afaf9e0fb5d4bbde3edbb8d67314b6a7271d343053829176632",
+          "content_type": "application/json;charset=UTF-8",
+          "http_status": 200,
+          "cached": false,
+          "file": "national-raw/ed83ca8d5c2d3afaf9e0fb5d4bbde3edbb8d67314b6a7271d343053829176632.bin"
+        }
+      ],
+      "scope": "Official English publications, not the complete Chinese approval database",
+      "notes": [
+        "Official English site; Chinese registry completeness is not implied",
+        "Dates are publication dates unless the decision date is explicitly supplied",
+        "Filtering to the Drugs section can yield zero hits even when general news match"
+      ],
+      "connector": {
+        "country": "China",
+        "channel": "official_english_search",
+        "scope": "Official English publications, not the complete Chinese approval database"
+      },
+      "upstream_search_total": 2,
+      "excluded_non_drug_records": 1,
+      "terms_used": [
+        "Zuberitamab"
+      ]
+    }
+  ],
+  "summary": {
+    "partial": 1
+  }
+}

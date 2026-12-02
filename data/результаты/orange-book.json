@@ -1,0 +1,229 @@
+{
+    "meta": {
+        "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
+        "terms": "https://open.fda.gov/terms/",
+        "license": "https://open.fda.gov/license/",
+        "last_updated": "2026-11-25",
+        "results": {
+            "skip": 0,
+            "limit": 3,
+            "total": 2
+        }
+    },
+    "results": [
+        {
+            "approval_date": "20170817",
+            "exclusivity": [
+                {
+                    "exclusivity_code": "I-914",
+                    "exclusivity_expiration_date": "20260531"
+                },
+                {
+                    "exclusivity_code": "ODE-283",
+                    "exclusivity_expiration_date": "20261227"
+                },
+                {
+                    "exclusivity_code": "ODE-306",
+                    "exclusivity_expiration_date": "20270508"
+                }
+            ],
+            "patents": [
+                {
+                    "patent_number": "11633396",
+                    "expiration_date": "20291007",
+                    "drug_product_flag": true,
+                    "patent_submission_date": "20230519"
+                },
+                {
+                    "patent_number": "11970530",
+                    "expiration_date": "20411025",
+                    "patent_use_code": "U-3931",
+                    "patent_submission_date": "20240528"
+                },
+                {
+                    "patent_number": "11975001",
+                    "expiration_date": "20291007",
+                    "drug_product_flag": true,
+                    "patent_submission_date": "20240603"
+                },
+                {
+                    "patent_number": "12048695",
+                    "expiration_date": "20291007",
+                    "drug_product_flag": true,
+                    "patent_submission_date": "20240823"
+                },
+                {
+                    "patent_number": "12144810",
+                    "expiration_date": "20291007",
+                    "drug_product_flag": true,
+                    "patent_submission_date": "20241210"
+                },
+                {
+                    "patent_number": "12178816",
+                    "expiration_date": "20291007",
+                    "drug_product_flag": true,
+                    "patent_submission_date": "20250124"
+                },
+                {
+                    "patent_number": "7449464",
+                    "expiration_date": "20270908",
+                    "drug_substance_flag": true,
+                    "drug_product_flag": true,
+                    "patent_submission_date": "20170915"
+                },
+                {
+                    "patent_number": "8071579",
+                    "expiration_date": "20270812",
+                    "patent_use_code": "U-2716",
+                    "patent_submission_date": "20200618"
+                },
+                {
+                    "patent_number": "8143241",
+                    "expiration_date": "20270812",
+                    "patent_use_code": "U-2819",
+                    "patent_submission_date": "20170915"
+                },
+                {
+                    "patent_number": "8475842",
+                    "expiration_date": "20291231",
+                    "drug_product_flag": true,
+                    "patent_submission_date": "20170915"
+                },
+                {
+                    "patent_number": "8859562",
+                    "expiration_date": "20310804",
+                    "patent_use_code": "U-2821",
+                    "patent_submission_date": "20170915"
+                }
+            ],
+            "product_number": "002",
+            "products": [
+                {
+                    "active_ingredients": [
+                        {
+                            "name": "OLAPARIB",
+                            "strength": "150MG"
+                        }
+                    ],
+                    "brand_name": "LYNPARZA",
+                    "application_name": "ASTRAZENECA",
+                    "application_type": "N",
+                    "application_number": "208558",
+                    "reference_listed_drug": true,
+                    "reference_standard": true,
+                    "marketing_status": "HUMAN PRESCRIPTION DRUG",
+                    "application_full_name": "ASTRAZENECA PHARMACEUTICALS LP",
+                    "dosage_form": "TABLET",
+                    "route": "ORAL"
+                }
+            ]
+        },
+        {
+            "approval_date": "20170817",
+            "exclusivity": [
+                {
+                    "exclusivity_code": "I-914",
+                    "exclusivity_expiration_date": "20260531"
+                },
+                {
+                    "exclusivity_code": "ODE-283",
+                    "exclusivity_expiration_date": "20261227"
+                },
+                {
+                    "exclusivity_code": "ODE-306",
+                    "exclusivity_expiration_date": "20270508"
+                }
+            ],
+            "patents": [
+                {
+                    "patent_number": "11633396",
+                    "expiration_date": "20291007",
+                    "drug_product_flag": true,
+                    "patent_submission_date": "20230519"
+                },
+                {
+                    "patent_number": "11970530",
+                    "expiration_date": "20411025",
+                    "patent_use_code": "U-3931",
+                    "patent_submission_date": "20240528"
+                },
+                {
+                    "patent_number": "11975001",
+                    "expiration_date": "20291007",
+                    "drug_product_flag": true,
+                    "patent_submission_date": "20240603"
+                },
+                {
+                    "patent_number": "12048695",
+                    "expiration_date": "20291007",
+                    "drug_product_flag": true,
+                    "patent_submission_date": "20240823"
+                },
+                {
+                    "patent_number": "12144810",
+                    "expiration_date": "20291007",
+                    "drug_product_flag": true,
+                    "patent_submission_date": "20241210"
+                },
+                {
+                    "patent_number": "12178816",
+                    "expiration_date": "20291007",
+                    "drug_product_flag": true,
+                    "patent_submission_date": "20250124"
+                },
+                {
+                    "patent_number": "7449464",
+                    "expiration_date": "20270908",
+                    "drug_substance_flag": true,
+                    "drug_product_flag": true,
+                    "patent_submission_date": "20170915"
+                },
+                {
+                    "patent_number": "8071579",
+                    "expiration_date": "20270812",
+                    "patent_use_code": "U-3695",
+                    "patent_submission_date": "20200618"
+                },
+                {
+                    "patent_number": "8143241",
+                    "expiration_date": "20270812",
+                    "patent_use_code": "U-2822",
+                    "patent_submission_date": "20170915"
+                },
+                {
+                    "patent_number": "8475842",
+                    "expiration_date": "20291231",
+                    "drug_product_flag": true,
+                    "patent_submission_date": "20170915"
+                },
+                {
+                    "patent_number": "8859562",
+                    "expiration_date": "20310804",
+                    "patent_use_code": "U-2819",
+                    "patent_submission_date": "20170915"
+                }
+            ],
+            "product_number": "001",
+            "products": [
+                {
+                    "active_ingredients": [
+                        {
+                            "name": "OLAPARIB",
+                            "strength": "100MG"
+                        }
+                    ],
+                    "brand_name": "LYNPARZA",
+                    "application_name": "ASTRAZENECA",
+                    "application_type": "N",
+                    "application_number": "208558",
+                    "reference_listed_drug": true,
+                    "reference_standard": false,
+                    "marketing_status": "HUMAN PRESCRIPTION DRUG",
+                    "application_full_name": "ASTRAZENECA PHARMACEUTICALS LP",
+                    "dosage_form": "TABLET",
+                    "route": "ORAL"
+                }
+            ]
+        }
+    ]
+}

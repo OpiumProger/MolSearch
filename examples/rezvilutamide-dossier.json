@@ -1,0 +1,828 @@
+{
+  "id": "rezvilutamide",
+  "name": "Резвилутамид",
+  "aliases": [
+    "резвилутамид",
+    "rezvilutamide",
+    "瑞维鲁胺片"
+  ],
+  "identifiers": [
+    "regulatory:nmpa:резвилутамид"
+  ],
+  "alias_basis": "Наименование продукта в архивном сообщении NMPA",
+  "cohort": {
+    "population": "mHSPC с высокой опухолевой нагрузкой",
+    "line": null,
+    "biomarker": null,
+    "comparator": null,
+    "endpoint": null,
+    "followup": null,
+    "prior_therapy": null,
+    "note": "Историческая запись NMPA; не событие текущего периода по умолчанию."
+  },
+  "claims": [
+    {
+      "text": "В сообщении NMPA опубликовано условное одобрение; дата публикации — 29.06.2022. Точная дата решения неизвестна.",
+      "source_id": "nmpa",
+      "pointer": "/observation",
+      "evidence_ids": [
+        "c74952089893b77270c1f5bf20d433f8c0e1163179c1f7eaeb67a48485a78847"
+      ],
+      "status": "archive_supported"
+    }
+  ],
+  "recommendation": {
+    "action": "Наблюдать",
+    "reason": "Есть исторический регуляторный сигнал из Китая; нужны клинические доказательства и актуальная проверка.",
+    "risk": "Архивный пример не подтверждает текущее показание, сопоставимость или возможность входа в РФ.",
+    "trigger": "Актуальные регуляторные документы, клинические результаты и подтверждение продуктовой возможности в РФ."
+  },
+  "gaps": [
+    "Полный протокол и клинические результаты",
+    "Точная дата регуляторного решения",
+    "Текущее показание и статус",
+    "Альтернативы в РФ на той же линии",
+    "Права, технология, спрос и цена"
+  ],
+  "records": [
+    {
+      "source_id": "nmpa",
+      "source_url": "https://www.nmpa.gov.cn/directory/web/nmpa/zhuanti/cxylqx/cxypxx/20220629092644102.html",
+      "identifiers": [
+        "regulatory:nmpa:резвилутамид"
+      ],
+      "kind": "regulatory",
+      "title": "NMPA",
+      "fields": {
+        "product": "резвилутамид",
+        "name_zh": "瑞维鲁胺片",
+        "event": "условное одобрение",
+        "cohort": "mHSPC с высокой опухолевой нагрузкой",
+        "published_at": "2022-06-29"
+      },
+      "evidence": [
+        {
+          "file": "результаты/nmpa.json",
+          "sha256": "6a2e0f72fd1dbd37f888947a0fbdd297805645715b0aef46b06b51aa7dd15e35",
+          "retrieved_at": null,
+          "checked_on": "2026-11-26"
+        }
+      ],
+      "events": [
+        {
+          "type": "regulatory_event",
+          "value": "условное одобрение",
+          "event_date": null,
+          "publication_date": "2022-06-29"
+        }
+      ],
+      "molecules": [
+        "rezvilutamide"
+      ],
+      "interpretation": "Для исторического сообщения достоверна дата публикации. Слово 近日 не задаёт точный день решения.",
+      "record_id": "c74952089893b77270c1f5bf20d433f8c0e1163179c1f7eaeb67a48485a78847",
+      "raw_hash": "2f561225252c385432c92a7fbea8ee9a08e017c0935400f16922d6ecd5c751cf",
+      "raw": {
+        "source": "NMPA",
+        "checked_on": "2026-11-26",
+        "query_file": "../запросы/nmpa.json",
+        "status": "verified",
+        "evidence_url": "https://www.nmpa.gov.cn/directory/web/nmpa/zhuanti/cxylqx/cxypxx/20220629092644102.html",
+        "observation": {
+          "product": "резвилутамид",
+          "name_zh": "瑞维鲁胺片",
+          "event": "условное одобрение",
+          "cohort": "mHSPC с высокой опухолевой нагрузкой",
+          "published_at": "2022-06-29",
+          "decision_date": null
+        },
+        "interpretation": "Для исторического сообщения достоверна дата публикации. Слово 近日 не задаёт точный день решения."
+      },
+      "snapshot_id": "archive-2026-11-26",
+      "observed_at": "2026-11-26T13:51:33.013993+00:00",
+      "origin": "snapshot"
+    }
+  ],
+  "entities": [
+    {
+      "id": "regulatory:nmpa:резвилутамид",
+      "kind": "regulatory",
+      "title": "NMPA",
+      "scope_excluded": false,
+      "identifiers": [
+        "regulatory:nmpa:резвилутамид"
+      ],
+      "molecules": [
+        "rezvilutamide"
+      ],
+      "sources": [
+        "nmpa"
+      ],
+      "fields": {
+        "product": [
+          {
+            "value": "резвилутамид",
+            "record_id": "c74952089893b77270c1f5bf20d433f8c0e1163179c1f7eaeb67a48485a78847",
+            "snapshot_id": "archive-2026-11-26",
+            "source_id": "nmpa"
+          }
+        ],
+        "name_zh": [
+          {
+            "value": "瑞维鲁胺片",
+            "record_id": "c74952089893b77270c1f5bf20d433f8c0e1163179c1f7eaeb67a48485a78847",
+            "snapshot_id": "archive-2026-11-26",
+            "source_id": "nmpa"
+          }
+        ],
+        "event": [
+          {
+            "value": "условное одобрение",
+            "record_id": "c74952089893b77270c1f5bf20d433f8c0e1163179c1f7eaeb67a48485a78847",
+            "snapshot_id": "archive-2026-11-26",
+            "source_id": "nmpa"
+          }
+        ],
+        "cohort": [
+          {
+            "value": "mHSPC с высокой опухолевой нагрузкой",
+            "record_id": "c74952089893b77270c1f5bf20d433f8c0e1163179c1f7eaeb67a48485a78847",
+            "snapshot_id": "archive-2026-11-26",
+            "source_id": "nmpa"
+          }
+        ],
+        "published_at": [
+          {
+            "value": "2022-06-29",
+            "record_id": "c74952089893b77270c1f5bf20d433f8c0e1163179c1f7eaeb67a48485a78847",
+            "snapshot_id": "archive-2026-11-26",
+            "source_id": "nmpa"
+          }
+        ]
+      },
+      "conflicts": {},
+      "records": [
+        {
+          "source_id": "nmpa",
+          "source_url": "https://www.nmpa.gov.cn/directory/web/nmpa/zhuanti/cxylqx/cxypxx/20220629092644102.html",
+          "identifiers": [
+            "regulatory:nmpa:резвилутамид"
+          ],
+          "kind": "regulatory",
+          "title": "NMPA",
+          "fields": {
+            "product": "резвилутамид",
+            "name_zh": "瑞维鲁胺片",
+            "event": "условное одобрение",
+            "cohort": "mHSPC с высокой опухолевой нагрузкой",
+            "published_at": "2022-06-29"
+          },
+          "evidence": [
+            {
+              "file": "результаты/nmpa.json",
+              "sha256": "6a2e0f72fd1dbd37f888947a0fbdd297805645715b0aef46b06b51aa7dd15e35",
+              "retrieved_at": null,
+              "checked_on": "2026-11-26"
+            }
+          ],
+          "events": [
+            {
+              "type": "regulatory_event",
+              "value": "условное одобрение",
+              "event_date": null,
+              "publication_date": "2022-06-29"
+            }
+          ],
+          "molecules": [
+            "rezvilutamide"
+          ],
+          "interpretation": "Для исторического сообщения достоверна дата публикации. Слово 近日 не задаёт точный день решения.",
+          "record_id": "c74952089893b77270c1f5bf20d433f8c0e1163179c1f7eaeb67a48485a78847",
+          "raw_hash": "2f561225252c385432c92a7fbea8ee9a08e017c0935400f16922d6ecd5c751cf",
+          "raw": {
+            "source": "NMPA",
+            "checked_on": "2026-11-26",
+            "query_file": "../запросы/nmpa.json",
+            "status": "verified",
+            "evidence_url": "https://www.nmpa.gov.cn/directory/web/nmpa/zhuanti/cxylqx/cxypxx/20220629092644102.html",
+            "observation": {
+              "product": "резвилутамид",
+              "name_zh": "瑞维鲁胺片",
+              "event": "условное одобрение",
+              "cohort": "mHSPC с высокой опухолевой нагрузкой",
+              "published_at": "2022-06-29",
+              "decision_date": null
+            },
+            "interpretation": "Для исторического сообщения достоверна дата публикации. Слово 近日 не задаёт точный день решения."
+          },
+          "snapshot_id": "archive-2026-11-26",
+          "observed_at": "2026-11-26T13:51:33.013993+00:00",
+          "origin": "snapshot"
+        }
+      ]
+    }
+  ],
+  "assessment": {
+    "action": "watch",
+    "ratings": {},
+    "gates": {}
+  },
+  "score": {
+    "score": null,
+    "score_interval": [
+      0,
+      100
+    ],
+    "completeness": 0,
+    "confidence": "low",
+    "confidence_note": "Полнота экспертной оценки; не вероятность успеха препарата",
+    "gates": {
+      "cohort": "unknown",
+      "clinical": "unknown",
+      "rights": "unknown",
+      "technology": "unknown",
+      "russian_access": "unknown"
+    },
+    "effective_action": "watch",
+    "action_label": "Наблюдать",
+    "issues": [
+      "Не оценены критерии: clinical, competition, russian_practice, feasibility, economics",
+      "Не пройдены гейты: cohort, clinical, rights, technology, russian_access"
+    ],
+    "methodology_version": "prototype-1"
+  },
+  "events": [
+    {
+      "type": "regulatory_event",
+      "value": "условное одобрение",
+      "event_date": null,
+      "publication_date": "2022-06-29",
+      "id": "3408b5ff80566bd1fb3a007e1c4cae6003278bfa23bc5fa3f786853e82fb2f69",
+      "entity_id": "regulatory:nmpa:резвилутамид",
+      "title": "NMPA",
+      "date_basis": "publication_date",
+      "molecules": [
+        "rezvilutamide"
+      ],
+      "sources": [
+        "nmpa"
+      ],
+      "evidence_ids": [
+        "c74952089893b77270c1f5bf20d433f8c0e1163179c1f7eaeb67a48485a78847"
+      ],
+      "observations": [
+        {
+          "snapshot_id": "archive-2026-11-26",
+          "observed_at": "2026-11-26T13:51:33.013993+00:00",
+          "origin": "snapshot",
+          "source_url": "https://www.nmpa.gov.cn/directory/web/nmpa/zhuanti/cxylqx/cxypxx/20220629092644102.html"
+        }
+      ],
+      "effect_on_priority": "Требуется экспертная оценка"
+    }
+  ],
+  "market": {
+    "base": {
+      "inputs": {
+        "annual_patients": 1000,
+        "access": 0.6,
+        "share": 0.2,
+        "duration_months": 6,
+        "packs_per_month": 1,
+        "net_price": 40000,
+        "launch_year": 2027,
+        "launch_month": 1,
+        "model_year": 2027,
+        "distribution": "january",
+        "continuing_patients": 0,
+        "continuing_months_remaining": 6,
+        "price_basis": "Учебная чистая выручка за упаковку",
+        "input_status": "assumption",
+        "cohort_id": "teaching-cohort",
+        "currency": "RUB"
+      },
+      "monthly": [
+        {
+          "month": 1,
+          "new_patients": 120.0,
+          "continuing_from_previous_year": 0,
+          "active_patients": 120.0,
+          "packs": 120.0,
+          "revenue": 4800000.0
+        },
+        {
+          "month": 2,
+          "new_patients": 0,
+          "continuing_from_previous_year": 0,
+          "active_patients": 120.0,
+          "packs": 120.0,
+          "revenue": 4800000.0
+        },
+        {
+          "month": 3,
+          "new_patients": 0,
+          "continuing_from_previous_year": 0,
+          "active_patients": 120.0,
+          "packs": 120.0,
+          "revenue": 4800000.0
+        },
+        {
+          "month": 4,
+          "new_patients": 0,
+          "continuing_from_previous_year": 0,
+          "active_patients": 120.0,
+          "packs": 120.0,
+          "revenue": 4800000.0
+        },
+        {
+          "month": 5,
+          "new_patients": 0,
+          "continuing_from_previous_year": 0,
+          "active_patients": 120.0,
+          "packs": 120.0,
+          "revenue": 4800000.0
+        },
+        {
+          "month": 6,
+          "new_patients": 0,
+          "continuing_from_previous_year": 0,
+          "active_patients": 120.0,
+          "packs": 120.0,
+          "revenue": 4800000.0
+        },
+        {
+          "month": 7,
+          "new_patients": 0,
+          "continuing_from_previous_year": 0,
+          "active_patients": 0,
+          "packs": 0,
+          "revenue": 0
+        },
+        {
+          "month": 8,
+          "new_patients": 0,
+          "continuing_from_previous_year": 0,
+          "active_patients": 0,
+          "packs": 0,
+          "revenue": 0
+        },
+        {
+          "month": 9,
+          "new_patients": 0,
+          "continuing_from_previous_year": 0,
+          "active_patients": 0,
+          "packs": 0,
+          "revenue": 0
+        },
+        {
+          "month": 10,
+          "new_patients": 0,
+          "continuing_from_previous_year": 0,
+          "active_patients": 0,
+          "packs": 0,
+          "revenue": 0
+        },
+        {
+          "month": 11,
+          "new_patients": 0,
+          "continuing_from_previous_year": 0,
+          "active_patients": 0,
+          "packs": 0,
+          "revenue": 0
+        },
+        {
+          "month": 12,
+          "new_patients": 0,
+          "continuing_from_previous_year": 0,
+          "active_patients": 0,
+          "packs": 0,
+          "revenue": 0
+        }
+      ],
+      "totals": {
+        "new_patients": 120.0,
+        "unique_treated_patients": 120.0,
+        "packs": 720.0,
+        "revenue": 28800000.0
+      },
+      "formula": "new = annual_patients × access × share × monthly_distribution; active = uncompleted new courses + continuing; packs = active × packs_per_month; revenue = packs × net_price",
+      "assumptions": [
+        "Одна непересекающаяся когорта; результаты разных когорт не складываются автоматически",
+        "Продолжающие лечение уже получают препарат и не умножаются на доступ и долю повторно",
+        "Дробные пациенты — математическое ожидание; округление упаковок по пациентам не моделируется",
+        "Нет отмен лечения, смерти, роста популяции, затрат, дисконтирования и налоговой модели",
+        "Цена — чистая выручка компании за упаковку; это не стоимость тендера и не прибыль",
+        "Невостребованные до запуска назначения не переносятся автоматически на последующие месяцы"
+      ]
+    },
+    "scenarios": [
+      {
+        "id": "low",
+        "label": "Низкий",
+        "inputs": {
+          "annual_patients": 1000,
+          "access": 0.6,
+          "share": 0.15000000000000002,
+          "duration_months": 6,
+          "packs_per_month": 1,
+          "net_price": 32000.0,
+          "launch_year": 2028,
+          "launch_month": 1,
+          "model_year": 2027,
+          "distribution": "january",
+          "continuing_patients": 0,
+          "continuing_months_remaining": 6,
+          "price_basis": "Учебная чистая выручка за упаковку",
+          "input_status": "assumption",
+          "cohort_id": "teaching-cohort",
+          "currency": "RUB"
+        },
+        "monthly": [
+          {
+            "month": 1,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 0,
+            "packs": 0,
+            "revenue": 0.0
+          },
+          {
+            "month": 2,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 0,
+            "packs": 0,
+            "revenue": 0.0
+          },
+          {
+            "month": 3,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 0,
+            "packs": 0,
+            "revenue": 0.0
+          },
+          {
+            "month": 4,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 0,
+            "packs": 0,
+            "revenue": 0.0
+          },
+          {
+            "month": 5,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 0,
+            "packs": 0,
+            "revenue": 0.0
+          },
+          {
+            "month": 6,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 0,
+            "packs": 0,
+            "revenue": 0.0
+          },
+          {
+            "month": 7,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 0,
+            "packs": 0,
+            "revenue": 0.0
+          },
+          {
+            "month": 8,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 0,
+            "packs": 0,
+            "revenue": 0.0
+          },
+          {
+            "month": 9,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 0,
+            "packs": 0,
+            "revenue": 0.0
+          },
+          {
+            "month": 10,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 0,
+            "packs": 0,
+            "revenue": 0.0
+          },
+          {
+            "month": 11,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 0,
+            "packs": 0,
+            "revenue": 0.0
+          },
+          {
+            "month": 12,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 0,
+            "packs": 0,
+            "revenue": 0.0
+          }
+        ],
+        "totals": {
+          "new_patients": 0,
+          "unique_treated_patients": 0,
+          "packs": 0,
+          "revenue": 0.0
+        },
+        "formula": "new = annual_patients × access × share × monthly_distribution; active = uncompleted new courses + continuing; packs = active × packs_per_month; revenue = packs × net_price",
+        "assumptions": [
+          "Одна непересекающаяся когорта; результаты разных когорт не складываются автоматически",
+          "Продолжающие лечение уже получают препарат и не умножаются на доступ и долю повторно",
+          "Дробные пациенты — математическое ожидание; округление упаковок по пациентам не моделируется",
+          "Нет отмен лечения, смерти, роста популяции, затрат, дисконтирования и налоговой модели",
+          "Цена — чистая выручка компании за упаковку; это не стоимость тендера и не прибыль",
+          "Невостребованные до запуска назначения не переносятся автоматически на последующие месяцы"
+        ]
+      },
+      {
+        "id": "base",
+        "label": "Базовый",
+        "inputs": {
+          "annual_patients": 1000,
+          "access": 0.6,
+          "share": 0.2,
+          "duration_months": 6,
+          "packs_per_month": 1,
+          "net_price": 40000,
+          "launch_year": 2027,
+          "launch_month": 1,
+          "model_year": 2027,
+          "distribution": "january",
+          "continuing_patients": 0,
+          "continuing_months_remaining": 6,
+          "price_basis": "Учебная чистая выручка за упаковку",
+          "input_status": "assumption",
+          "cohort_id": "teaching-cohort",
+          "currency": "RUB"
+        },
+        "monthly": [
+          {
+            "month": 1,
+            "new_patients": 120.0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 120.0,
+            "packs": 120.0,
+            "revenue": 4800000.0
+          },
+          {
+            "month": 2,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 120.0,
+            "packs": 120.0,
+            "revenue": 4800000.0
+          },
+          {
+            "month": 3,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 120.0,
+            "packs": 120.0,
+            "revenue": 4800000.0
+          },
+          {
+            "month": 4,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 120.0,
+            "packs": 120.0,
+            "revenue": 4800000.0
+          },
+          {
+            "month": 5,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 120.0,
+            "packs": 120.0,
+            "revenue": 4800000.0
+          },
+          {
+            "month": 6,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 120.0,
+            "packs": 120.0,
+            "revenue": 4800000.0
+          },
+          {
+            "month": 7,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 0,
+            "packs": 0,
+            "revenue": 0
+          },
+          {
+            "month": 8,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 0,
+            "packs": 0,
+            "revenue": 0
+          },
+          {
+            "month": 9,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 0,
+            "packs": 0,
+            "revenue": 0
+          },
+          {
+            "month": 10,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 0,
+            "packs": 0,
+            "revenue": 0
+          },
+          {
+            "month": 11,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 0,
+            "packs": 0,
+            "revenue": 0
+          },
+          {
+            "month": 12,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 0,
+            "packs": 0,
+            "revenue": 0
+          }
+        ],
+        "totals": {
+          "new_patients": 120.0,
+          "unique_treated_patients": 120.0,
+          "packs": 720.0,
+          "revenue": 28800000.0
+        },
+        "formula": "new = annual_patients × access × share × monthly_distribution; active = uncompleted new courses + continuing; packs = active × packs_per_month; revenue = packs × net_price",
+        "assumptions": [
+          "Одна непересекающаяся когорта; результаты разных когорт не складываются автоматически",
+          "Продолжающие лечение уже получают препарат и не умножаются на доступ и долю повторно",
+          "Дробные пациенты — математическое ожидание; округление упаковок по пациентам не моделируется",
+          "Нет отмен лечения, смерти, роста популяции, затрат, дисконтирования и налоговой модели",
+          "Цена — чистая выручка компании за упаковку; это не стоимость тендера и не прибыль",
+          "Невостребованные до запуска назначения не переносятся автоматически на последующие месяцы"
+        ]
+      },
+      {
+        "id": "high",
+        "label": "Высокий",
+        "inputs": {
+          "annual_patients": 1000,
+          "access": 0.6,
+          "share": 0.25,
+          "duration_months": 6,
+          "packs_per_month": 1,
+          "net_price": 48000.0,
+          "launch_year": 2027,
+          "launch_month": 1,
+          "model_year": 2027,
+          "distribution": "january",
+          "continuing_patients": 0,
+          "continuing_months_remaining": 6,
+          "price_basis": "Учебная чистая выручка за упаковку",
+          "input_status": "assumption",
+          "cohort_id": "teaching-cohort",
+          "currency": "RUB"
+        },
+        "monthly": [
+          {
+            "month": 1,
+            "new_patients": 150.0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 150.0,
+            "packs": 150.0,
+            "revenue": 7200000.0
+          },
+          {
+            "month": 2,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 150.0,
+            "packs": 150.0,
+            "revenue": 7200000.0
+          },
+          {
+            "month": 3,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 150.0,
+            "packs": 150.0,
+            "revenue": 7200000.0
+          },
+          {
+            "month": 4,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 150.0,
+            "packs": 150.0,
+            "revenue": 7200000.0
+          },
+          {
+            "month": 5,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 150.0,
+            "packs": 150.0,
+            "revenue": 7200000.0
+          },
+          {
+            "month": 6,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 150.0,
+            "packs": 150.0,
+            "revenue": 7200000.0
+          },
+          {
+            "month": 7,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 0,
+            "packs": 0,
+            "revenue": 0.0
+          },
+          {
+            "month": 8,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 0,
+            "packs": 0,
+            "revenue": 0.0
+          },
+          {
+            "month": 9,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 0,
+            "packs": 0,
+            "revenue": 0.0
+          },
+          {
+            "month": 10,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 0,
+            "packs": 0,
+            "revenue": 0.0
+          },
+          {
+            "month": 11,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 0,
+            "packs": 0,
+            "revenue": 0.0
+          },
+          {
+            "month": 12,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 0,
+            "packs": 0,
+            "revenue": 0.0
+          }
+        ],
+        "totals": {
+          "new_patients": 150.0,
+          "unique_treated_patients": 150.0,
+          "packs": 900.0,
+          "revenue": 43200000.0
+        },
+        "formula": "new = annual_patients × access × share × monthly_distribution; active = uncompleted new courses + continuing; packs = active × packs_per_month; revenue = packs × net_price",
+        "assumptions": [
+          "Одна непересекающаяся когорта; результаты разных когорт не складываются автоматически",
+          "Продолжающие лечение уже получают препарат и не умножаются на доступ и долю повторно",
+          "Дробные пациенты — математическое ожидание; округление упаковок по пациентам не моделируется",
+          "Нет отмен лечения, смерти, роста популяции, затрат, дисконтирования и налоговой модели",
+          "Цена — чистая выручка компании за упаковку; это не стоимость тендера и не прибыль",
+          "Невостребованные до запуска назначения не переносятся автоматически на последующие месяцы"
+        ]
+      }
+    ],
+    "note": "Все сценарии — изменяемые допущения. Низкий: цена −20%, доля −25%, запуск на год позже; высокий: цена +20%, доля +25%."
+  },
+  "negative_signals": []
+}

@@ -1,0 +1,46 @@
+{
+  "run_id": "98c4aca9288a421aa4cb060aa764dc67",
+  "mode": "search",
+  "query": "pasritamig",
+  "started_at": "2026-11-26T14:41:26.656945+00:00",
+  "finished_at": "2026-11-26T14:41:28.548271+00:00",
+  "since": null,
+  "until": null,
+  "results": [
+    {
+      "source_id": "cde-review",
+      "status": "blocked",
+      "query": "pasritamig",
+      "records": [],
+      "returned": 0,
+      "total": null,
+      "has_more": false,
+      "evidence": [
+        {
+          "url": "https://www.cde.org.cn/main/xxgk/listpage/9f9c74c73e0f8f56a8bfbc646055026d",
+          "retrieved_at": "2026-11-26T14:41:28.487926+00:00",
+          "saved_at": 1795704088.4879372,
+          "sha256": "bcd0ae0d27a51c44c1ba52ecff7c5307c6746411e2ec62c4332e9df7069e1dd1",
+          "content_type": "text/html; charset=utf-8",
+          "http_status": 202,
+          "cached": false,
+          "file": "national-raw/bcd0ae0d27a51c44c1ba52ecff7c5307c6746411e2ec62c4332e9df7069e1dd1.bin"
+        }
+      ],
+      "scope": "Public accepted applications register; may return an access challenge",
+      "notes": [
+        "javascript_access_challenge"
+      ],
+      "connector": {
+        "country": "China",
+        "channel": "public_html_register",
+        "scope": "Public accepted applications register; may return an access challenge"
+      },
+      "search_completed": false,
+      "error": "javascript_access_challenge"
+    }
+  ],
+  "summary": {
+    "blocked": 1
+  }
+}

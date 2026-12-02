@@ -1,0 +1,14 @@
+{
+  "source": "ESMO",
+  "checked_on": "2026-11-26",
+  "query_file": "../запросы/esmo.json",
+  "status": "verified",
+  "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/41679466/",
+  "observation": {
+    "doi": "10.1016/j.annonc.2026.01.015",
+    "pmid": "41679466",
+    "year": 2026,
+    "scope": "распространённый и метастатический РПЖ"
+  },
+  "interpretation": "Фиксируем редакцию по распространённому и метастатическому РПЖ. Для локализованной болезни нужен другой документ."
+}

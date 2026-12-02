@@ -1,0 +1,13 @@
+{
+  "source": "Росстат",
+  "checked_on": "2026-11-26",
+  "query_file": "../запросы/rosstat.json",
+  "status": "reference",
+  "evidence_url": "https://www.rosstat.gov.ru/storage/mediabank/Soc_pol_2025.pdf",
+  "observation": {
+    "release_year": 2025,
+    "table_subject": "распределение населения по полу и возрасту в 2024 г.",
+    "disease_count": null
+  },
+  "interpretation": "В сборнике присутствует распределение за 2024 год. Год в названии выпуска может отличаться от года статистики."
+}

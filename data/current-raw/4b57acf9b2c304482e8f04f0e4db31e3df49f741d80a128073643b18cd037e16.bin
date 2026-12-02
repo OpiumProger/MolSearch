@@ -1,0 +1,211 @@
+{
+  "meta": {
+    "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
+    "terms": "https://open.fda.gov/terms/",
+    "license": "https://open.fda.gov/license/",
+    "last_updated": "2026-11-25",
+    "results": {
+      "skip": 0,
+      "limit": 1,
+      "total": 1
+    }
+  },
+  "results": [
+    {
+      "submissions": [
+        {
+          "submission_type": "SUPPL",
+          "submission_number": "24",
+          "submission_status": "AP",
+          "submission_status_date": "20250328",
+          "review_priority": "STANDARD",
+          "submission_class_code": "LABELING",
+          "submission_class_code_description": "Labeling",
+          "application_docs": [
+            {
+              "id": "81781",
+              "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s021,024lbl.pdf",
+              "date": "20260302",
+              "type": "Label"
+            },
+            {
+              "id": "81896",
+              "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215833Orig1s021, s024ltr.pdf",
+              "date": "20250409",
+              "type": "Letter"
+            }
+          ]
+        },
+        {
+          "submission_type": "ORIG",
+          "submission_number": "1",
+          "submission_status": "AP",
+          "submission_status_date": "20220323",
+          "review_priority": "PRIORITY",
+          "submission_class_code": "TYPE 1",
+          "submission_class_code_description": "Type 1 - New Molecular Entity",
+          "application_docs": [
+            {
+              "id": "70591",
+              "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2022/215833s000lbl.pdf",
+              "date": "20220323",
+              "type": "Label"
+            },
+            {
+              "id": "70596",
+              "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2022/215833Orig1s000ltr.pdf",
+              "date": "20220324",
+              "type": "Letter"
+            },
+            {
+              "id": "70788",
+              "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2022/215833Orig1s000TOC.html",
+              "date": "20220419",
+              "type": "Review"
+            }
+          ]
+        },
+        {
+          "submission_type": "SUPPL",
+          "submission_number": "37",
+          "submission_status": "AP",
+          "submission_status_date": "20260731",
+          "review_priority": "STANDARD",
+          "submission_class_code": "EFFICACY",
+          "submission_class_code_description": "Efficacy",
+          "application_docs": [
+            {
+              "id": "86783",
+              "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/215833Orig1s037ltr.pdf",
+              "date": "20260804",
+              "type": "Letter"
+            },
+            {
+              "id": "86801",
+              "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s037lbl.pdf",
+              "date": "20260804",
+              "type": "Label"
+            }
+          ]
+        },
+        {
+          "submission_type": "SUPPL",
+          "submission_number": "35",
+          "submission_status": "AP",
+          "submission_status_date": "20260407",
+          "review_priority": "STANDARD",
+          "submission_class_code": "LABELING",
+          "submission_class_code_description": "Labeling",
+          "application_docs": [
+            {
+              "id": "85656",
+              "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/215833Orig1s035ltr.pdf",
+              "date": "20260409",
+              "type": "Letter"
+            },
+            {
+              "id": "85667",
+              "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s035lbl.pdf",
+              "date": "20260410",
+              "type": "Label"
+            }
+          ]
+        },
+        {
+          "submission_type": "SUPPL",
+          "submission_number": "21",
+          "submission_status": "AP",
+          "submission_status_date": "20250328",
+          "review_priority": "STANDARD",
+          "submission_class_code": "EFFICACY",
+          "submission_class_code_description": "Efficacy",
+          "application_docs": [
+            {
+              "id": "81782",
+              "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s021,024lbl.pdf",
+              "date": "20260302",
+              "type": "Label"
+            },
+            {
+              "id": "81897",
+              "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215833Orig1s021, s024ltr.pdf",
+              "date": "20250409",
+              "type": "Letter"
+            }
+          ]
+        }
+      ],
+      "application_number": "NDA215833",
+      "sponsor_name": "NOVARTIS",
+      "openfda": {
+        "application_number": [
+          "NDA215833"
+        ],
+        "brand_name": [
+          "PLUVICTO"
+        ],
+        "generic_name": [
+          "LUTETIUM LU 177 VIPIVOTIDE TETRAXETAN"
+        ],
+        "manufacturer_name": [
+          "Novartis Pharmaceuticals Corporation"
+        ],
+        "product_ndc": [
+          "0078-1217"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "LUTETIUM LU-177 VIPIVOTIDE TETRAXETAN"
+        ],
+        "rxcui": [
+          "2597057",
+          "2597060"
+        ],
+        "spl_id": [
+          "ade5aa80-b303-470f-8e79-7edea0c4a1bc"
+        ],
+        "spl_set_id": [
+          "14908037-2892-4d98-a053-253ce35afb1a"
+        ],
+        "package_ndc": [
+          "0078-1217-61"
+        ],
+        "nui": [
+          "N0000194017",
+          "N0000194016"
+        ],
+        "pharm_class_epc": [
+          "Radioligand Therapeutic Agent [EPC]"
+        ],
+        "pharm_class_moa": [
+          "Radioligand Activity [MoA]"
+        ],
+        "unii": [
+          "G6UF363ECX"
+        ]
+      },
+      "products": [
+        {
+          "product_number": "001",
+          "reference_drug": "Yes",
+          "brand_name": "PLUVICTO",
+          "active_ingredients": [
+            {
+              "name": "LUTETIUM LU-177 VIPIVOTIDE TETRAXETAN",
+              "strength": "27mCi/ML"
+            }
+          ],
+          "reference_standard": "Yes",
+          "dosage_form": "SOLUTION",
+          "route": "INTRAVENOUS",
+          "marketing_status": "Prescription"
+        }
+      ]
+    }
+  ]
+}

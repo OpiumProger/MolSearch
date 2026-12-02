@@ -1,0 +1,14 @@
+{
+  "source": "Google Patents",
+  "checked_on": "2026-11-26",
+  "query_file": "../запросы/google-patents.json",
+  "status": "verified",
+  "evidence_url": "https://patents.google.com/patent/WO2004080976A1/en",
+  "observation": {
+    "publication": "WO2004080976A1",
+    "priority": "2003-03-12",
+    "jp": "JP4027406B2",
+    "cn": "CN1788000B"
+  },
+  "interpretation": "Сохранены указатели на японский и китайский документы для адресного поиска в J-PlatPat и CNIPA."
+}

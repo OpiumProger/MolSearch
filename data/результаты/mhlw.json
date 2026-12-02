@@ -1,0 +1,14 @@
+{
+  "source": "MHLW",
+  "checked_on": "2026-11-26",
+  "query_file": "../запросы/mhlw.json",
+  "status": "verified",
+  "evidence_url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9559&dataType=1&pageNo=1",
+  "observation": {
+    "product": "プルヴィクト静注",
+    "document_date": "2025-11-11",
+    "unit": "1 флакон, 7.4 GBq",
+    "listed_price_jpy": 3389878
+  },
+  "interpretation": "Сохранена историческая японская цена из официальной таблицы. Дата уведомления и страна обязательны для использования в модели."
+}

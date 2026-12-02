@@ -1,0 +1,198 @@
+{
+  "version": "2.1",
+  "checked_at": "2026-11-26T14:52:44.718744+00:00",
+  "offline_tests_passed": 50,
+  "archive_checksums_verified": 50,
+  "search_connectors": 16,
+  "local_url": "http://127.0.0.1:8765",
+  "checks": [
+    {
+      "source_id": "ctgov-search",
+      "checked_at": "2026-11-26T14:49:58.729253+00:00",
+      "status": "ok",
+      "query": "pasritamig",
+      "returned": 2,
+      "scope": null,
+      "notes": [],
+      "error": null,
+      "http_status": null
+    },
+    {
+      "source_id": "openfda",
+      "checked_at": "2026-11-26T14:49:58.763604+00:00",
+      "status": "ok",
+      "query": "Pluvicto",
+      "returned": 1,
+      "scope": null,
+      "notes": [],
+      "error": null,
+      "http_status": null
+    },
+    {
+      "source_id": "purple-book",
+      "checked_at": "2026-11-26T14:41:26.699128+00:00",
+      "status": "ok",
+      "query": "Keytruda",
+      "returned": 2,
+      "scope": "Latest available CSV linked by FDA, including product/presentation rows",
+      "notes": [
+        "Current CSV discovered from FDA index; release month and actual approval dates are separate",
+        "Product presentations remain distinct"
+      ],
+      "error": null,
+      "http_status": null
+    },
+    {
+      "source_id": "pmda",
+      "checked_at": "2026-11-26T14:45:00.339717+00:00",
+      "status": "partial",
+      "query": "Pluvicto",
+      "returned": 1,
+      "scope": "Japanese fiscal-year approval XLSX; English review catalog as a fallback",
+      "notes": [
+        "Official Japanese annual approval workbooks; at most eight fiscal years per run",
+        "Brand/company multiline cells stay together; no invented split of presentations",
+        "Keyword coverage depends on Japanese names and explicit aliases"
+      ],
+      "error": null,
+      "http_status": null
+    },
+    {
+      "source_id": "jrct",
+      "checked_at": "2026-11-26T14:41:31.488988+00:00",
+      "status": "ok",
+      "query": "pasritamig",
+      "returned": 2,
+      "scope": "jRCT public search and English trial cards",
+      "notes": [
+        "Dates filtered locally by registration/update after fetching records",
+        "Bounded to five result pages and five full detail cards; further rows keep only actual list fields",
+        "CSV bulk-download/consent flow is not used"
+      ],
+      "error": null,
+      "http_status": null
+    },
+    {
+      "source_id": "jprn",
+      "checked_at": "2026-11-26T14:41:25.165900+00:00",
+      "status": "partial",
+      "query": "jRCT2031250582",
+      "returned": 1,
+      "scope": "JPRN cards; keyword discovery through jRCT, not a complete independent JPRN search",
+      "notes": [
+        "Actual JPRN records fetched; keyword discovery is supplied by jRCT, so this is not an independent full JPRN search"
+      ],
+      "error": null,
+      "http_status": null
+    },
+    {
+      "source_id": "cde-trials",
+      "checked_at": "2026-11-26T14:41:29.768034+00:00",
+      "status": "blocked",
+      "query": "pasritamig",
+      "returned": 0,
+      "scope": "CDE clinical trials registry; may return an access challenge",
+      "notes": [
+        "javascript_access_challenge"
+      ],
+      "error": "javascript_access_challenge",
+      "http_status": null,
+      "browser_capture": {
+        "snapshot_id": "browser-d28056922794f428ed11656e",
+        "captured_at": "2026-11-26T14:47:57.064036+00:00",
+        "query": "JNJ-78278343",
+        "source_query": null,
+        "returned": 4,
+        "trial_ids": [
+          "trial:CTR20243950",
+          "trial:CTR20254394",
+          "trial:CTR20255206",
+          "trial:CTR20262267"
+        ]
+      }
+    },
+    {
+      "source_id": "cde-review",
+      "checked_at": "2026-11-26T14:41:28.547199+00:00",
+      "status": "blocked",
+      "query": "pasritamig",
+      "returned": 0,
+      "scope": "Public accepted applications register; may return an access challenge",
+      "notes": [
+        "javascript_access_challenge"
+      ],
+      "error": "javascript_access_challenge",
+      "http_status": null
+    },
+    {
+      "source_id": "chictr",
+      "checked_at": "2026-11-26T14:41:29.131676+00:00",
+      "status": "blocked",
+      "query": "prostate cancer",
+      "returned": 0,
+      "scope": "ChiCTR public registry; may reject automated requests",
+      "notes": [],
+      "error": "HTTP 405 from www.chictr.org.cn",
+      "http_status": 405
+    },
+    {
+      "source_id": "nmpa",
+      "checked_at": "2026-11-26T14:41:26.217719+00:00",
+      "status": "partial",
+      "query": "Zuberitamab",
+      "returned": 1,
+      "scope": "Official English publications, not the complete Chinese approval database",
+      "notes": [
+        "Official English site; Chinese registry completeness is not implied",
+        "Dates are publication dates unless the decision date is explicitly supplied",
+        "Filtering to the Drugs section can yield zero hits even when general news match"
+      ],
+      "error": null,
+      "http_status": null
+    },
+    {
+      "source_id": "drugs-fda",
+      "checked_at": "2026-11-26T14:41:29.440539+00:00",
+      "status": "ok",
+      "query": "Pluvicto",
+      "returned": 1,
+      "scope": "FDA Drugs@FDA dataset through openFDA",
+      "notes": [],
+      "error": null,
+      "http_status": null
+    },
+    {
+      "source_id": "mhlw",
+      "checked_at": "2026-11-26T14:41:25.926091+00:00",
+      "status": "partial",
+      "query": "*",
+      "returned": 2,
+      "scope": "Drug committees I/II public notices and minutes; not an approvals register",
+      "notes": [
+        "Actual MHLW committees I/II documents, not a complete approvals register",
+        "Meeting/discussion does not mean marketing approval",
+        "PDF attachments are linked in source HTML but not searched by this HTML connector"
+      ],
+      "error": null,
+      "http_status": null
+    }
+  ],
+  "cde_browser_unique_trials": 4,
+  "browser_verified": [
+    "CDE search for JNJ-78278343",
+    "CDE record CTR20255206",
+    "ChiCTR form returns 405",
+    "Local source status UI, no console errors"
+  ],
+  "unattended_all_sources": false,
+  "remaining_access_blocks": [
+    "CDE Trials direct HTTP",
+    "CDE accepted-applications register",
+    "ChiCTR search"
+  ],
+  "scope_limits": [
+    "JPRN keyword discovery depends on jRCT",
+    "NMPA English publications are not the complete Chinese approvals database",
+    "MHLW committee documents are not marketing authorizations"
+  ]
+}

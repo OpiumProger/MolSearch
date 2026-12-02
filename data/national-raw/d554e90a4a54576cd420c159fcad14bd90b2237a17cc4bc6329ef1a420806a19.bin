@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8" />
+        <script type="text/javascript">
+            if ((navigator.userAgent.indexOf('iPhone') > 0) || navigator.userAgent.indexOf('iPod') > 0 || navigator.userAgent.indexOf('Android') > 0) {
+                document.write('<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=1.0,maximum-scale=1.0,user-scalable=no">');
+            } else {
+                document.write('<meta name="viewport" content="width=1200,  user-scalable=yes">');
+            }
+        </script>
+        <meta http-equiv="content-language" content="ja">
+        <title>転移性去勢抵抗性前立腺癌患者を対象としてヒトカリクレイン2 標的T 細胞リダイレクト抗体薬Pasritamig（JNJ-78278343）及びドセタキセルとドセタキセルを比較するランダム化非盲検第3相試験｜関連する治験情報【臨床研究情報ポータルサイト】</title>
+        <meta name="description" content="転移性去勢抵抗性前立腺癌患者を対象としてヒトカリクレイン2 標的T 細胞リダイレクト抗体薬Pasritamig（JNJ-78278343）及びドセタキセルとドセタキセルを比較するランダム化非盲検第3相試験の詳細情報です。進捗状況,試験名,対象疾患名,実施都道府県,お問い合わせ先などの情報を提供しています。">
+        <meta name="keywords" content="治験情報,治療法,臨床,治験,臨床研究,臨床試験" />
+        <!-- links -->
+        <link href="/css/reset.css" rel="stylesheet"  />
+        <link href="/css/layout.css" rel="stylesheet" />
+        <link href="/css/option.css" rel="stylesheet" />
+        <script type="text/javascript">
+            if ((navigator.userAgent.indexOf('iPhone') > 0) || navigator.userAgent.indexOf('iPod') > 0 || navigator.userAgent.indexOf('Android') > 0) {
+                document.write('<link rel="stylesheet" type="text/css" href="/css/sp.css">');
+            } else {
+            }
+        </script>
+        <script src="/js/jquery-3.4.1.min.js"></script>
+        <script src="/js/common.js"></script>
+        <script type="text/javascript" src="/js/jquery.cookie.js"></script>
+        <script type="text/javascript" src="/js/jquery.textresizer-custom.js"></script>
+        <script type="text/javascript" src="/js/jquery.balloon.js"></script>
+
+        <!--[if IE]>
+        <script src="{{ url_for('js', file='html5-3.7.0.js') }}"></script>
+        <script src="{{ url_for('js', file='html5media-1.1.4.min.js') }}"></script>
+        <![endif]-->
+        <style>
+            .block-start th, .block-start td {border-top: 2px dashed rgb(51,51,51);}
+        </style>
+    </head>
+
+    <body>
+        <div id="modal-overlay"></div>
+        <header>
+            <h1><a href="/">患者様やご家族など一般の方向け臨床・治癒情報サイト　臨床研究情報ポータルサイト</a></h1>
+            <div id="rblock">
+                <div id="rhblock">
+                    <a class="engbtn" href="/en">ENGLISH</a>
+                    <div id="textResizer">
+                        <ul id="textresize">
+                            <li class="text-M">文字サイズ</li>
+                            <li class="text-M"><a id="tM" name="tM"  href="" title="標準">標準</a></li>
+                            <li class="text-L"><a id="tL" name="tL" href="" title="大きく">大きく</a></li>
+                        </ul>
+
+                    </div>
+                    <div class="fl-r"></div>
+                </div>
+
+                <ul id="htabmenu">
+                    <li class="tab2"><a href="/s">医療関係者の方向け</a></li>
+                    <li class="tab1"><a href="/">患者様・ご家族など一般の方向け</a></li>
+                </ul>
+            </div>
+        </header>
+        <ul id="htabmenu-sp">
+            <li class="tab1"><a href="/">一般患者様向け</a></li>
+            <li class="tab2"><a href="/s">医療関係者向け</a></li>
+            <li class="tab3"><a href="/en">ENGLISH</a></li>
+        </ul>
+
+        <div id="searcharea">
+            <div id="searcharea-in" class="cf">
+                <form method="post" accept-charset="utf-8" action="/result">                    <div class="fl-l"><input type="text" name="q" value=""><input type="submit" value="" /></div>
+                    <div class="fl-r">
+                          <div class="clipbtn show_clip">
+    <a href="#" onClick="return false;"><span class="b">クリップした情報</span></a>
+  </div>
+                          <div id="cliplist">
+    <div class="box">
+      <div class="close">×</div>
+      <p class="tit">情報をクリップできます</p>
+      <p class="t-gray">治験情報をこちらのホームページで一時的にクリップすることが出来ます。</p>
+      <!-- <div class="tit2">治験情報</div> -->
+      <div class="clipcontent">
+        <div class="clipitem clearfix">
+          <div class="clipclose"><a href="#"><img src="/images/del_clip_icon.png" alt="削除"></a></div>
+          <div class="clipname"><a href="/contact">治験例</a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+                    </div>
+                    <input type="hidden" name="t" value="chiken" />
+                </form>            </div>
+        </div>
+
+        <style>
+            td { white-space: pre-wrap }
+        </style>
+
+        <article id="result-item">
+            <div class="return"></div>
+            <div id="wrap">
+                <div id="main-block">
+                                            <div class="japicid">臨床研究実施計画番号 jRCT2031250582</div>
+                                        <div class="signupdate">
+                        <p>最終情報更新日：<span>2026年8月14日</span></p>
+                        <p>登録日：2025年12月18日</p>
+                    </div>
+
+                    <h2>転移性去勢抵抗性前立腺癌患者を対象としてヒトカリクレイン2 標的T 細胞リダイレクト抗体薬Pasritamig（JNJ-78278343）及びドセタキセルとドセタキセルを比較するランダム化非盲検第3相試験</h2>
+                    <h3 class="num1"><p>基本情報</p></h3>
+                    <table class="basic">
+                        <tr>
+                            <th>進捗状況</th>
+                                                            <td>参加者募集中</td>
+                                                    </tr>
+
+                        <tr><th>対象疾患</th><td>去勢抵抗性前立腺癌</td></tr>
+                        <tr>
+                                                            <th>試験開始日（予定日）</th><td></td>
+                                                    </tr>
+                        <tr><th>目標症例数</th><td>800</td></tr>
+                                                    <tr><th>臨床研究実施国</th><td></td></tr>
+                            <tr><th>研究のタイプ</th><td></td></tr>
+                            <tr><th>介入の内容</th><td></td></tr>
+                                            </table>
+
+                    <div class="btn-area">
+                        <div class="syousaibtn">
+                            <a href="#" rel="https://jrct.mhlw.go.jp/latest-detail/jRCT2031250582" class="ext" data-org="JRCT">JRCTで詳細を確認する</a>
+                        </div>
+                                                            <div class="clipbtn clip detail" data-url="/detail/jr?trial_id=jRCT2031250582" data-name="転移性去勢抵抗性前立腺癌患者を対象としてヒトカリクレイン2 標的T 細胞リダイレクト抗体薬Pasritamig（JNJ-78278343）及びドセタキセルとドセタキセルを比較するランダム化非盲検第3相試験"></div>                                            </div>
+
+                    <h3 class="num2"><p>試験の内容</p></h3>
+                    <table class="test">
+                        <tr>
+                                                                                </tr>
+
+                                                                            
+                                                    <tr><th>主要評価項目</th><td>1. CT/MRI又は骨スキャンにより測定される BICR が評価した画像診断に基づく無増悪生存期間（rPFS）
+CT/MRI又は骨スキャンによるrPFSはBICRによって評価され，ランダム化の日付から最初の画像診断に基づく疾患進行の日付，又は何らかの原因による死亡のいずれか早い方までの期間と定義する。
+期間：最長約1年10カ月まで</td></tr>
+                            <tr><th>副次評価項目</th><td></td></tr>
+                                            </table>
+
+                    <h3 class="num3"><p>対象疾患</p></h3>
+                    <table class="target">
+                                                    <tr><th>年齢（下限）</th><td>18</td></tr>
+                            <tr><th>年齢（上限）</th><td></td></tr>
+                            <tr><th>性別</th><td>男女両方</td></tr>
+                                                
+                                                    <tr><th>選択基準</th><td></td></tr>
+                            <tr><th>除外基準</th><td></td></tr>
+                                            </table>
+
+                                        <h3 class="num3"><p>保険外併用療養費</p></h3>
+                    <table class="target">
+                        <tr><th>保険外併用療養費の有無</th><td></td></tr>
+                    </table>
+                    
+                    <div class="of-h col-2">
+                        <div class="fl-l">
+                            <h3 class="num4"><p>関連情報</p></h3>
+                            <table class="related">
+                                                                    <tr>
+                                        <th>研究責任医師</th><td></td>
+                                    </tr>
+                                    <tr>
+                                        <th>研究責任医師以外の責任者</th><td></td>
+                                    </tr>
+                                    <tr>
+                                        <th>研究資金等の提供組織名称</th><td></td>
+                                    </tr>
+                                                                                                    <tr>
+                                        <th>他の臨床研究登録機関発行の研究番号</th><td>2025-522713-29-00
+NCT07225946</td>
+                                    </tr>
+                                                            </table>
+                        </div>
+                        <div class="fl-r">
+                            <h3 class="num5"><p>問い合わせ窓口</p></h3>
+                            <table class="contact">
+                                                                    <tr>
+                                        <th>担当者</th><td></td>
+                                    </tr>
+                                    <tr>
+                                        <th>所属機関</th><td></td>
+                                    </tr>
+                                    <tr>
+                                        <th>所属部署</th><td></td>
+                                    </tr>
+                                    <tr>
+                                        <th>郵便番号</th><td></td>
+                                    </tr>
+                                    <tr>
+                                        <th>住所</th><td></td>
+                                    </tr>
+                                    <tr>
+                                        <th>電話</th><td></td>
+                                    </tr>
+                                    <tr>
+                                        <th>FAX</th><td></td>
+                                    </tr>
+                                    <tr>
+                                        <th>E-mail</th>
+                                        <td></td>
+                                    </tr>
+                                                            </table>
+                            <p class="m10-b">※実施責任組織と研究実施場所が異なる場合があります。<br />詳しくは各お問い合わせ窓口の担当にお伺い下さい。</p>
+                        </div>
+
+                    </div>
+                    <div class="btn-area">
+                        <div class="syousaibtn">
+                            <a href="#" rel="https://jrct.mhlw.go.jp/latest-detail/jRCT2031250582" class="ext" data-org="JRCT">JRCTで詳細を確認する</a>
+                        </div>
+                                                            <div class="clipbtn clip detail" data-url="/detail/jr?trial_id=jRCT2031250582" data-name="転移性去勢抵抗性前立腺癌患者を対象としてヒトカリクレイン2 標的T 細胞リダイレクト抗体薬Pasritamig（JNJ-78278343）及びドセタキセルとドセタキセルを比較するランダム化非盲検第3相試験"></div>                                                
+                                                
+                    </div>
+
+                </div>
+
+            </div>
+            <div class="return"></div>
+        </article>
+
+        <footer>
+            <ul>
+                <li><a href="/">TOP</a></li>
+                <li><a href="/siteinfo">このサイトについて</a></li>
+                <li><a href="/how">臨床研究について</a></li>
+                <li><a href="/agreement">利用規約</a></li>
+                <li><a href="/link">リンク集</a></li>
+                <li><a href="/contact">お問い合わせ</a></li>
+            </ul>
+            <div id="copyright">Copyright &copy; Ministry of Health, Labour and Welfare, All Rights reserved.</div>
+        </footer>
+
+        <!-- {#- -*- mode: jinja2 -*- -#} -->
+<div id="bnr" style="display: none;">
+  <p>ここから先は、「<span>ほかサイト</span>」のウェブサイトとなります。[移動する]ボタンをクリックしますと別ウィンドウで表示がされます。こちらのページに戻る場合はブラウザのタブを選択ください。</p>
+  <p>移動しますか？</p>
+  <div>
+    <ul>
+      <li><a id="btn1" href="#" target="_blank">移動する</a></li>
+      <li><a href="#" id="btn2">移動しない</a></li>
+    </ul>
+  </div>
+  <input id="check" type="checkbox" name="riyu" value="1" >次回からこのメッセージを表示しない
+</div>
+    </body>
+</html>

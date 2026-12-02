@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="ja" >
+<head>
+    <meta charset="utf-8">    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>臨床研究等提出・公開システム</title>
+        
+	<link rel="stylesheet" href="/bootstrap/css/bootstrap.min.css?20261126">
+	<link rel="stylesheet" href="/bootstrap/css/bootstrap-print.css?20261126">
+	<link rel="stylesheet" href="/bootstrap/css/styles.css?20261126">
+	<link rel="stylesheet" href="/fontawesome/css/all.min.css?20261126">
+
+    </head>
+<body >
+    <div class="container" >
+        <!-- ヘッダー -->
+        <header class="jr-page-header">
+                                                <p><a href="/"><img alt="jRCT ロゴ" src="/img/logo_color_mid.png" title="jRCT ロゴ" width="258" height="100" border="0"></a></p>
+                    <h1>臨床研究等提出・公開システム</h1>
+                <p style="text-align: right;"><a href="/pages/.." class="btn btn-primary">Top</a></p>
+                                    </header>
+
+        <!-- 処理メッセージ表示 -->
+        <!-- 20220520 要件jrct-01,02 入力内容に係る変更フローの見直し（再生法・臨床研究法）mod start -->
+                <!-- 20220520 要件jrct-01,02 入力内容に係る変更フローの見直し（再生法・臨床研究法）mod end -->
+
+        <!-- 各画面の固有項目表示 -->
+        
+<p style="text-align: right;"><a href="/latest-detail/jRCT2031260671" class="btn btn-primary">Japanese</a></p>
+
+
+<table class="table table-bordered">
+    <tbody>
+            <tr>
+            <th class="table-info col-sm-4 col-md-4">
+                <label>Date of registration</label>
+            </th>
+            <td class="col-sm-8 col-md-8">
+                <p>Nov. 12, 2026</p>
+            </td>
+        </tr>
+                <tr>
+            <th class="table-info col-sm-4 col-md-4">
+                <label>Last modified on</label>
+            </th>
+            <td class="col-sm-8 col-md-8">
+                <p>Nov. 12, 2026</p>
+            </td>
+        </tr>
+                <tr>
+            <th class="table-info col-sm-4 col-md-4">
+                <label>Trial ID</label>
+            </th>
+            <td class="col-sm-8 col-md-8">
+                <p>jRCT2031260671</p>
+            </td>
+        </tr>
+        </tbody>
+</table>
+
+<table class="table table-bordered">
+    <tbody>
+            <tr>
+            <th class="table-info col-sm-4 col-md-4">
+                <label>Scientific Title</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space"><p>A Phase 3, Randomized, Open-label, Multicenter Trial of Amivantamab as Sequential Therapy following Definitive, Platinum-based, Concurrent Chemoradiotherapy, in Participants with Unresected Locally Advanced Head and Neck Squamous Cell Carcinoma (OrigAMI-6)</p></td>
+        </tr>
+                <tr>
+            <th class="table-info col-sm-4 col-md-4">
+                <label>Public Title</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space"><p>A Study of Amivantamab for Participants with Unresected Locally Advanced Head and Neck Cancer following Chemoradiotherapy</p></td>
+        </tr>
+            </tbody>
+</table>
+
+<!-- 20230822 SEC 要件14 研究計画情報閲覧画面　終了変更申請による項目表示 mod start-->
+
+<table class="table table-bordered">
+    <tbody>
+            <tr>
+            <th class="table-info col-sm-2 col-md-2" rowspan="5">
+                <label>Contact for Scientific Queries</label>
+            </th>
+                    <th class="table-info col-sm-2 col-md-2">
+                 <label>Name</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space"><p>Shirai  Takahiro</p></td>
+                </tr>
+        <tr>
+                    <th class="table-info col-sm-2 col-md-2">
+                <label>Affiliation</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space"><p>Janssen Pharmaceutical K.K.</p></td>
+                </tr>
+        <tr>
+                    <th class="table-info col-sm-2 col-md-2">
+                <label>Address</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space"><p>5-2, Nishi-kanda 3-chome, Chiyoda-ku, Tokyo</p></td>
+                </tr>
+        <tr>
+                    <th class="table-info col-sm-2 col-md-2">
+                <label>Telephone</label>
+            </th>
+            <td class="col-sm-8 col-md-8 tel space"><p>+81-120-183-275</p></td>
+                </tr>
+        <tr>
+                    <th class="table-info col-sm-2 col-md-2">
+                <label>E-mail</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space"><p>DL-JANJP-JCO_TL_TSG_EMP@ITS.JNJ.com</p></td>
+                </tr>
+                <tr>
+            <th class="table-info col-sm-2 col-md-2" rowspan="5">
+                <label>Contact for Public Queries</label>
+            </th>
+                    <th class="table-info col-sm-2 col-md-2">
+                <label>Name</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space"><p>Medical Information Center  </p></td>
+                </tr>
+        <tr>
+                    <th class="table-info col-sm-2 col-md-2">
+                <label>Affiliation</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space"><p>Janssen Pharmaceutical K.K.</p></td>
+                </tr>
+        <tr>
+                    <th class="table-info col-sm-2 col-md-2">
+                <label>Address</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space"><p>5-2, Nishi-kanda 3-chome, Chiyoda-ku, Tokyo</p></td>
+                </tr>
+        <tr>
+                    <th class="table-info col-sm-2 col-md-2">
+                <label>Telephone</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space"><p>+81-120-183-275</p></td>
+                </tr>
+        <tr>
+                    <th class="table-info col-sm-2 col-md-2">
+                <label>E-mail</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space"><p>DL-JANJP-JCO_TL_TSG_EMP@its.jnj.com</p></td>
+                </tr>
+        </tbody>
+</table>
+
+<table class="table table-bordered">
+    <tbody>
+            <tr>
+            <th class="table-info col-sm-4 col-md-4">
+                 <label>Recruitment status</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space"><p>Pending</p></td>
+        </tr>
+        </tbody>
+</table>
+
+<table class="table table-bordered">
+    <tbody>
+            <tr>
+            <th class="table-info col-sm-2 col-md-2" colspan="2">
+                <label>Anticipated date of first enrollment</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space"><p>Feb. 16, 2027</td>
+        </tr>
+                    <tr>
+            <th class="table-info col-sm-2 col-md-2" colspan="2">
+                <label>Target sample size</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space">850</td>
+        </tr>
+                <tr>
+            <th class="table-info col-sm-2 col-md-2" colspan="2">
+                <label>Study Type</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space"><p>Interventional</p></td>
+        </tr>
+                <tr>
+            <th class="table-info col-sm-2 col-md-2" rowspan="5">
+                <label>Study Design</label>
+            </th>
+                    <th class="table-info col-sm-2 col-md-2">
+                 <label>allocation</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space"><p>randomized controlled trial</p></td>
+                </tr>
+        <tr>
+                    <th class="table-info col-sm-2 col-md-2">
+                <label>masking</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space"><p>open(masking not used)</p></td>
+                </tr>
+        <tr>
+                    <th class="table-info col-sm-2 col-md-2">
+                <label>control</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space"><p>no treatment control/standard of care control</p></td>
+                </tr>
+        <tr>
+                    <th class="table-info col-sm-2 col-md-2">
+                <label>assignment</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space"><p>parallel assignment</p></td>
+                </tr>
+        <tr>
+                    <th class="table-info col-sm-2 col-md-2">
+                <label>purpose</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space"><p>treatment purpose</p></td>
+                </tr>
+    <!--
+        <tr>
+            <th class="table-info col-sm-2 col-md-2" colspan="2">
+                <label>Countries of Recruitment（Except Japan）</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space"><p>none</p></td>
+        </tr>
+-->
+            <tr>
+            <th class="table-info col-sm-2 col-md-2" rowspan="5">
+                <label>Key inclusion & exclusion criteria</label>
+            </th>
+                    <th class="table-info col-sm-2 col-md-2">
+                <label>Inclusion Criteria</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space"><p>- Have unresected, histologically or cytologically confirmed, locally advanced (L/A) head and neck squamous cell carcinoma (HNSCC) <br />
+a. The eligible primary tumor locations are the oral cavity, oropharynx, hypopharynx, or larynx <br />
+b. Must not have a primary tumor site of nasopharynx, paranasal sinuses, nasal, salivary, thyroid or parathyroid gland pathologies, skin or primary tumor of unknown location <br />
+c. Human papillomavirus (HPV) status must be known for participants with primary tumor location in oropharynx via p16 test, HPV deoxyribonucleic acid (DNA) test, or high-risk HPV in situ hybridization (ISH). Any known p16, HPV DNA, or high-risk HPV ISH status of tumor must be negative<br />
+- Must have completed definitive, platinum-based, concurrent CRT with curative intention- Have an eastern cooperative oncology group (ECOG) performance status of 0 or 1<br />
+- Must not have evidence of clinical progression and radiographic progression per the investigator prior to randomization<br />
+- Must sign an Informed consent form (ICF) indicating that the participant understands the purpose and procedures required for the trial</p></td>
+                </tr>
+        <tr>
+                    <th class="table-info col-sm-2 col-md-2">
+                <label>Exclusion Criteria</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space"><p>- Prior radiotherapy (RT), systemic therapy, targeted therapy, surgery, induction<br />
+therapy, or neoadjuvant therapy for HNSCC that is not part of definitive<br />
+concurrent chemoradiotherapy (CRT)<br />
+- Prior use of any anti-epidermal growth factor receptor (EGFR) or anti-mesenchymal-epithelial transition (MET) therapy<br />
+- Residual disease of L/A HNSCC at screening that needs immediate salvage surgery or neck dissection after definitive concurrent CRT administration<br />
+- Have a distant metastasis of HNSCC at any time prior to randomization<br />
+- L/A HNSCC was treated and is recurrent prior to randomization<br />
+- Ongoing toxicities of CTCAE Grade greater than or equal to (&gt;=)3 prior to randomization<br />
+- History of uncontrolled illness</p></td>
+                </tr>
+        <tr>
+                    <th class="table-info col-sm-2 col-md-2">
+                <label>Age Minimum</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space">18age old over</td>
+                </tr>
+        <tr>
+                    <th class="table-info col-sm-2 col-md-2">
+                <label>Age Maximum</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space">No limit</td>
+                </tr>
+        <tr>
+                    <th class="table-info col-sm-2 col-md-2">
+                <label>Gender</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space"><p>Both</p></td>
+                </tr>
+                <tr>
+            <th class="table-info col-sm-2 col-md-2" colspan="2">
+                <label>Health Condition(s) or Problem(s) Studied</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space"><p>Squamous Cell Carcinoma of Head and Neck</p></td>
+        </tr>
+                <tr>
+            <th class="table-info col-sm-2 col-md-2" colspan="2">
+                <label>Intervention(s)</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space"><p>Experimental: Arm A: Amivantamab <br />
+Participants will receive amivantamab. <br />
+Active Comparator: Arm B: Observation <br />
+Participants will undergo observation (Current SoC). <br />
+<br />
+Assigned Interventions <br />
+Drug: JNJ-61186372 (Amivantamab) <br />
+Amivantamab will be administered.</p></td>
+        </tr>
+                                <tr>
+            <th class="table-info col-sm-2 col-md-2" colspan="2">
+                <label>Primary Outcome(s)</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space"><p>1. Event-Free Survival (EFS) Assessed by Blinded Independent Central Review (BICR) <br />
+EFS is defined as the time from randomization to the first occurrence of the EFS event determined by BICR. <br />
+Time Frame: Up to 35 months</p></td>
+        </tr>
+                <tr>
+            <th class="table-info col-sm-2 col-md-2" colspan="2">
+                <label>Secondary Outcome(s)</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space"><p>2. Overall Survival (OS) <br />
+OS is defined as time from the date of randomization to the date of death due to any cause. <br />
+Time Frame: Up to 53 months <br />
+3. Progression-Free Survival (PFS) Using RECIST Version 1.1, as Assessed by BICR <br />
+PFS is defined as the time from randomization until the date of objective disease progression or death (due to any cause), whichever comes first, based on BICR assessment using RECIST v1.1, regardless of treatment discontinuation or start of subsequent anticancer therapy. <br />
+Time Frame: Up to 43 months <br />
+4. Time From Randomization to Loco-Regional Progression (TLRP by BICR) <br />
+Locoregional progression is defined as the first occurrence of progression at the site of the primary tumor or the loco-regional lymph nodes, either according to RECIST 1.1 as assessed by BICR or based on clinical assessment by the investigator (confirmed histologically or cytologically), whichever occurs first. <br />
+Time Frame: Up to 43 months <br />
+5. Time From Randomization to Distant Progression (TDP by BICR) <br />
+Distant progression is defined as the first occurrence of progression at distant organ/tissue, either according to RECIST 1.1 as assessed by BICR or based on clinical assessment by the investigator (confirmed histologically or cytologically), whichever occurs first. <br />
+Time Frame: Up to 43 months <br />
+6. Percentage of Participants With Radical Salvage Surgery <br />
+Percentage of participants with radical salvage surgery will be reported. <br />
+Time Frame: Up to 18 months <br />
+7. Progression-Free Survival 2 (PFS2) <br />
+PFS2 is defined as the time from randomization until the date of second objective disease progression, (after initiation of subsequent systemic anticancer therapy), based on investigator assessment (after that used for PFS) or death, whichever comes first. <br />
+Time Frame: Up to 43 months <br />
+8. Number of Participants with Treatment-Emergent Adverse Events (TEAEs) <br />
+TEAE is defined as any new or worsening adverse event (AE) occurring at or after the initial administration of study treatment through the day of last dose plus 30 days, or through end of observation, or prior to the start of subsequent anticancer therapy, whichever is earlier. <br />
+Time Frame: Up to 53 months <br />
+9. Number of Participants with Laboratory Abnormalities <br />
+Blood samples will be collected to determine the laboratory (serum chemistry and hematology) abnormalities. <br />
+Time Frame: Up to 53 months <br />
+10. Change from Baseline in Symptoms, Functioning, and Overall HRQoL, as Measured by the European Organisation for Research and Treatment of Cancer Quality of Life Questionnaire Head and Neck Module 43 (EORTC QLQ-HN43) Scale Score <br />
+EORTC QLQ-HN43, is a self-administered, 43-item questionnaire measuring the health-related quality of life (HRQoL) of participants with head and neck cancer. EORTC QLQ-HN43 includes 19 scales (anxiety, body image, coughing, dry mouth and sticky saliva, neurological problems, opening mouth, pain in the mouth, social contact, problems with senses, shoulder problems, skin problems, swelling in the neck, social eating, speech, swallowing, sexuality, problems with teeth, weight loss, and problems with wound healing). Responses to items are rated on a 4-point Likert response scale ranging from 1 &quot;Not at all&quot; to 4 &quot;Very much&quot;. Higher scores indicate worse health outcomes. <br />
+Time Frame: Up to 53 months <br />
+11. Change from Baseline in Symptoms, Functioning, and Overall HRQoL, as Measured by the EORTC QLQ-30 Scale Score <br />
+EORTC QLQ-C30, is a self-administered, 30-item questionnaire measuring the HRQoL of participants with cancer. EORTC QLQ-C30 includes 3 symptom scales (fatigue, pain, and nausea and vomiting), and 6 single items (dyspnea, insomnia, appetite loss, constipation, diarrhea, and financial difficulties). Responses to items 1-28 are rated on a 4-point Likert response scale ranging from 1 &quot;Not at all&quot; to 4 &quot;Very much&quot;. Two global health status items are rated on a 7-point numeric rating scale from 1 &quot;Very Poor&quot; to 7 &quot;Excellent.&quot; Higher scores indicate greater functioning, better global health status, or more severe symptoms. <br />
+Time Frame: Up to 53 months <br />
+12. Serum Concentration of Amivantamab <br />
+Serum concentrations of amivantamab will be analyzed. <br />
+Time Frame: Up to 18 months <br />
+13. Number of Participants with Serum Anti-Amivantamab Antibodies Participants who are positive to serum anti-amivantamab antibodies will be reported. <br />
+Time Frame: Up to 18 months</p></td>
+        </tr>
+        </tbody>
+</table>
+<!--
+<table class="table table-bordered">
+    <tbody>
+        <tr>
+            <th class="table-info col-sm-4 col-md-4">
+                 <label>Recruitment status</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space"><p>Pending</p></td>
+        </tr>
+    </tbody>
+</table>
+-->
+   <table class="table table-bordered">
+       <tbody>
+              <tr>
+           <th class="table-info col-sm-4 col-md-4">
+               <label>Primary Sponsor</label>
+           </th>
+           <td class="col-sm-8 col-md-8 space">Janssen Pharmaceutical K.K.</td>
+       </tr>
+              </tbody>
+   </table>
+
+<table class="table table-bordered">
+    <tbody>
+            </tbody>
+</table>
+
+<table class="table table-bordered">
+    <tbody>
+            </tbody>
+</table>
+                            <table class="table table-bordered">
+            <tbody>
+                            <tr>
+                    <th class="table-info col-sm-4 col-md-4">
+                        <label>Name of Certified Review Board</label>
+                    </th>
+                    <td class="col-sm-8 col-md-8 space">Tokyo Medical University Hospital Institutional Review Board</td>
+                </tr>
+                                        <tr>
+                    <th class="table-info col-sm-4 col-md-4">
+                        <label>Address</label>
+                    </th>
+                    <td class="col-sm-8 col-md-8 space">6-7-1 Nishi Shinjuku, Shinjuku Ku,, Tokyo</td>
+                </tr>
+                                                                <tr>
+                    <th class="table-info col-sm-4 col-md-4">
+                        <label>Approval Status</label>
+                    </th>
+                    <td class="col-sm-8 col-md-8 space">Not approval</td>
+                </tr>
+                                    </tbody>
+        </table>
+        <!-- 20230822 SEC 要件14 研究計画情報閲覧画面　終了変更申請による項目表示 mod start-->
+    <!-- 20230822 SEC 要件14 研究計画情報閲覧画面　終了変更申請による項目表示 mod end-->
+                <table class="table table-bordered">
+            <tbody>
+                    <tr>
+                <th class="table-info col-sm-4 col-md-4">
+                    <label>Plan to share IPD</label>
+                </th>
+                <td class="col-sm-8 col-md-8 space"><p>Yes</p></td>
+            </tr>
+                            <tr>
+                <th class="table-info col-sm-4 col-md-4">
+                    <label>Plan description</label>
+                </th>
+                <td class="col-sm-8 col-md-8 space"><p>The data sharing policy of Johnson &amp; Johnson Innovative Medicine is available at www.innovativemedicine.jnj.com/our-innovation/clinical-trials/transparency.
+As noted on this site, requests for access to the study data can be submitted through Yale Open Data Access (YODA) Project site at yoda.yale.edu</p></td>
+            </tr>
+                    </tbody>
+        </table>
+    <table class="table table-bordered">
+    <tbody>
+            </tbody>
+</table>
+
+<table class="table table-bordered">
+    <tbody>
+            <tr>
+            <th class="table-info col-sm-4 col-md-4">
+                <label>Countries of Recruitment（Except Japan）</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space"><p>none</p></td>
+        </tr>
+        </tbody>
+</table>
+
+
+<div class="text-center">
+
+    <!-- 20230824 SEC 要件10 研究計画情報閲覧画面　変更履歴一覧ボタン追加 add start-->
+        <!-- 20230824 SEC 要件10 研究計画情報閲覧画面　変更履歴一覧ボタン追加 add end-->
+
+    <button type="button" class="btn btn-primary" id="close">Close</button></div>
+<!-- 20230824 SEC 要件10 研究計画情報閲覧画面　変更履歴一覧ボタン追加 add start-->
+</form><!-- 20230824 SEC 要件10 研究計画情報閲覧画面　変更履歴一覧ボタン追加 add end-->
+
+
+
+
+
+        <!-- ページトップへ -->
+        <button class="btn btn-info" id="page-top">画面トップへ</button>
+
+        <!-- フッター -->
+        <footer class="page-footer">
+                                    <p class="text-center margin-top10">お問い合わせはこちら / For inquiries here<img alt="システム問い合わせ" src="/img/mail.png" title="システム問い合わせ" width="181" height="25" border="0">
+            <!--20250709 NPS スポット対応「利用規約」の追加 mod start-->
+            <br>利用規約は<strong><a href="/agreement">こちら</a></strong>
+            <!--20250709 NPS スポット対応「利用規約」の追加 mod end-->
+            <br>個人情報保護方針は<strong><a href="/privacy-policy">こちら</a></strong>
+                            <p id="copyright">Copyright　&copy; Ministry of Health, Labour and Welfare, All Rights reserved.</p>
+        </footer>
+    </div>
+
+     <!--[if lt IE 9]>
+         <script src="/js/html5shiv.min.js"></script>
+         <script src="/js/respond.min.js"></script>
+    <![endif]-->
+    
+	<script src="/bootstrap/js/bootstrap.min.js?1709638640"></script>
+	<script src="/js/jquery-1.12.4.min.js?1772782738"></script>
+	<script src="/js/jquery-migrate-1.4.1.min.js?1772782738"></script>
+	<script src="/js/common.js?1772782738"></script>
+	<script src="/js/jquery.selection.js?1772782738"></script>
+	<script src="/js/reports/text-multiple.js?1772782738"></script>
+    <script>    $(function() {
+        // class toggle
+        $("#btn-toggle-01").click(function(){
+            $(this).toggleClass("fa-plus-circle");
+            $(this).toggleClass("fa-minus-circle");
+        });
+        $("#btn-toggle-01-01").click(function(){
+            $(this).toggleClass("fa-plus-circle");
+            $(this).toggleClass("fa-minus-circle");
+        });
+        $("#btn-toggle-01-02").click(function(){
+            $(this).toggleClass("fa-plus-circle");
+            $(this).toggleClass("fa-minus-circle");
+        });
+        $("#btn-toggle-01-03").click(function(){
+            $(this).toggleClass("fa-plus-circle");
+            $(this).toggleClass("fa-minus-circle");
+        });
+        $("#btn-toggle-01-04").click(function(){
+            $(this).toggleClass("fa-plus-circle");
+            $(this).toggleClass("fa-minus-circle");
+        });
+        // open
+        $("#btn-open").click(function(){
+            $('a[id^=btn-toggle-]').toggleClass("fa-plus-circle",false);
+            $('a[id^=btn-toggle-]').toggleClass("fa-minus-circle",true);
+            $('div[id^=area-toggle-]').collapse('show');
+
+        });
+        $("#btn-close").click(function(){
+            $('a[id^=btn-toggle-]').toggleClass("fa-plus-circle",true);
+            $('a[id^=btn-toggle-]').toggleClass("fa-minus-circle",false);
+            $('div[id^=area-toggle-]').collapse('hide');
+        });
+
+        // close-window
+        closeWindow();
+    });
+
+    function closeWindow() {
+        $('#close').click(function() {
+            window.open('about:blank', '_self').close();
+        });
+    }
+</script>
+    </body>
+</html>

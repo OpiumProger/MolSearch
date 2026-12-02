@@ -1,0 +1,200 @@
+{
+  "before": "archive-2026-11-26",
+  "after": "5ca9339dc0904efdbb098f0cde84a210",
+  "new_in_sample": [],
+  "changed": [],
+  "not_observed": [
+    {
+      "id": "trial:NCT06864572",
+      "title": "[68Ga]Ga-P17-079 in the Diagnosis and Treatment of Metastatic Prostate Cancer",
+      "interpretation": "Не наблюдалось в новой выборке; не означает остановку или отзыв"
+    },
+    {
+      "id": "trial:NCT00337077",
+      "title": "Eribulin Mesylate in Treating Patients With Metastatic Prostate Cancer That Did Not Respond to Hormone Therapy",
+      "interpretation": "Не наблюдалось в новой выборке; не означает остановку или отзыв"
+    },
+    {
+      "id": "trial:NCT04227275",
+      "title": "A Study of CART-PSMA-TGFβRDN in Patients With Metastatic Castration Resistant Prostate Cancer",
+      "interpretation": "Не наблюдалось в новой выборке; не означает остановку или отзыв"
+    },
+    {
+      "id": "trial:NCT05268666",
+      "title": "A Study of Orally Administered JBI-802, an LSD1/HDAC6 Inhibitor, in Patients With Advanced Solid Tumors",
+      "interpretation": "Не наблюдалось в новой выборке; не означает остановку или отзыв"
+    },
+    {
+      "id": "trial:NCT00183937",
+      "title": "Study of Bortezomib and Docetaxel for Patients With Hormone Refractory Prostate Cancer",
+      "interpretation": "Не наблюдалось в новой выборке; не означает остановку или отзыв"
+    },
+    {
+      "id": "trial:JRCT2031250582",
+      "title": "jRCT",
+      "interpretation": "Не наблюдалось в новой выборке; не означает остановку или отзыв"
+    },
+    {
+      "id": "trial:JRCT2031240484",
+      "title": "JPRN",
+      "interpretation": "Не наблюдалось в новой выборке; не означает остановку или отзыв"
+    },
+    {
+      "id": "trial:CTR20211892",
+      "title": "CDE Drug Trials",
+      "interpretation": "Не наблюдалось в новой выборке; не означает остановку или отзыв"
+    },
+    {
+      "id": "source:cde-review",
+      "title": "CDE — рассмотрение заявок",
+      "interpretation": "Не наблюдалось в новой выборке; не означает остановку или отзыв"
+    },
+    {
+      "id": "trial:CHICTR2500111522",
+      "title": "ChiCTR",
+      "interpretation": "Не наблюдалось в новой выборке; не означает остановку или отзыв"
+    },
+    {
+      "id": "regulatory:nmpa:резвилутамид",
+      "title": "NMPA",
+      "interpretation": "Не наблюдалось в новой выборке; не означает остановку или отзыв"
+    },
+    {
+      "id": "source:who",
+      "title": "WHO ICTRP",
+      "interpretation": "Не наблюдалось в новой выборке; не означает остановку или отзыв"
+    },
+    {
+      "id": "trial:2025-522713-29-00",
+      "title": "CTIS / EMA",
+      "interpretation": "Не наблюдалось в новой выборке; не означает остановку или отзыв"
+    },
+    {
+      "id": "source:drugs-fda",
+      "title": "Drugs@FDA — таблицы и решения",
+      "interpretation": "Не наблюдалось в новой выборке; не означает остановку или отзыв"
+    },
+    {
+      "id": "evidence:PMC12288886:cutoff:2025-03-07",
+      "title": "PubMed Central",
+      "interpretation": "Не наблюдалось в новой выборке; не означает остановку или отзыв"
+    },
+    {
+      "id": "source:minzdrav-kr",
+      "title": "Минздрав РФ — клинические рекомендации",
+      "interpretation": "Не наблюдалось в новой выборке; не означает остановку или отзыв"
+    },
+    {
+      "id": "source:esmo",
+      "title": "ESMO",
+      "interpretation": "Не наблюдалось в новой выборке; не означает остановку или отзыв"
+    },
+    {
+      "id": "source:eis",
+      "title": "ЕИС закупки",
+      "interpretation": "Не наблюдалось в новой выборке; не означает остановку или отзыв"
+    },
+    {
+      "id": "source:cursor",
+      "title": "Курсор",
+      "interpretation": "Не наблюдалось в новой выборке; не означает остановку или отзыв"
+    },
+    {
+      "id": "source:rospatent",
+      "title": "Роспатент и ФИПС",
+      "interpretation": "Не наблюдалось в новой выборке; не означает остановку или отзыв"
+    },
+    {
+      "id": "source:eapo",
+      "title": "ЕАПВ",
+      "interpretation": "Не наблюдалось в новой выборке; не означает остановку или отзыв"
+    },
+    {
+      "id": "source:epo",
+      "title": "EPO OPS",
+      "interpretation": "Не наблюдалось в новой выборке; не означает остановку или отзыв"
+    },
+    {
+      "id": "source:mhlw",
+      "title": "MHLW",
+      "interpretation": "Не наблюдалось в новой выборке; не означает остановку или отзыв"
+    },
+    {
+      "id": "source:google-patents",
+      "title": "Google Patents",
+      "interpretation": "Не наблюдалось в новой выборке; не означает остановку или отзыв"
+    },
+    {
+      "id": "source:jpo",
+      "title": "JPO / J-PlatPat",
+      "interpretation": "Не наблюдалось в новой выборке; не означает остановку или отзыв"
+    },
+    {
+      "id": "source:cnipa",
+      "title": "CNIPA",
+      "interpretation": "Не наблюдалось в новой выборке; не означает остановку или отзыв"
+    },
+    {
+      "id": "source:uspto",
+      "title": "USPTO / PatentsView",
+      "interpretation": "Не наблюдалось в новой выборке; не означает остановку или отзыв"
+    },
+    {
+      "id": "source:asco",
+      "title": "ASCO / JCO",
+      "interpretation": "Не наблюдалось в новой выборке; не означает остановку или отзыв"
+    },
+    {
+      "id": "source:aua",
+      "title": "AUA / SUO",
+      "interpretation": "Не наблюдалось в новой выборке; не означает остановку или отзыв"
+    },
+    {
+      "id": "source:nccn",
+      "title": "NCCN",
+      "interpretation": "Не наблюдалось в новой выборке; не означает остановку или отзыв"
+    },
+    {
+      "id": "source:roszdrav",
+      "title": "Росздравнадзор",
+      "interpretation": "Не наблюдалось в новой выборке; не означает остановку или отзыв"
+    },
+    {
+      "id": "source:rosstat",
+      "title": "Росстат",
+      "interpretation": "Не наблюдалось в новой выборке; не означает остановку или отзыв"
+    },
+    {
+      "id": "source:pravo",
+      "title": "Официальное опубликование правовых актов",
+      "interpretation": "Не наблюдалось в новой выборке; не означает остановку или отзыв"
+    },
+    {
+      "id": "source:ispor",
+      "title": "ISPOR",
+      "interpretation": "Не наблюдалось в новой выборке; не означает остановку или отзыв"
+    },
+    {
+      "id": "source:pcwg",
+      "title": "PCCTC / PCWG",
+      "interpretation": "Не наблюдалось в новой выборке; не означает остановку или отзыв"
+    },
+    {
+      "id": "source:recist",
+      "title": "EORTC RECIST / iRECIST",
+      "interpretation": "Не наблюдалось в новой выборке; не означает остановку или отзыв"
+    },
+    {
+      "id": "source:ctcae",
+      "title": "NCI CTCAE",
+      "interpretation": "Не наблюдалось в новой выборке; не означает остановку или отзыв"
+    },
+    {
+      "id": "source:ich",
+      "title": "ICH",
+      "interpretation": "Не наблюдалось в новой выборке; не означает остановку или отзыв"
+    }
+  ],
+  "same_query": true,
+  "note": "Различия относятся к полученным выборкам. Неполная пагинация и разные запросы не позволяют оценить полноту национального реестра."
+}

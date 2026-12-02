@@ -1,0 +1,9 @@
+{
+  "source": "JPRN",
+  "method": "lookup",
+  "entry_url": "https://rctportal.mhlw.go.jp/en/",
+  "query": "jRCT2031240484",
+  "steps": "Ищите по ID либо JNJ-78278343. Переключитесь на исследования в Японии, откройте запись, перейдите к первичному реестру. Для старых программ повторите поиск по UMIN ID.",
+  "save_fields": "реестр происхождения, локальный ID, номер протокола, код препарата, фаза",
+  "control_url": "https://rctportal.mhlw.go.jp/detail/jr?trial_id=jRCT2031240484"
+}

@@ -1,0 +1,9 @@
+{
+  "source": "ChiCTR",
+  "method": "lookup",
+  "entry_url": "https://www.chictr.org.cn/",
+  "query": "ChiCTR2500111522",
+  "steps": "Ищите по регистрационному номеру. Для широкого поиска используйте 前列腺癌. Проверьте Study type, интервенцию, цель и историю версий. Сверьте номер с CDE по протоколу, если есть обе записи.",
+  "save_fields": "ChiCTR ID, версия, цель, дизайн, заболевание, исследуемое вмешательство",
+  "control_url": "https://www.chictr.org.cn/hvshowproject.html?id=286951&v=1.0"
+}

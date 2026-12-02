@@ -1,0 +1,46 @@
+{
+  "run_id": "bce9072777ba47c39d44dc1dc3907894",
+  "mode": "search",
+  "query": "pasritamig",
+  "started_at": "2026-11-26T14:41:26.226343+00:00",
+  "finished_at": "2026-11-26T14:41:29.769225+00:00",
+  "since": null,
+  "until": null,
+  "results": [
+    {
+      "source_id": "cde-trials",
+      "status": "blocked",
+      "query": "pasritamig",
+      "records": [],
+      "returned": 0,
+      "total": null,
+      "has_more": false,
+      "evidence": [
+        {
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml?keywords=pasritamig",
+          "retrieved_at": "2026-11-26T14:41:29.645400+00:00",
+          "saved_at": 1795704089.6455,
+          "sha256": "516d06ffd17cfa30183df3dc038873e500f464b26849a377fbdeb76d2914cd8f",
+          "content_type": "text/html; charset=utf-8",
+          "http_status": 202,
+          "cached": false,
+          "file": "national-raw/516d06ffd17cfa30183df3dc038873e500f464b26849a377fbdeb76d2914cd8f.bin"
+        }
+      ],
+      "scope": "CDE clinical trials registry; may return an access challenge",
+      "notes": [
+        "javascript_access_challenge"
+      ],
+      "connector": {
+        "country": "China",
+        "channel": "public_html_search",
+        "scope": "CDE clinical trials registry; may return an access challenge"
+      },
+      "search_completed": false,
+      "error": "javascript_access_challenge"
+    }
+  ],
+  "summary": {
+    "blocked": 1
+  }
+}

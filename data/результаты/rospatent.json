@@ -1,0 +1,14 @@
+{
+  "source": "Роспатент и ФИПС",
+  "checked_on": "2026-11-26",
+  "query_file": "../запросы/rospatent.json",
+  "status": "reference",
+  "evidence_url": "https://rospatent.gov.ru/opendata",
+  "observation": {
+    "dataset_id": "7730176088-iz",
+    "catalog_item": 12,
+    "format": "CSV",
+    "product_legal_status": null
+  },
+  "interpretation": "Контрольный результат подтверждает набор и формат доступа. Патентный статус по олапарибу требует сверки российской записи и формулы."
+}

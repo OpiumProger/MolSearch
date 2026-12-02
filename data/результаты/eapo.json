@@ -1,0 +1,14 @@
+{
+  "source": "ЕАПВ",
+  "checked_on": "2026-11-26",
+  "query_file": "../запросы/eapo.json",
+  "status": "verified",
+  "evidence_url": "https://www.eapo.org/dispute/031064/",
+  "observation": {
+    "patent": "EA031064",
+    "product": "ривароксабан",
+    "relevant_to_olaparib": false,
+    "status_in_ru": null
+  },
+  "interpretation": "Контрольная карточка относится к кристаллизации ривароксабана. Совпадение номера, полученного из поисковой подсказки, не устанавливает связь с олапарибом."
+}

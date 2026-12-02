@@ -1,0 +1,13 @@
+{
+  "source": "CNIPA",
+  "checked_on": "2026-11-26",
+  "query_file": "../запросы/cnipa.json",
+  "status": "reference",
+  "evidence_url": "https://patents.google.com/patent/WO2004080976A1/en",
+  "observation": {
+    "lookup_id": "CN1788000B",
+    "family_seed": "WO2004080976A1",
+    "national_legal_status": null
+  },
+  "interpretation": "Номер для поиска взят из опубликованной таблицы семейства. Национальные правовые события требуют отдельной проверки."
+}

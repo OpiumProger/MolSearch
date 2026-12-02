@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="ja" >
+<head>
+    <meta charset="utf-8">    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>臨床研究等提出・公開システム</title>
+        
+	<link rel="stylesheet" href="/bootstrap/css/bootstrap.min.css?20261126">
+	<link rel="stylesheet" href="/bootstrap/css/bootstrap-print.css?20261126">
+	<link rel="stylesheet" href="/bootstrap/css/styles.css?20261126">
+	<link rel="stylesheet" href="/fontawesome/css/all.min.css?20261126">
+
+    </head>
+<body >
+    <div class="container" >
+        <!-- ヘッダー -->
+        <header class="jr-page-header">
+                                                <p><a href="/"><img alt="jRCT ロゴ" src="/img/logo_color_mid.png" title="jRCT ロゴ" width="258" height="100" border="0"></a></p>
+                    <h1>臨床研究等提出・公開システム</h1>
+                <p style="text-align: right;"><a href="/pages/.." class="btn btn-primary">Top</a></p>
+                                    </header>
+
+        <!-- 処理メッセージ表示 -->
+        <!-- 20220520 要件jrct-01,02 入力内容に係る変更フローの見直し（再生法・臨床研究法）mod start -->
+                <!-- 20220520 要件jrct-01,02 入力内容に係る変更フローの見直し（再生法・臨床研究法）mod end -->
+
+        <!-- 各画面の固有項目表示 -->
+        
+<p style="text-align: right;"><a href="/latest-detail/jRCT2011260060" class="btn btn-primary">Japanese</a></p>
+
+
+<table class="table table-bordered">
+    <tbody>
+            <tr>
+            <th class="table-info col-sm-4 col-md-4">
+                <label>Date of registration</label>
+            </th>
+            <td class="col-sm-8 col-md-8">
+                <p>Nov. 18, 2026</p>
+            </td>
+        </tr>
+                <tr>
+            <th class="table-info col-sm-4 col-md-4">
+                <label>Last modified on</label>
+            </th>
+            <td class="col-sm-8 col-md-8">
+                <p>Nov. 18, 2026</p>
+            </td>
+        </tr>
+                <tr>
+            <th class="table-info col-sm-4 col-md-4">
+                <label>Trial ID</label>
+            </th>
+            <td class="col-sm-8 col-md-8">
+                <p>jRCT2011260060</p>
+            </td>
+        </tr>
+        </tbody>
+</table>
+
+<table class="table table-bordered">
+    <tbody>
+            <tr>
+            <th class="table-info col-sm-4 col-md-4">
+                <label>Scientific Title</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space"><p>A Phase 3 Randomized Trial Comparing Ramantamig and Daratumumab (Ramantamig-D) Versus Daratumumab, Bortezomib, Lenalidomide, and Dexamethasone (DVRd) Followed by Autologous Stem Cell Transplant (ASCT) and Daratumumab and Lenalidomide (DR) Maintenance (DVRd + high-dose therapy [HDT] + ASCT + DR) in Participants With Newly Diagnosed Multiple Myeloma Who Are Transplant Eligible (TRIlogy-6)</p></td>
+        </tr>
+                <tr>
+            <th class="table-info col-sm-4 col-md-4">
+                <label>Public Title</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space"><p>A Trial Comparing Ramantamig and Daratumumab (Ramantamig-D) Versus Daratumumab, Bortezomib, Lenalidomide, and Dexamethasone in Participants With Newly Diagnosed Multiple Myeloma Who Are Transplant Eligible</p></td>
+        </tr>
+            </tbody>
+</table>
+
+<!-- 20230822 SEC 要件14 研究計画情報閲覧画面　終了変更申請による項目表示 mod start-->
+
+<table class="table table-bordered">
+    <tbody>
+            <tr>
+            <th class="table-info col-sm-2 col-md-2" rowspan="5">
+                <label>Contact for Scientific Queries</label>
+            </th>
+                    <th class="table-info col-sm-2 col-md-2">
+                 <label>Name</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space"><p>Takizawa  Manami</p></td>
+                </tr>
+        <tr>
+                    <th class="table-info col-sm-2 col-md-2">
+                <label>Affiliation</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space"><p>Janssen Pharmaceutical K.K.</p></td>
+                </tr>
+        <tr>
+                    <th class="table-info col-sm-2 col-md-2">
+                <label>Address</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space"><p>5-2, Nishi-kanda 3-chome, Chiyoda-ku, Tokyo</p></td>
+                </tr>
+        <tr>
+                    <th class="table-info col-sm-2 col-md-2">
+                <label>Telephone</label>
+            </th>
+            <td class="col-sm-8 col-md-8 tel space"><p>+81-120-183-275</p></td>
+                </tr>
+        <tr>
+                    <th class="table-info col-sm-2 col-md-2">
+                <label>E-mail</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space"><p>DL-JANJP-JCO_TL_TSG_EMP@ITS.JNJ.com</p></td>
+                </tr>
+                <tr>
+            <th class="table-info col-sm-2 col-md-2" rowspan="5">
+                <label>Contact for Public Queries</label>
+            </th>
+                    <th class="table-info col-sm-2 col-md-2">
+                <label>Name</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space"><p>Medical Information Center  </p></td>
+                </tr>
+        <tr>
+                    <th class="table-info col-sm-2 col-md-2">
+                <label>Affiliation</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space"><p>Janssen Pharmaceutical K.K.</p></td>
+                </tr>
+        <tr>
+                    <th class="table-info col-sm-2 col-md-2">
+                <label>Address</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space"><p>5-2, Nishi-kanda 3-chome, Chiyoda-ku, Tokyo</p></td>
+                </tr>
+        <tr>
+                    <th class="table-info col-sm-2 col-md-2">
+                <label>Telephone</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space"><p>+81-120-183-275</p></td>
+                </tr>
+        <tr>
+                    <th class="table-info col-sm-2 col-md-2">
+                <label>E-mail</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space"><p>DL-JANJP-JCO_TL_TSG_EMP@its.jnj.com</p></td>
+                </tr>
+        </tbody>
+</table>
+
+<table class="table table-bordered">
+    <tbody>
+            <tr>
+            <th class="table-info col-sm-4 col-md-4">
+                 <label>Recruitment status</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space"><p>Pending</p></td>
+        </tr>
+        </tbody>
+</table>
+
+<table class="table table-bordered">
+    <tbody>
+            <tr>
+            <th class="table-info col-sm-2 col-md-2" colspan="2">
+                <label>Anticipated date of first enrollment</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space"><p>Jan. 22, 2027</td>
+        </tr>
+                    <tr>
+            <th class="table-info col-sm-2 col-md-2" colspan="2">
+                <label>Target sample size</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space">1000</td>
+        </tr>
+                <tr>
+            <th class="table-info col-sm-2 col-md-2" colspan="2">
+                <label>Study Type</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space"><p>Interventional</p></td>
+        </tr>
+                <tr>
+            <th class="table-info col-sm-2 col-md-2" rowspan="5">
+                <label>Study Design</label>
+            </th>
+                    <th class="table-info col-sm-2 col-md-2">
+                 <label>allocation</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space"><p>randomized controlled trial</p></td>
+                </tr>
+        <tr>
+                    <th class="table-info col-sm-2 col-md-2">
+                <label>masking</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space"><p>open(masking not used)</p></td>
+                </tr>
+        <tr>
+                    <th class="table-info col-sm-2 col-md-2">
+                <label>control</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space"><p>active control</p></td>
+                </tr>
+        <tr>
+                    <th class="table-info col-sm-2 col-md-2">
+                <label>assignment</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space"><p>parallel assignment</p></td>
+                </tr>
+        <tr>
+                    <th class="table-info col-sm-2 col-md-2">
+                <label>purpose</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space"><p>treatment purpose</p></td>
+                </tr>
+    <!--
+        <tr>
+            <th class="table-info col-sm-2 col-md-2" colspan="2">
+                <label>Countries of Recruitment（Except Japan）</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space"><p>none</p></td>
+        </tr>
+-->
+            <tr>
+            <th class="table-info col-sm-2 col-md-2" rowspan="5">
+                <label>Key inclusion & exclusion criteria</label>
+            </th>
+                    <th class="table-info col-sm-2 col-md-2">
+                <label>Inclusion Criteria</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space"><p>- Have newly diagnosed multiple myeloma (NDMM) according to the international myeloma working group (IMWG) diagnostic criteria<br />
+- Be considered a candidate for high-dose therapy (HDT) and autologous stem cell transplantation (ASCT) and commit to treatment with transplant. Transplant eligibility will be determined by the investigator per institutional standard of care, consistent with applicable regional guidelines<br />
+- Measurable disease as assessed by central laboratory at screening<br />
+- Have an eastern cooperative oncology group (ECOG) performance status of 0 to 2<br />
+- Have clinical laboratory values meeting the criteria specified in the protocol during screening and within 1 day of the start of administration of trial treatment</p></td>
+                </tr>
+        <tr>
+                    <th class="table-info col-sm-2 col-md-2">
+                <label>Exclusion Criteria</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space"><p>- History of uncontrolled illness, including but not limited to: a. Acute diffuse infiltrative pulmonary disease, b. chronic obstructive pulmonary disease (COPD) <br />
+with an forced expiratory volume in 1 second (FEV1) less than (&lt;)50 percent (%) of predicted, c. Moderate or severe persistent asthma within the past 2 years or uncontrolled asthma of any classification, d. Evidence of active systemic viral, fungal, or bacterial infection requiring systemic antiviral, antifungal, or antimicrobial therapy, e. Active autoimmune disease requiring systemic immunosuppressive therapy within 6 months before start of trial intervention. Exception: Participants with vitiligo, controlled type I diabetes, and prior autoimmune thyroid disease that is currently euthyroid based on clinical symptoms and laboratory testing are eligible regardless of when these conditions were diagnosed, f. Disabling psychiatric conditions (for example, alcohol or drug abuse), severe dementia, or altered mental status, g. Stroke, transient ischemic attack, or seizure within 6 months prior to randomization, h. Peripheral neuropathy or neuropathic pain Grade 2 or higher, as defined by the national cancer institute (NCI) common terminology criteria for adverse events (CTCAE) version 6.0<br />
+- Received any prior or current systemic therapy or stem cell transplant for any plasma cell dyscrasia, such as, but not limited to, smoldering MM, with the exception of emergency use of a short course of corticosteroids. Participants are allowed corticosteroids not exceeding greater than (&gt;) 160 milligram (mg) of dexamethasone (or equivalent) within 14 days prior to trial intervention<br />
+- Received a strong cytochrome P450 (CYP3A4) inducer within 5 half-lives prior to randomization<br />
+- Concurrent use of any investigational agent within 30 days or 5 half-lives of the respective drug/investigational medicinal product (IMP) (whichever is longer) before randomization or currently enrolled in an investigational trial<br />
+- Radiotherapy on measurable soft tissue plasmacytoma(s) is not permitted even in the setting of palliation for symptomatic management. However, if the radiation is given for palliative purposes and the radiation portal covers less than or equal to (&lt;=) 5% of the bone marrow reserve, the participant is eligible irrespective of the end date of radiotherapy</p></td>
+                </tr>
+        <tr>
+                    <th class="table-info col-sm-2 col-md-2">
+                <label>Age Minimum</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space">18age old over</td>
+                </tr>
+        <tr>
+                    <th class="table-info col-sm-2 col-md-2">
+                <label>Age Maximum</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space">No limit</td>
+                </tr>
+        <tr>
+                    <th class="table-info col-sm-2 col-md-2">
+                <label>Gender</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space"><p>Both</p></td>
+                </tr>
+                <tr>
+            <th class="table-info col-sm-2 col-md-2" colspan="2">
+                <label>Health Condition(s) or Problem(s) Studied</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space"><p>Multiple Myeloma</p></td>
+        </tr>
+                <tr>
+            <th class="table-info col-sm-2 col-md-2" colspan="2">
+                <label>Intervention(s)</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space"><p>Arm:<br />
+Experimental: Arm A: Ramantamig and Daratumumab (Ramantamig-D) Participants will receive subcutaneous (SC) dose of ramantamig-D. <br />
+<br />
+Active Comparator: Arm B: DVRd+ HDT+ ASCT+ DR <br />
+Participants will receive Daratumumab, Bortezomib, Lenalidomide, and Dexamethasone (DVRd) along with High-Dose Therapy (HDT), Autologous Stem Cell Transplantation (ASCT) and Daratumumab and Lenalidomide (DR) maintenance for 2 years or until progressive disease (PD) or intolerable toxicity whichever occurs first. Participants will have the option to continue lenalidomide and/or daratumumab maintenance therapy beyond 2 years, until PD, at the investigator&#039;s discretion and sponsor approval.<br />
+<br />
+Drug: Ramantamig <br />
+Ramantamig will be administered as subcutaneous (SC) injection. <br />
+Other Names: <br />
+- JNJ-79635322 <br />
+<br />
+Drug: Daratumumab <br />
+Daratumumab will be administered as SC injection. <br />
+Other Names: <br />
+- JNJ-54767414 <br />
+<br />
+Drug: Bortezomib <br />
+Bortezomib will be administered as SC injection. <br />
+<br />
+Drug: Lenalidomide <br />
+Lenalidomide will be administered orally. <br />
+<br />
+Drug: Dexamethasone <br />
+Dexamethasone will be administered orally or intravenously (IV). <br />
+<br />
+Drug: HDT+ASCT <br />
+HDT and ASCT will be performed as per standard of care.</p></td>
+        </tr>
+                                <tr>
+            <th class="table-info col-sm-2 col-md-2" colspan="2">
+                <label>Primary Outcome(s)</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space"><p>1. Progression-Free Survival (PFS) <br />
+PFS as assessed by a validated computerized algorithm is defined as the duration from the date of randomization to either confirmed progressive disease (PD) or death, whichever occurs first. PD will be determined according to international myeloma working group (IMWG) response criteria. <br />
+Time Frame: Up to approximately 10 years <br />
+2. Percentage of Participants Achieving 12-Month Minimal Residual Disease (MRD)-Negative Complete Response (CR) <br />
+12-month MRD-negative CR is defined as participants who achieve MRD-negative status at 12 months (plus minus [+-] 3 months) from randomization, as determined by next-generation sequencing (NGS), prior to PD or subsequent antimyeloma therapy (including autologous stem cell transplantation [ASCT]).<br />
+Time Frame: Up to approximately 12 months</p></td>
+        </tr>
+                <tr>
+            <th class="table-info col-sm-2 col-md-2" colspan="2">
+                <label>Secondary Outcome(s)</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space"><p>Refer to Appendix</p></td>
+        </tr>
+        </tbody>
+</table>
+<!--
+<table class="table table-bordered">
+    <tbody>
+        <tr>
+            <th class="table-info col-sm-4 col-md-4">
+                 <label>Recruitment status</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space"><p>Pending</p></td>
+        </tr>
+    </tbody>
+</table>
+-->
+   <table class="table table-bordered">
+       <tbody>
+              <tr>
+           <th class="table-info col-sm-4 col-md-4">
+               <label>Primary Sponsor</label>
+           </th>
+           <td class="col-sm-8 col-md-8 space">Janssen Pharmaceutical K.K.</td>
+       </tr>
+              </tbody>
+   </table>
+
+<table class="table table-bordered">
+    <tbody>
+            </tbody>
+</table>
+
+<table class="table table-bordered">
+    <tbody>
+            </tbody>
+</table>
+                            <table class="table table-bordered">
+            <tbody>
+                            <tr>
+                    <th class="table-info col-sm-4 col-md-4">
+                        <label>Name of Certified Review Board</label>
+                    </th>
+                    <td class="col-sm-8 col-md-8 space">Sapporo Medical Association's IRB(Institutional Review Board)</td>
+                </tr>
+                                        <tr>
+                    <th class="table-info col-sm-4 col-md-4">
+                        <label>Address</label>
+                    </th>
+                    <td class="col-sm-8 col-md-8 space">1-1, Odori Nishi 19-chome, Chuo-ku, Sapporo, Hokkaido</td>
+                </tr>
+                                        <tr>
+                    <th class="table-info col-sm-4 col-md-4">
+                        <label>Telephone</label>
+                    </th>
+                    <td class="col-sm-8 col-md-8 space"><p>+81-11-611-4181</p></td>
+                </tr>
+                                        <tr>
+                    <th class="table-info col-sm-4 col-md-4">
+                        <label>E-Mail</label>
+                    </th>
+                    <td class="col-sm-8 col-md-8 space">chiken@spmed.or.jp</td>
+                </tr>
+                                        <tr>
+                    <th class="table-info col-sm-4 col-md-4">
+                        <label>Approval Status</label>
+                    </th>
+                    <td class="col-sm-8 col-md-8 space">Approval</td>
+                </tr>
+                                        <tr>
+                    <th class="table-info col-sm-4 col-md-4">
+                        <label>Date of approval</label>
+                    </th>
+                    <td class="col-sm-8 col-md-8 space"><p>Nov. 10, 2026</p></td>
+                </tr>
+                        </tbody>
+        </table>
+        <!-- 20230822 SEC 要件14 研究計画情報閲覧画面　終了変更申請による項目表示 mod start-->
+    <!-- 20230822 SEC 要件14 研究計画情報閲覧画面　終了変更申請による項目表示 mod end-->
+                <table class="table table-bordered">
+            <tbody>
+                    <tr>
+                <th class="table-info col-sm-4 col-md-4">
+                    <label>Plan to share IPD</label>
+                </th>
+                <td class="col-sm-8 col-md-8 space"><p>Yes</p></td>
+            </tr>
+                            <tr>
+                <th class="table-info col-sm-4 col-md-4">
+                    <label>Plan description</label>
+                </th>
+                <td class="col-sm-8 col-md-8 space"><p>The data sharing policy of Johnson &amp; Johnson Innovative Medicine is available at www.innovativemedicine.jnj.com/our-innovation/clinical-trials/transparency.
+As noted on this site, requests for access to the study data can be submitted through Yale Open Data Access (YODA) Project site at yoda.yale.edu</p></td>
+            </tr>
+                    </tbody>
+        </table>
+    <table class="table table-bordered">
+    <tbody>
+            </tbody>
+</table>
+
+<table class="table table-bordered">
+    <tbody>
+            <tr>
+            <th class="table-info col-sm-4 col-md-4">
+                <label>Countries of Recruitment（Except Japan）</label>
+            </th>
+            <td class="col-sm-8 col-md-8 space"><p>none</p></td>
+        </tr>
+        </tbody>
+</table>
+
+
+<div class="text-center">
+
+    <!-- 20230824 SEC 要件10 研究計画情報閲覧画面　変更履歴一覧ボタン追加 add start-->
+        <!-- 20230824 SEC 要件10 研究計画情報閲覧画面　変更履歴一覧ボタン追加 add end-->
+
+    <button type="button" class="btn btn-primary" id="close">Close</button></div>
+<!-- 20230824 SEC 要件10 研究計画情報閲覧画面　変更履歴一覧ボタン追加 add start-->
+</form><!-- 20230824 SEC 要件10 研究計画情報閲覧画面　変更履歴一覧ボタン追加 add end-->
+
+
+
+
+
+        <!-- ページトップへ -->
+        <button class="btn btn-info" id="page-top">画面トップへ</button>
+
+        <!-- フッター -->
+        <footer class="page-footer">
+                                    <p class="text-center margin-top10">お問い合わせはこちら / For inquiries here<img alt="システム問い合わせ" src="/img/mail.png" title="システム問い合わせ" width="181" height="25" border="0">
+            <!--20250709 NPS スポット対応「利用規約」の追加 mod start-->
+            <br>利用規約は<strong><a href="/agreement">こちら</a></strong>
+            <!--20250709 NPS スポット対応「利用規約」の追加 mod end-->
+            <br>個人情報保護方針は<strong><a href="/privacy-policy">こちら</a></strong>
+                            <p id="copyright">Copyright　&copy; Ministry of Health, Labour and Welfare, All Rights reserved.</p>
+        </footer>
+    </div>
+
+     <!--[if lt IE 9]>
+         <script src="/js/html5shiv.min.js"></script>
+         <script src="/js/respond.min.js"></script>
+    <![endif]-->
+    
+	<script src="/bootstrap/js/bootstrap.min.js?1709638640"></script>
+	<script src="/js/jquery-1.12.4.min.js?1772782738"></script>
+	<script src="/js/jquery-migrate-1.4.1.min.js?1772782738"></script>
+	<script src="/js/common.js?1772782738"></script>
+	<script src="/js/jquery.selection.js?1772782738"></script>
+	<script src="/js/reports/text-multiple.js?1772782738"></script>
+    <script>    $(function() {
+        // class toggle
+        $("#btn-toggle-01").click(function(){
+            $(this).toggleClass("fa-plus-circle");
+            $(this).toggleClass("fa-minus-circle");
+        });
+        $("#btn-toggle-01-01").click(function(){
+            $(this).toggleClass("fa-plus-circle");
+            $(this).toggleClass("fa-minus-circle");
+        });
+        $("#btn-toggle-01-02").click(function(){
+            $(this).toggleClass("fa-plus-circle");
+            $(this).toggleClass("fa-minus-circle");
+        });
+        $("#btn-toggle-01-03").click(function(){
+            $(this).toggleClass("fa-plus-circle");
+            $(this).toggleClass("fa-minus-circle");
+        });
+        $("#btn-toggle-01-04").click(function(){
+            $(this).toggleClass("fa-plus-circle");
+            $(this).toggleClass("fa-minus-circle");
+        });
+        // open
+        $("#btn-open").click(function(){
+            $('a[id^=btn-toggle-]').toggleClass("fa-plus-circle",false);
+            $('a[id^=btn-toggle-]').toggleClass("fa-minus-circle",true);
+            $('div[id^=area-toggle-]').collapse('show');
+
+        });
+        $("#btn-close").click(function(){
+            $('a[id^=btn-toggle-]').toggleClass("fa-plus-circle",true);
+            $('a[id^=btn-toggle-]').toggleClass("fa-minus-circle",false);
+            $('div[id^=area-toggle-]').collapse('hide');
+        });
+
+        // close-window
+        closeWindow();
+    });
+
+    function closeWindow() {
+        $('#close').click(function() {
+            window.open('about:blank', '_self').close();
+        });
+    }
+</script>
+    </body>
+</html>

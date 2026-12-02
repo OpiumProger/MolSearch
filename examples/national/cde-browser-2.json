@@ -1,0 +1,134 @@
+{
+  "run_id": "browser-d28056922794f428ed11656e",
+  "mode": "browser",
+  "query": "JNJ-78278343",
+  "finished_at": "2026-11-26T14:47:57.064036+00:00",
+  "label": "cde-trials · браузерный срез",
+  "results": [
+    {
+      "source_id": "cde-trials",
+      "status": "browser_snapshot",
+      "records": [
+        {
+          "id": "CTR20255206",
+          "title": "比较Pasritamig联合多西他赛和多西他赛治疗转移性去势抵抗性前列腺癌(KLK2-PASenger)",
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml",
+          "raw": {
+            "_connector": "national-v1",
+            "source_id": "cde-trials",
+            "kind": "trial",
+            "identifiers": [
+              "trial:CTR20255206"
+            ],
+            "title": "比较Pasritamig联合多西他赛和多西他赛治疗转移性去势抵抗性前列腺癌(KLK2-PASenger)",
+            "source_url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml",
+            "fields": {
+              "source_fields": {
+                "登记号": "CTR20255206",
+                "试验状态": "进行中",
+                "申请人联系人": "唐晓丹",
+                "首次公示信息日期": "2026-01-09",
+                "申请人名称": "1 2 3 4",
+                "相关登记号": "",
+                "药物名称": "Pasritamig注射液 曾用名:",
+                "药物类型": "生物制品",
+                "临床申请受理号": "企业选择不公示",
+                "适应症": "转移性去势抵抗性前列腺癌",
+                "试验专业题目": "一项比较Pasritamig（JNJ-78278343，一种靶向人激肽释放酶2的T细胞重定向药物）联合多西他赛和多西他赛治疗转移性去势抵抗性前列腺癌的III期、随机、开放性研究",
+                "试验通俗题目": "比较Pasritamig联合多西他赛和多西他赛治疗转移性去势抵抗性前列腺癌(KLK2-PASenger)",
+                "试验方案编号": "78278343PCR3003",
+                "方案最新版本号": "修正案1",
+                "版本日期:": "2026-06-29",
+                "方案是否为联合用药": "是",
+                "联系人姓名": "唐晓丹",
+                "联系人座机": "021-33379202",
+                "联系人手机号": "",
+                "联系人Email": "Xtang14@its.jnj.com",
+                "联系人邮政地址": "上海市-上海市-徐汇区桂菁路65号新研大厦6F",
+                "联系人邮编": "200233",
+                "试验分类": "安全性和有效性",
+                "试验分期": "III期",
+                "设计类型": "平行分组",
+                "随机化": "随机化",
+                "盲法": "开放",
+                "试验范围": "国际多中心试验",
+                "年龄": "18岁(最小年龄)至 无上限 (最大年龄)",
+                "性别": "男+女",
+                "健康受试者": "无",
+                "入选标准": "1 签署知情同意书时年龄≥18岁或达到研究实施所在地区的法定成年年龄 2 组织学确诊为前列腺腺癌 3 在筛选时患有转移性疾病，并由研究者确认 4 受试者在整个治疗期内必须接受持续的GnRH（促性腺激素释放激素 ）类似物（激动剂或拮抗剂）ADT（雄激素剥夺治疗 ），或既往接受过双侧睾丸切除术，筛选时血清睾酮≤50 ng/dL（≤1.73 nmol/L） 5 对于任何阶段的疾病，接受至少1种新型ARPI（雄激素受体通路抑制剂）治疗时出现进展，但接受的不同ARPI（例如，醋酸阿比特龙、阿帕他胺、恩扎卢胺、达罗他胺）不超过2种。必须在随机分配至研究前停用ARPI 6 ECOG(美国东部肿瘤协作组)体能状态评分为0至1分",
+                "排除标准": "1 已知有前列腺癌脑或软脑膜转移史 2 已知有BRCA 1/2（乳腺癌基因1/2）突变（胚系或体系）且未接受过PARP抑制剂治疗，除非无法获得PARP抑制剂或存在使用禁忌 3 既往或同时患有第二恶性肿瘤（除研究疾病外），因为其自然病史或治疗可能干扰研究终点 4 在任何治疗背景下接受过针对前列腺癌的细胞毒性化疗 5 既往接受过KLK-2（激肽释放酶2 ）靶向治疗",
+                "试验药": "序号 名称 用法 1 中文通用名:Pasritamig (JNJ-78278343） 英文通用名:Pasritamig (JNJ-78278343） 商品名称:NA 剂型:溶液 规格:NA 用法用量:研究参与者将接受pasritamig 用药时程:参与者将接受Pasritamig治疗，直至完成治疗结束访视，或经盲法独立中央评审（BICR）确认出现影像学进展，或达到方案规定的停止标准",
+                "序号": "版本号",
+                "对照药": "序号 名称 用法 1 中文通用名:多西他赛 英文通用名:docetaxel 商品名称:NA 剂型:溶液 规格:NA 用法用量:研究参与者将接受多西他赛 用药时程:参与者将接受多西他赛治疗，直至试验结束（EOT）或满足停止多西他赛的条件 2 中文通用名:泼尼松 英文通用名:prednisone 商品名称:NA 剂型:片剂 规格:NA 用法用量:研究参与者将接受泼尼松与多西他赛联合给药 用药时程:研究参与者在接受多西他赛治疗期间，将按研究者的判断口服泼尼松",
+                "主要终点指标及评价时间": "序号 指标 评价时间 终点指标选择 1 影像学无进展生存期 rPFS（通过BICR评定） 约1年10个月 有效性指标",
+                "评价时间": "终点指标选择",
+                "次要终点指标及评价时间": "序号 指标 评价时间 终点指标选择 1 总生存期OS 约4年5个月 有效性指标 2 至症状进展时间 约4年5个月 有效性指标 3 至后续治疗时间 约4年5个月 有效性指标 4 至骨骼相关事件时间 约4年5个月 有效性指标 5 客观缓解率 约4年5个月 有效性指标 6 缓解持续时间 约4年5个月 有效性指标 7 至PSA（前列腺特异性抗原）进展时间 约4年5个月 有效性指标 8 达到PSA50缓解的患者比例 约4年5个月 有效性指标 9 达到PSA90缓解的患者比例 约4年5个月 有效性指标 10 PSA缓解持续时间 约4年5个月 有效性指标 11 PFS2(后续治疗无进展生存期) 约4年5个月 有效性指标 12 按严重程度统计的不良事件（AEs）和严重不良事件（SAEs）受试者人数 约4年5个月 安全性指标 13 出现临床实验室检查异常的受试者人数 约4年5个月 安全性指标 14 以简短疼痛清单-简表（BPI-SF）评估的与基线相比健康相关生活质量（HRQoL）的变化 约4年5个月 有效性指标 15 以欧洲肿瘤研究与治疗组织癌症生活质量问卷核心量表（EORTC QLQ-C30）评分评估的与基线相比健康相关生活质量（HRQoL）的变化 约4年5个月 有效性指标 16 以欧洲肿瘤研究与治疗组织前列腺生活质量问卷（EORTC QLQ-PR25）评分评估的与基线相比健康相关生活质量（HRQoL）的变化 约4年5个月 有效性指标 17 以欧洲生活质量视觉模拟量表（EQ-5D VAS）得分评估的与基线相比健康相关生活质量（HRQoL）的变化 约4年5个月 有效性指标 18 以 BPI-SF 评估的疼痛持续恶化时间（达到持续加重的时间） 约4年5个月 有效性指标 19 以 EORTC IL-6 评分评估的治疗副作用（注：IL-6 通常指白介素-6） 约4年5个月 有效性指标 20 欧洲生活质量五维五级量表（EQ-5D-5L）评分 约4年5个月 有效性指标",
+                "1": "姓名",
+                "电话": "028-85422449",
+                "Email": "dongqiang@scu.edu.cn",
+                "邮政地址": "四川省-成都市-武侯区国学巷37号",
+                "邮编": "610041",
+                "单位名称": "四川大学华西医院",
+                "主要研究者": "国家或地区",
+                "省（州）": "城市",
+                "审查结论": "批准日期/备案日期",
+                "目标入组人数": "国内: 85 ； 国际: 800 ；",
+                "已入组人数": "国内: 1 ； 国际: 10 ；",
+                "实际入组总人数": "国内: 登记人暂未填写该信息； 国际: 登记人暂未填写该信息；",
+                "第一例受试者签署知情同意书日期": "国内：2026-03-16； 国际：2025-12-19；",
+                "第一例受试者入组日期": "国内：2026-04-24； 国际：2026-01-26；",
+                "试验完成日期": "国内：登记人暂未填写该信息； 国际：登记人暂未填写该信息；"
+              },
+              "first_posted_at": "2026-01-09",
+              "status": "进行中",
+              "countries": [
+                "China"
+              ]
+            },
+            "events": [
+              {
+                "type": "registry_posted",
+                "value": "CDE first public posting",
+                "event_date": "2026-01-09",
+                "publication_date": "2026-01-09"
+              }
+            ]
+          },
+          "evidence": [
+            {
+              "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml",
+              "sha256": "17edd602d9004a8852de4a8e5235ddf3db4990f1f26d0eb8db942c10034053a5",
+              "captured_at": "2026-11-26T14:47:57.064036+00:00",
+              "retrieved_at": null,
+              "capture_method": "browser_dom_supplied",
+              "verification": "not_a_signed_http_response",
+              "file": "national-raw/17edd602d9004a8852de4a8e5235ddf3db4990f1f26d0eb8db942c10034053a5.html"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml",
+          "sha256": "17edd602d9004a8852de4a8e5235ddf3db4990f1f26d0eb8db942c10034053a5",
+          "captured_at": "2026-11-26T14:47:57.064036+00:00",
+          "retrieved_at": null,
+          "capture_method": "browser_dom_supplied",
+          "verification": "not_a_signed_http_response",
+          "file": "national-raw/17edd602d9004a8852de4a8e5235ddf3db4990f1f26d0eb8db942c10034053a5.html"
+        }
+      ],
+      "returned": 1,
+      "total": null,
+      "has_more": true,
+      "query": "JNJ-78278343",
+      "scope": "Imported browser DOM for the stated query; source pagination not fully captured",
+      "notes": [
+        "Browser capture does not mean that unattended HTTP access is available"
+      ]
+    }
+  ],
+  "summary": {
+    "browser_snapshot": 1
+  }
+}

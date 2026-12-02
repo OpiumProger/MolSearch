@@ -1,0 +1,16 @@
+{
+  "source": "WHO ICTRP",
+  "checked_on": "2026-11-26",
+  "query_file": "../запросы/who.json",
+  "status": "reference",
+  "evidence_url": "https://www.who.int/tools/clinical-trials-registry-platform/network/who-data-set/downloading-records-from-the-ictrp-database",
+  "observation": {
+    "formats": [
+      "CSV",
+      "XML"
+    ],
+    "update_frequency": "еженедельно",
+    "commercial_use_permitted_under_published_terms": false
+  },
+  "interpretation": "Условия WHO исключают коммерческое использование. Сохранены только сведения о доступе. Для радара фармкомпании используйте первичные источники с подходящими условиями."
+}

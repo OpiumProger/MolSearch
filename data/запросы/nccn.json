@@ -1,0 +1,9 @@
+{
+  "source": "NCCN",
+  "method": "lookup",
+  "entry_url": "https://www.nccn.org/guidelines/category_1",
+  "query": "Prostate Cancer, NCCN Clinical Practice Guidelines in Oncology",
+  "steps": "Откройте профессиональный каталог, выберите Prostate Cancer и доступную редакцию. После входа по правилам вашей лицензии запишите версию и клинический узел. Уточните права на повторное использование.",
+  "save_fields": "версия, дата, клинический узел и категория рекомендации",
+  "control_url": "https://www.nccn.org/guidelines/guidelines-detail?category=1&id=1459"
+}

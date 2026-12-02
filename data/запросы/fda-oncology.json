@@ -1,0 +1,9 @@
+{
+  "source": "FDA — онкологические решения",
+  "method": "lookup",
+  "entry_url": "https://www.fda.gov/drugs/resources-information-approved-drugs/oncology-cancerhematologic-malignancies-approval-notifications",
+  "query": "Pluvicto PSMAfore March 28 2025",
+  "steps": "По названию и NCT найдите Cancer Approval. Прочтите первое предложение с датой, раздел популяции и ссылку на инструкцию. Для интерпретации исходов сверяйтесь с документом FDA Clinical Trial Endpoints for the Approval of Cancer Drugs and Biologics.",
+  "save_fields": "дата действия, молекула, biomarker, требуемое предшествующее лечение, регистрационное событие, NCT",
+  "control_url": "https://www.fda.gov/drugs/cancer-approvals/fda-expands-pluvictos-metastatic-castration-resistant-prostate-cancer-indication"
+}

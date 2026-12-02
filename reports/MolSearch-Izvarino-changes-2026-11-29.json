@@ -1,0 +1,165 @@
+{
+  "baseline_job_id": "8be770e69dcd4c1ba5fbdea016888035",
+  "baseline_finished_at": "2026-11-28T17:41:03.370559+00:00",
+  "current_job_id": "d8a05b56a81342d3bc6ae681c153c1d2",
+  "priorities_changed": false,
+  "summary": "Состав, порядок и решения топ-10 не изменились. Изменения клинических данных/подборки источников среди общих кандидатов топ-10: 0. Изменённых строк полного скрининга: 1 (5-Fluorouracil).",
+  "added_top10": [],
+  "removed_top10": [],
+  "priority_changes": [],
+  "clinical_changes": [],
+  "registry_date_updates": [],
+  "screening_changes": [
+    {
+      "name": "5-Fluorouracil",
+      "changed_fields": [
+        "publication_pmids"
+      ],
+      "before": {
+        "publication_pmids": [
+          "2409240",
+          "32205017",
+          "1747791"
+        ]
+      },
+      "after": {
+        "publication_pmids": [
+          "2409240",
+          "1747791",
+          "39147209"
+        ]
+      }
+    }
+  ],
+  "procurement_price_changes": [],
+  "added_input_names": [],
+  "removed_input_names": [],
+  "coverage_before": {
+    "input_names": 306,
+    "audited_names": 306,
+    "canonical_groups": 239,
+    "canonical_from_input": 238,
+    "extra_dossier_context": [
+      "Резвилутамид"
+    ],
+    "requested_trials": 275,
+    "retrieved_trials": 275,
+    "missing_trials": [],
+    "groups_with_numeric_results": 44,
+    "eligible_groups": 144,
+    "primary_hr_no_advantage_groups": 2,
+    "other_indication_trials_not_used": [
+      "NCT01362374",
+      "NCT00321620",
+      "NCT00861705",
+      "NCT02853331",
+      "NCT03023423",
+      "NCT03177239",
+      "NCT02536469",
+      "NCT02807636",
+      "NCT03363893",
+      "NCT04145622",
+      "NCT04704219"
+    ],
+    "mixed_cancer_trials": [
+      "NCT07902921",
+      "NCT07730125",
+      "NCT07620574",
+      "NCT07594106",
+      "NCT07288359",
+      "NCT07285044",
+      "NCT07292168",
+      "NCT07189871",
+      "NCT07072728",
+      "NCT06782555",
+      "NCT06172478",
+      "NCT06239194",
+      "NCT05944237",
+      "NCT05988918",
+      "NCT05919264",
+      "NCT05708950",
+      "NCT05489211",
+      "NCT05546268",
+      "NCT04585750",
+      "NCT04606446",
+      "NCT04557449",
+      "NCT04550494",
+      "NCT03972657",
+      "NCT03866382",
+      "NCT03568656",
+      "NCT03460977",
+      "NCT02051218",
+      "NCT03098160",
+      "NCT03493945",
+      "NCT03367819"
+    ],
+    "reviewed_context_sha256": "56b0637ba5ece3db7a74ed28e4da1d356eb21db9c821c94736781bf646889db0",
+    "trial_errors": [],
+    "publication_errors": [],
+    "note": "Проверены все исходные названия. Клинические данные ограничены связанными сохранёнными исследованиями и до 3 PubMed-публикаций на экспериментальную группу названий. Это не полный мировой поиск; все неудачные загрузки перечислены."
+  },
+  "coverage_after": {
+    "input_names": 306,
+    "audited_names": 306,
+    "canonical_groups": 239,
+    "canonical_from_input": 238,
+    "extra_dossier_context": [
+      "Резвилутамид"
+    ],
+    "requested_trials": 274,
+    "retrieved_trials": 274,
+    "missing_trials": [],
+    "groups_with_numeric_results": 44,
+    "eligible_groups": 144,
+    "primary_hr_no_advantage_groups": 2,
+    "other_indication_trials_not_used": [
+      "NCT02536469",
+      "NCT00321620",
+      "NCT00861705",
+      "NCT02853331",
+      "NCT03023423",
+      "NCT03177239",
+      "NCT02807636",
+      "NCT03363893",
+      "NCT04145622",
+      "NCT04704219"
+    ],
+    "mixed_cancer_trials": [
+      "NCT02051218",
+      "NCT03568656",
+      "NCT03460977",
+      "NCT03972657",
+      "NCT03866382",
+      "NCT04585750",
+      "NCT04606446",
+      "NCT04557449",
+      "NCT04550494",
+      "NCT05489211",
+      "NCT05546268",
+      "NCT05919264",
+      "NCT05708950",
+      "NCT05944237",
+      "NCT05988918",
+      "NCT06172478",
+      "NCT06239194",
+      "NCT06782555",
+      "NCT07072728",
+      "NCT07189871",
+      "NCT07288359",
+      "NCT07285044",
+      "NCT07292168",
+      "NCT07620574",
+      "NCT07594106",
+      "NCT07730125",
+      "NCT07902921",
+      "NCT03098160",
+      "NCT03493945",
+      "NCT03367819"
+    ],
+    "reviewed_context_sha256": "56b0637ba5ece3db7a74ed28e4da1d356eb21db9c821c94736781bf646889db0",
+    "trial_errors": [],
+    "publication_errors": [],
+    "note": "Проверены все исходные названия. Клинические данные ограничены связанными сохранёнными исследованиями и до 3 PubMed-публикаций на экспериментальную группу названий. Это не полный мировой поиск; все неудачные загрузки перечислены."
+  },
+  "limitations": "Изменение выдачи PubMed или состава сохранённой выборки не доказывает появление нового результата. Отсутствие изменений в доступных источниках не подтверждает отсутствие новых данных во всём мире. Проверенный вручную контекст не считается заново верифицированным при сетевом обновлении."
+}

@@ -1,0 +1,192 @@
+{
+  "run_id": "79e9b389e241468da3eef9d3535b2179",
+  "mode": "search",
+  "query": "Pluvicto",
+  "started_at": "2026-11-26T14:44:45.985446+00:00",
+  "finished_at": "2026-11-26T14:45:00.340836+00:00",
+  "since": "2025-01-01",
+  "until": "2026-11-26",
+  "results": [
+    {
+      "source_id": "pmda",
+      "status": "partial",
+      "query": "Pluvicto",
+      "records": [
+        {
+          "id": "2025:40",
+          "title": "プルヴィクト静注",
+          "url": "https://www.pmda.go.jp/files/000277966.xlsx",
+          "raw": {
+            "_connector": "national-v1",
+            "source_id": "pmda",
+            "kind": "regulatory",
+            "identifiers": [
+              "regulatory:pmda-jp:プルヴィクト静注|ルテチウムビピボチドテトラキセタン（177Lu）"
+            ],
+            "title": "プルヴィクト静注",
+            "source_url": "https://www.pmda.go.jp/files/000277966.xlsx",
+            "fields": {
+              "brand_name": "プルヴィクト静注",
+              "inn": "ルテチウムビピボチドテトラキセタン（177Lu）",
+              "approval_date": "2025-09-19",
+              "approval_type_source": "承　認",
+              "indication_source": "PSMA 陽性の遠隔転移を有する去勢抵抗性前立腺癌を効能・効果とする新有効成分含有医薬品",
+              "source_cells": {
+                "A": "放射",
+                "B": "2025.9.19",
+                "C": "37",
+                "D": "プルヴィクト静注\n(ノバルティスファーマ㈱、4010401011491)",
+                "E": "承　認",
+                "F": "ルテチウムビピボチドテトラキセタン（177Lu）",
+                "G": "PSMA 陽性の遠隔転移を有する去勢抵抗性前立腺癌を効能・効果とする新有効成分含有医薬品"
+              },
+              "source_row_number": 40,
+              "source_sheet": "sheet1",
+              "fiscal_year": 2025,
+              "countries": [
+                "Japan"
+              ],
+              "language": "ja"
+            },
+            "events": [
+              {
+                "type": "regulatory_event",
+                "value": "PMDA Japanese approval list",
+                "event_date": "2025-09-19",
+                "publication_date": null
+              }
+            ]
+          },
+          "evidence": [
+            {
+              "url": "https://www.pmda.go.jp/review-services/drug-reviews/review-information/p-drugs/0010.html",
+              "retrieved_at": "2026-11-26T14:44:48.256598+00:00",
+              "saved_at": 1795704288.2566104,
+              "sha256": "2ccbce53c1ff98038ff4f863d6b93579d688000af8482c70abda4a30beebb02e",
+              "content_type": "text/html",
+              "http_status": 200,
+              "cached": false,
+              "file": "national-raw/2ccbce53c1ff98038ff4f863d6b93579d688000af8482c70abda4a30beebb02e.bin"
+            },
+            {
+              "url": "https://www.pmda.go.jp/review-services/drug-reviews/review-information/p-drugs/0039.html",
+              "retrieved_at": "2026-11-26T14:44:54.469188+00:00",
+              "saved_at": 1795704294.4692013,
+              "sha256": "232e315cdb47a003d74550b69b7744f68c512c847f51f2812948722cd0bcddfb",
+              "content_type": "text/html",
+              "http_status": 200,
+              "cached": false,
+              "file": "national-raw/232e315cdb47a003d74550b69b7744f68c512c847f51f2812948722cd0bcddfb.bin"
+            },
+            {
+              "url": "https://www.pmda.go.jp/files/000277966.xlsx",
+              "retrieved_at": "2026-11-26T14:44:56.194991+00:00",
+              "saved_at": 1795704296.1950016,
+              "sha256": "94ad54b5b7bc112bd4ee19f1698ff53d036a5ac7c6fcf3d907105146c6cf3742",
+              "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+              "http_status": 200,
+              "cached": false,
+              "file": "national-raw/94ad54b5b7bc112bd4ee19f1698ff53d036a5ac7c6fcf3d907105146c6cf3742.bin"
+            }
+          ]
+        }
+      ],
+      "returned": 1,
+      "total": 1,
+      "has_more": false,
+      "evidence": [
+        {
+          "url": "https://www.pmda.go.jp/review-services/drug-reviews/review-information/p-drugs/0010.html",
+          "retrieved_at": "2026-11-26T14:44:48.256598+00:00",
+          "saved_at": 1795704288.2566104,
+          "sha256": "2ccbce53c1ff98038ff4f863d6b93579d688000af8482c70abda4a30beebb02e",
+          "content_type": "text/html",
+          "http_status": 200,
+          "cached": false,
+          "file": "national-raw/2ccbce53c1ff98038ff4f863d6b93579d688000af8482c70abda4a30beebb02e.bin"
+        },
+        {
+          "url": "https://www.pmda.go.jp/review-services/drug-reviews/review-information/p-drugs/0040.html",
+          "retrieved_at": "2026-11-26T14:44:50.458087+00:00",
+          "saved_at": 1795704290.4581003,
+          "sha256": "4ec1ed63d8003306a0dd6fb7d43a0c63015e660743fdebc66d15f9a495b0be2c",
+          "content_type": "text/html",
+          "http_status": 200,
+          "cached": false,
+          "file": "national-raw/4ec1ed63d8003306a0dd6fb7d43a0c63015e660743fdebc66d15f9a495b0be2c.bin"
+        },
+        {
+          "url": "https://www.pmda.go.jp/files/000281578.xlsx",
+          "retrieved_at": "2026-11-26T14:44:52.071528+00:00",
+          "saved_at": 1795704292.0715406,
+          "sha256": "b201c27bc63c389166eaeb7d63643158c9c29bed5c461173dbd383af349f9172",
+          "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "http_status": 200,
+          "cached": false,
+          "file": "national-raw/b201c27bc63c389166eaeb7d63643158c9c29bed5c461173dbd383af349f9172.bin"
+        },
+        {
+          "url": "https://www.pmda.go.jp/review-services/drug-reviews/review-information/p-drugs/0039.html",
+          "retrieved_at": "2026-11-26T14:44:54.469188+00:00",
+          "saved_at": 1795704294.4692013,
+          "sha256": "232e315cdb47a003d74550b69b7744f68c512c847f51f2812948722cd0bcddfb",
+          "content_type": "text/html",
+          "http_status": 200,
+          "cached": false,
+          "file": "national-raw/232e315cdb47a003d74550b69b7744f68c512c847f51f2812948722cd0bcddfb.bin"
+        },
+        {
+          "url": "https://www.pmda.go.jp/files/000277966.xlsx",
+          "retrieved_at": "2026-11-26T14:44:56.194991+00:00",
+          "saved_at": 1795704296.1950016,
+          "sha256": "94ad54b5b7bc112bd4ee19f1698ff53d036a5ac7c6fcf3d907105146c6cf3742",
+          "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "http_status": 200,
+          "cached": false,
+          "file": "national-raw/94ad54b5b7bc112bd4ee19f1698ff53d036a5ac7c6fcf3d907105146c6cf3742.bin"
+        },
+        {
+          "url": "https://www.pmda.go.jp/review-services/drug-reviews/review-information/p-drugs/0037.html",
+          "retrieved_at": "2026-11-26T14:44:58.460275+00:00",
+          "saved_at": 1795704298.460289,
+          "sha256": "6debeda69fb2361dad984cb5f99b5ec552c3ba09505eadf41214a2c1018e540b",
+          "content_type": "text/html",
+          "http_status": 200,
+          "cached": false,
+          "file": "national-raw/6debeda69fb2361dad984cb5f99b5ec552c3ba09505eadf41214a2c1018e540b.bin"
+        },
+        {
+          "url": "https://www.pmda.go.jp/files/000274663.xlsx",
+          "retrieved_at": "2026-11-26T14:45:00.316167+00:00",
+          "saved_at": 1795704300.316178,
+          "sha256": "8053ecf3f373e9dad05ed705611c2921825c396020202109e4a144d90edfce81",
+          "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "http_status": 200,
+          "cached": false,
+          "file": "national-raw/8053ecf3f373e9dad05ed705611c2921825c396020202109e4a144d90edfce81.bin"
+        }
+      ],
+      "scope": "Japanese fiscal-year approval XLSX; English review catalog as a fallback",
+      "notes": [
+        "Official Japanese annual approval workbooks; at most eight fiscal years per run",
+        "Brand/company multiline cells stay together; no invented split of presentations",
+        "Keyword coverage depends on Japanese names and explicit aliases"
+      ],
+      "connector": {
+        "country": "Japan",
+        "channel": "official_xlsx_and_html",
+        "scope": "Japanese fiscal-year approval XLSX; English review catalog as a fallback"
+      },
+      "searched_fiscal_years": [
+        2026,
+        2025,
+        2024
+      ],
+      "failed_fiscal_years": [],
+      "rows_examined": 285
+    }
+  ],
+  "summary": {
+    "partial": 1
+  }
+}

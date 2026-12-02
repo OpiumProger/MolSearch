@@ -1,0 +1,9 @@
+{
+  "source": "AUA / SUO",
+  "method": "lookup",
+  "entry_url": "https://www.auanet.org/",
+  "query": "Advanced Prostate Cancer AUA/SUO Guideline Amended 2023",
+  "steps": "В каталоге Guidelines выберите Advanced Prostate Cancer и нужную редакцию. В PDF найдите заголовок клинического состояния и номер положения. Зафиксируйте дату пересмотра.",
+  "save_fields": "название, версия, страна, номер положения, популяция",
+  "control_url": "https://www.auanet.org/documents/Guidelines/PDF/2023%20Guidelines/APC%20Unabridged%20FINAL%20061223.pdf"
+}

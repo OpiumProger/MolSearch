@@ -1,0 +1,14 @@
+{
+  "source": "ASCO / JCO",
+  "checked_on": "2026-11-26",
+  "query_file": "../запросы/asco.json",
+  "status": "verified",
+  "evidence_url": "https://ascopubs.org/doi/10.1200/JCO.2025.43.16_suppl.5017",
+  "observation": {
+    "abstract_number": "5017",
+    "meeting": "ASCO Annual Meeting 2025",
+    "product": "pasritamig",
+    "trial_id": "NCT04898634"
+  },
+  "interpretation": "Один протокол может дать абстракт и статью. Считать участников повторно нельзя."
+}

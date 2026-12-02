@@ -1,0 +1,4684 @@
+{
+  "id": "pluvicto",
+  "name": "Pluvicto",
+  "aliases": [
+    "Pluvicto",
+    "プルヴィクト",
+    "lutetium lu 177 vipivotide tetraxetan",
+    "lutetium (177Lu) vipivotide tetraxetan"
+  ],
+  "identifiers": [
+    "regulatory:NDA215833",
+    "trial:NCT04689828"
+  ],
+  "alias_basis": "Продукт и active_ingredients в архивном ответе openFDA NDA215833",
+  "cohort": {
+    "population": "PSMA+ mCRPC",
+    "line": "После ARPI, при возможности отложить таксаны",
+    "biomarker": "PSMA+",
+    "comparator": null,
+    "endpoint": null,
+    "followup": null,
+    "prior_therapy": "ARPI",
+    "note": "Когорта из сообщения FDA относится к американскому показанию; доступ и показание в РФ проверяются отдельно."
+  },
+  "claims": [
+    {
+      "text": "28.03.2025 FDA расширила показание Pluvicto для PSMA+ mCRPC после ARPI при возможности отложить таксаны.",
+      "source_id": "fda-oncology",
+      "pointer": "/observation",
+      "evidence_ids": [
+        "5d5a9f4b9339d4711975ae45005f9f3d01520d41d8218b2d28e2f7ee37cf982a"
+      ],
+      "status": "archive_supported"
+    },
+    {
+      "text": "Заявка NDA215833 связывает регуляторную запись и документы; PSMAfore — NCT04689828.",
+      "source_id": "fda-oncology",
+      "pointer": "/observation/trial_id",
+      "evidence_ids": [
+        "5d5a9f4b9339d4711975ae45005f9f3d01520d41d8218b2d28e2f7ee37cf982a"
+      ],
+      "status": "archive_supported"
+    }
+  ],
+  "recommendation": {
+    "action": "Наблюдать",
+    "reason": "Регуляторное событие меняет круг альтернатив в конкретной группе пациентов.",
+    "risk": "Одобрение США не подтверждает доступ в РФ или возможность производства радиофармпрепарата компанией.",
+    "trigger": "Подтверждение российского показания, прав, радиофармацевтической инфраструктуры и экономики курса."
+  },
+  "gaps": [
+    "Сравнительные величины эффекта и безопасности с источниками",
+    "Регистрация и финансирование в РФ",
+    "Патентный и лицензионный анализ",
+    "Доступ к изотопу, технология, логистика и площадка",
+    "Помесячный спрос, курс и чистая цена"
+  ],
+  "records": [
+    {
+      "source_id": "openfda",
+      "source_url": "https://api.fda.gov/drug/drugsfda.json",
+      "identifiers": [
+        "regulatory:NDA215833"
+      ],
+      "kind": "regulatory",
+      "title": "NDA215833",
+      "fields": {
+        "application_number": "NDA215833",
+        "sponsor": "NOVARTIS",
+        "products": [
+          {
+            "product_number": "001",
+            "reference_drug": "Yes",
+            "brand_name": "PLUVICTO",
+            "active_ingredients": [
+              {
+                "name": "LUTETIUM LU-177 VIPIVOTIDE TETRAXETAN",
+                "strength": "27mCi/ML"
+              }
+            ],
+            "reference_standard": "Yes",
+            "dosage_form": "SOLUTION",
+            "route": "INTRAVENOUS",
+            "marketing_status": "Prescription"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "file": "результаты/openfda.json",
+          "sha256": "f8df8457f080018ef48cbfafe3f31960d4fdb146f2476de03227cc88ea4e364d",
+          "retrieved_at": "2026-11-26T08:15:39+00:00",
+          "checked_on": "2026-11-26"
+        }
+      ],
+      "events": [
+        {
+          "type": "regulatory_event",
+          "event_date": "2025-03-28",
+          "publication_date": null,
+          "value": "AP",
+          "submission_type": "SUPPL",
+          "submission_number": "24",
+          "documents": [
+            {
+              "id": "81781",
+              "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s021,024lbl.pdf",
+              "date": "20260302",
+              "type": "Label"
+            },
+            {
+              "id": "81896",
+              "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215833Orig1s021, s024ltr.pdf",
+              "date": "20250409",
+              "type": "Letter"
+            }
+          ]
+        },
+        {
+          "type": "regulatory_event",
+          "event_date": "2022-03-23",
+          "publication_date": null,
+          "value": "AP",
+          "submission_type": "ORIG",
+          "submission_number": "1",
+          "documents": [
+            {
+              "id": "70591",
+              "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2022/215833s000lbl.pdf",
+              "date": "20220323",
+              "type": "Label"
+            },
+            {
+              "id": "70596",
+              "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2022/215833Orig1s000ltr.pdf",
+              "date": "20220324",
+              "type": "Letter"
+            },
+            {
+              "id": "70788",
+              "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2022/215833Orig1s000TOC.html",
+              "date": "20220419",
+              "type": "Review"
+            }
+          ]
+        },
+        {
+          "type": "regulatory_event",
+          "event_date": "2026-07-31",
+          "publication_date": null,
+          "value": "AP",
+          "submission_type": "SUPPL",
+          "submission_number": "37",
+          "documents": [
+            {
+              "id": "86783",
+              "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/215833Orig1s037ltr.pdf",
+              "date": "20260804",
+              "type": "Letter"
+            },
+            {
+              "id": "86801",
+              "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s037lbl.pdf",
+              "date": "20260804",
+              "type": "Label"
+            }
+          ]
+        },
+        {
+          "type": "regulatory_event",
+          "event_date": "2026-04-07",
+          "publication_date": null,
+          "value": "AP",
+          "submission_type": "SUPPL",
+          "submission_number": "35",
+          "documents": [
+            {
+              "id": "85656",
+              "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/215833Orig1s035ltr.pdf",
+              "date": "20260409",
+              "type": "Letter"
+            },
+            {
+              "id": "85667",
+              "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s035lbl.pdf",
+              "date": "20260410",
+              "type": "Label"
+            }
+          ]
+        },
+        {
+          "type": "regulatory_event",
+          "event_date": "2025-03-28",
+          "publication_date": null,
+          "value": "AP",
+          "submission_type": "SUPPL",
+          "submission_number": "21",
+          "documents": [
+            {
+              "id": "81782",
+              "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s021,024lbl.pdf",
+              "date": "20260302",
+              "type": "Label"
+            },
+            {
+              "id": "81897",
+              "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215833Orig1s021, s024ltr.pdf",
+              "date": "20250409",
+              "type": "Letter"
+            }
+          ]
+        }
+      ],
+      "molecules": [
+        "pluvicto"
+      ],
+      "record_id": "269197ddcc21bd408fdd2cd011a28aa11fde45a2384e868972422f9223ca1d6e",
+      "raw_hash": "6de37ab3e8adc52e6d889b2e719b911eae89b131cd8140dfafc6c5059d073dd4",
+      "raw": {
+        "submissions": [
+          {
+            "submission_type": "SUPPL",
+            "submission_number": "24",
+            "submission_status": "AP",
+            "submission_status_date": "20250328",
+            "review_priority": "STANDARD",
+            "submission_class_code": "LABELING",
+            "submission_class_code_description": "Labeling",
+            "application_docs": [
+              {
+                "id": "81781",
+                "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s021,024lbl.pdf",
+                "date": "20260302",
+                "type": "Label"
+              },
+              {
+                "id": "81896",
+                "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215833Orig1s021, s024ltr.pdf",
+                "date": "20250409",
+                "type": "Letter"
+              }
+            ]
+          },
+          {
+            "submission_type": "ORIG",
+            "submission_number": "1",
+            "submission_status": "AP",
+            "submission_status_date": "20220323",
+            "review_priority": "PRIORITY",
+            "submission_class_code": "TYPE 1",
+            "submission_class_code_description": "Type 1 - New Molecular Entity",
+            "application_docs": [
+              {
+                "id": "70591",
+                "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2022/215833s000lbl.pdf",
+                "date": "20220323",
+                "type": "Label"
+              },
+              {
+                "id": "70596",
+                "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2022/215833Orig1s000ltr.pdf",
+                "date": "20220324",
+                "type": "Letter"
+              },
+              {
+                "id": "70788",
+                "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2022/215833Orig1s000TOC.html",
+                "date": "20220419",
+                "type": "Review"
+              }
+            ]
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": "37",
+            "submission_status": "AP",
+            "submission_status_date": "20260731",
+            "review_priority": "STANDARD",
+            "submission_class_code": "EFFICACY",
+            "submission_class_code_description": "Efficacy",
+            "application_docs": [
+              {
+                "id": "86783",
+                "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/215833Orig1s037ltr.pdf",
+                "date": "20260804",
+                "type": "Letter"
+              },
+              {
+                "id": "86801",
+                "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s037lbl.pdf",
+                "date": "20260804",
+                "type": "Label"
+              }
+            ]
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": "35",
+            "submission_status": "AP",
+            "submission_status_date": "20260407",
+            "review_priority": "STANDARD",
+            "submission_class_code": "LABELING",
+            "submission_class_code_description": "Labeling",
+            "application_docs": [
+              {
+                "id": "85656",
+                "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/215833Orig1s035ltr.pdf",
+                "date": "20260409",
+                "type": "Letter"
+              },
+              {
+                "id": "85667",
+                "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s035lbl.pdf",
+                "date": "20260410",
+                "type": "Label"
+              }
+            ]
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": "21",
+            "submission_status": "AP",
+            "submission_status_date": "20250328",
+            "review_priority": "STANDARD",
+            "submission_class_code": "EFFICACY",
+            "submission_class_code_description": "Efficacy",
+            "application_docs": [
+              {
+                "id": "81782",
+                "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s021,024lbl.pdf",
+                "date": "20260302",
+                "type": "Label"
+              },
+              {
+                "id": "81897",
+                "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215833Orig1s021, s024ltr.pdf",
+                "date": "20250409",
+                "type": "Letter"
+              }
+            ]
+          }
+        ],
+        "application_number": "NDA215833",
+        "sponsor_name": "NOVARTIS",
+        "openfda": {
+          "application_number": [
+            "NDA215833"
+          ],
+          "brand_name": [
+            "PLUVICTO"
+          ],
+          "generic_name": [
+            "LUTETIUM LU 177 VIPIVOTIDE TETRAXETAN"
+          ],
+          "manufacturer_name": [
+            "Novartis Pharmaceuticals Corporation"
+          ],
+          "product_ndc": [
+            "0078-1217"
+          ],
+          "product_type": [
+            "HUMAN PRESCRIPTION DRUG"
+          ],
+          "route": [
+            "INTRAVENOUS"
+          ],
+          "substance_name": [
+            "LUTETIUM LU-177 VIPIVOTIDE TETRAXETAN"
+          ],
+          "rxcui": [
+            "2597057",
+            "2597060"
+          ],
+          "spl_id": [
+            "ade5aa80-b303-470f-8e79-7edea0c4a1bc"
+          ],
+          "spl_set_id": [
+            "14908037-2892-4d98-a053-253ce35afb1a"
+          ],
+          "package_ndc": [
+            "0078-1217-61"
+          ],
+          "nui": [
+            "N0000194017",
+            "N0000194016"
+          ],
+          "pharm_class_epc": [
+            "Radioligand Therapeutic Agent [EPC]"
+          ],
+          "pharm_class_moa": [
+            "Radioligand Activity [MoA]"
+          ],
+          "unii": [
+            "G6UF363ECX"
+          ]
+        },
+        "products": [
+          {
+            "product_number": "001",
+            "reference_drug": "Yes",
+            "brand_name": "PLUVICTO",
+            "active_ingredients": [
+              {
+                "name": "LUTETIUM LU-177 VIPIVOTIDE TETRAXETAN",
+                "strength": "27mCi/ML"
+              }
+            ],
+            "reference_standard": "Yes",
+            "dosage_form": "SOLUTION",
+            "route": "INTRAVENOUS",
+            "marketing_status": "Prescription"
+          }
+        ]
+      },
+      "snapshot_id": "archive-2026-11-26",
+      "observed_at": "2026-11-26T13:51:33.013993+00:00",
+      "origin": "snapshot"
+    },
+    {
+      "source_id": "fda-oncology",
+      "source_url": "https://www.fda.gov/drugs/cancer-approvals/fda-expands-pluvictos-metastatic-castration-resistant-prostate-cancer-indication",
+      "identifiers": [
+        "regulatory:NDA215833"
+      ],
+      "kind": "regulatory",
+      "title": "FDA — онкологические решения",
+      "fields": {
+        "application_number": "NDA215833",
+        "event_date": "2025-03-28",
+        "event": "расширение показания",
+        "trial_id": "NCT04689828",
+        "cohort": "PSMA+ mCRPC после ARPI, при возможности отложить таксаны"
+      },
+      "evidence": [
+        {
+          "file": "результаты/fda-oncology.json",
+          "sha256": "5b75dd13f8bcd84a93018885a0d8bf5e5cf0f9976d6d7d55bc8d64912537de9c",
+          "retrieved_at": null,
+          "checked_on": "2026-11-26"
+        }
+      ],
+      "events": [
+        {
+          "type": "regulatory_event",
+          "value": "AP",
+          "event_date": "2025-03-28",
+          "publication_date": null,
+          "description": "расширение показания"
+        }
+      ],
+      "molecules": [
+        "pluvicto"
+      ],
+      "interpretation": "Одно расширение показания связывается с письмом FDA и PDF инструкции по той же заявке.",
+      "record_id": "5d5a9f4b9339d4711975ae45005f9f3d01520d41d8218b2d28e2f7ee37cf982a",
+      "raw_hash": "97af3e997e4054cf09e56c6ae69d35ccc2002b605296386ea0c13de512a1d800",
+      "raw": {
+        "source": "FDA — онкологические решения",
+        "checked_on": "2026-11-26",
+        "query_file": "../запросы/fda-oncology.json",
+        "status": "verified",
+        "evidence_url": "https://www.fda.gov/drugs/cancer-approvals/fda-expands-pluvictos-metastatic-castration-resistant-prostate-cancer-indication",
+        "observation": {
+          "application_number": "NDA215833",
+          "event_date": "2025-03-28",
+          "event": "расширение показания",
+          "trial_id": "NCT04689828",
+          "cohort": "PSMA+ mCRPC после ARPI, при возможности отложить таксаны"
+        },
+        "interpretation": "Одно расширение показания связывается с письмом FDA и PDF инструкции по той же заявке."
+      },
+      "snapshot_id": "archive-2026-11-26",
+      "observed_at": "2026-11-26T13:51:33.013993+00:00",
+      "origin": "snapshot"
+    },
+    {
+      "source_id": "mhlw",
+      "source_url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9559&dataType=1&pageNo=1",
+      "identifiers": [
+        "source:mhlw"
+      ],
+      "kind": "document",
+      "title": "MHLW",
+      "fields": {
+        "product": "プルヴィクト静注",
+        "document_date": "2025-11-11",
+        "unit": "1 флакон, 7.4 GBq",
+        "listed_price_jpy": 3389878
+      },
+      "evidence": [
+        {
+          "file": "результаты/mhlw.json",
+          "sha256": "3b4bcda66a0bc322e7d7bea1eb3e9d466951ebe72bf0ac4ec74da10c0002e241",
+          "retrieved_at": null,
+          "checked_on": "2026-11-26"
+        }
+      ],
+      "events": [],
+      "molecules": [
+        "pluvicto"
+      ],
+      "interpretation": "Сохранена историческая японская цена из официальной таблицы. Дата уведомления и страна обязательны для использования в модели.",
+      "record_id": "aa8a58ca6562a644c7ffe53d254d192528ce89cf89d3a2ba353237df2965a4d3",
+      "raw_hash": "2046fb14c4ea5f3f3f066738422aeb057bbf7cc7aea9c54a93db1e7520ef5410",
+      "raw": {
+        "source": "MHLW",
+        "checked_on": "2026-11-26",
+        "query_file": "../запросы/mhlw.json",
+        "status": "verified",
+        "evidence_url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9559&dataType=1&pageNo=1",
+        "observation": {
+          "product": "プルヴィクト静注",
+          "document_date": "2025-11-11",
+          "unit": "1 флакон, 7.4 GBq",
+          "listed_price_jpy": 3389878
+        },
+        "interpretation": "Сохранена историческая японская цена из официальной таблицы. Дата уведомления и страна обязательны для использования в модели."
+      },
+      "snapshot_id": "archive-2026-11-26",
+      "observed_at": "2026-11-26T13:51:33.013993+00:00",
+      "origin": "snapshot"
+    },
+    {
+      "source_id": "openfda",
+      "source_url": "https://api.fda.gov/drug/drugsfda.json",
+      "identifiers": [
+        "regulatory:NDA215833"
+      ],
+      "kind": "regulatory",
+      "title": "NDA215833",
+      "fields": {
+        "application_number": "NDA215833",
+        "sponsor": "NOVARTIS",
+        "products": [
+          {
+            "product_number": "001",
+            "reference_drug": "Yes",
+            "brand_name": "PLUVICTO",
+            "active_ingredients": [
+              {
+                "name": "LUTETIUM LU-177 VIPIVOTIDE TETRAXETAN",
+                "strength": "27mCi/ML"
+              }
+            ],
+            "reference_standard": "Yes",
+            "dosage_form": "SOLUTION",
+            "route": "INTRAVENOUS",
+            "marketing_status": "Prescription"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "url": "https://api.fda.gov/drug/drugsfda.json?search=application_number%3ANDA215833&limit=1",
+          "retrieved_at": "2026-11-26T13:55:00.998240+00:00",
+          "saved_at": 1795701300.9982526,
+          "sha256": "4b57acf9b2c304482e8f04f0e4db31e3df49f741d80a128073643b18cd037e16",
+          "content_type": "application/json; charset=utf-8",
+          "cached": false,
+          "file": "national-raw/4b57acf9b2c304482e8f04f0e4db31e3df49f741d80a128073643b18cd037e16.bin"
+        }
+      ],
+      "events": [
+        {
+          "type": "regulatory_event",
+          "event_date": "2025-03-28",
+          "publication_date": null,
+          "value": "AP",
+          "submission_type": "SUPPL",
+          "submission_number": "24",
+          "documents": [
+            {
+              "id": "81781",
+              "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s021,024lbl.pdf",
+              "date": "20260302",
+              "type": "Label"
+            },
+            {
+              "id": "81896",
+              "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215833Orig1s021, s024ltr.pdf",
+              "date": "20250409",
+              "type": "Letter"
+            }
+          ]
+        },
+        {
+          "type": "regulatory_event",
+          "event_date": "2022-03-23",
+          "publication_date": null,
+          "value": "AP",
+          "submission_type": "ORIG",
+          "submission_number": "1",
+          "documents": [
+            {
+              "id": "70591",
+              "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2022/215833s000lbl.pdf",
+              "date": "20220323",
+              "type": "Label"
+            },
+            {
+              "id": "70596",
+              "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2022/215833Orig1s000ltr.pdf",
+              "date": "20220324",
+              "type": "Letter"
+            },
+            {
+              "id": "70788",
+              "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2022/215833Orig1s000TOC.html",
+              "date": "20220419",
+              "type": "Review"
+            }
+          ]
+        },
+        {
+          "type": "regulatory_event",
+          "event_date": "2026-07-31",
+          "publication_date": null,
+          "value": "AP",
+          "submission_type": "SUPPL",
+          "submission_number": "37",
+          "documents": [
+            {
+              "id": "86783",
+              "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/215833Orig1s037ltr.pdf",
+              "date": "20260804",
+              "type": "Letter"
+            },
+            {
+              "id": "86801",
+              "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s037lbl.pdf",
+              "date": "20260804",
+              "type": "Label"
+            }
+          ]
+        },
+        {
+          "type": "regulatory_event",
+          "event_date": "2026-04-07",
+          "publication_date": null,
+          "value": "AP",
+          "submission_type": "SUPPL",
+          "submission_number": "35",
+          "documents": [
+            {
+              "id": "85656",
+              "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/215833Orig1s035ltr.pdf",
+              "date": "20260409",
+              "type": "Letter"
+            },
+            {
+              "id": "85667",
+              "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s035lbl.pdf",
+              "date": "20260410",
+              "type": "Label"
+            }
+          ]
+        },
+        {
+          "type": "regulatory_event",
+          "event_date": "2025-03-28",
+          "publication_date": null,
+          "value": "AP",
+          "submission_type": "SUPPL",
+          "submission_number": "21",
+          "documents": [
+            {
+              "id": "81782",
+              "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s021,024lbl.pdf",
+              "date": "20260302",
+              "type": "Label"
+            },
+            {
+              "id": "81897",
+              "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215833Orig1s021, s024ltr.pdf",
+              "date": "20250409",
+              "type": "Letter"
+            }
+          ]
+        }
+      ],
+      "molecules": [
+        "pluvicto"
+      ],
+      "record_id": "269197ddcc21bd408fdd2cd011a28aa11fde45a2384e868972422f9223ca1d6e",
+      "raw_hash": "6de37ab3e8adc52e6d889b2e719b911eae89b131cd8140dfafc6c5059d073dd4",
+      "raw": {
+        "submissions": [
+          {
+            "submission_type": "SUPPL",
+            "submission_number": "24",
+            "submission_status": "AP",
+            "submission_status_date": "20250328",
+            "review_priority": "STANDARD",
+            "submission_class_code": "LABELING",
+            "submission_class_code_description": "Labeling",
+            "application_docs": [
+              {
+                "id": "81781",
+                "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s021,024lbl.pdf",
+                "date": "20260302",
+                "type": "Label"
+              },
+              {
+                "id": "81896",
+                "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215833Orig1s021, s024ltr.pdf",
+                "date": "20250409",
+                "type": "Letter"
+              }
+            ]
+          },
+          {
+            "submission_type": "ORIG",
+            "submission_number": "1",
+            "submission_status": "AP",
+            "submission_status_date": "20220323",
+            "review_priority": "PRIORITY",
+            "submission_class_code": "TYPE 1",
+            "submission_class_code_description": "Type 1 - New Molecular Entity",
+            "application_docs": [
+              {
+                "id": "70591",
+                "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2022/215833s000lbl.pdf",
+                "date": "20220323",
+                "type": "Label"
+              },
+              {
+                "id": "70596",
+                "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2022/215833Orig1s000ltr.pdf",
+                "date": "20220324",
+                "type": "Letter"
+              },
+              {
+                "id": "70788",
+                "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2022/215833Orig1s000TOC.html",
+                "date": "20220419",
+                "type": "Review"
+              }
+            ]
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": "37",
+            "submission_status": "AP",
+            "submission_status_date": "20260731",
+            "review_priority": "STANDARD",
+            "submission_class_code": "EFFICACY",
+            "submission_class_code_description": "Efficacy",
+            "application_docs": [
+              {
+                "id": "86783",
+                "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/215833Orig1s037ltr.pdf",
+                "date": "20260804",
+                "type": "Letter"
+              },
+              {
+                "id": "86801",
+                "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s037lbl.pdf",
+                "date": "20260804",
+                "type": "Label"
+              }
+            ]
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": "35",
+            "submission_status": "AP",
+            "submission_status_date": "20260407",
+            "review_priority": "STANDARD",
+            "submission_class_code": "LABELING",
+            "submission_class_code_description": "Labeling",
+            "application_docs": [
+              {
+                "id": "85656",
+                "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/215833Orig1s035ltr.pdf",
+                "date": "20260409",
+                "type": "Letter"
+              },
+              {
+                "id": "85667",
+                "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s035lbl.pdf",
+                "date": "20260410",
+                "type": "Label"
+              }
+            ]
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": "21",
+            "submission_status": "AP",
+            "submission_status_date": "20250328",
+            "review_priority": "STANDARD",
+            "submission_class_code": "EFFICACY",
+            "submission_class_code_description": "Efficacy",
+            "application_docs": [
+              {
+                "id": "81782",
+                "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s021,024lbl.pdf",
+                "date": "20260302",
+                "type": "Label"
+              },
+              {
+                "id": "81897",
+                "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215833Orig1s021, s024ltr.pdf",
+                "date": "20250409",
+                "type": "Letter"
+              }
+            ]
+          }
+        ],
+        "application_number": "NDA215833",
+        "sponsor_name": "NOVARTIS",
+        "openfda": {
+          "application_number": [
+            "NDA215833"
+          ],
+          "brand_name": [
+            "PLUVICTO"
+          ],
+          "generic_name": [
+            "LUTETIUM LU 177 VIPIVOTIDE TETRAXETAN"
+          ],
+          "manufacturer_name": [
+            "Novartis Pharmaceuticals Corporation"
+          ],
+          "product_ndc": [
+            "0078-1217"
+          ],
+          "product_type": [
+            "HUMAN PRESCRIPTION DRUG"
+          ],
+          "route": [
+            "INTRAVENOUS"
+          ],
+          "substance_name": [
+            "LUTETIUM LU-177 VIPIVOTIDE TETRAXETAN"
+          ],
+          "rxcui": [
+            "2597057",
+            "2597060"
+          ],
+          "spl_id": [
+            "ade5aa80-b303-470f-8e79-7edea0c4a1bc"
+          ],
+          "spl_set_id": [
+            "14908037-2892-4d98-a053-253ce35afb1a"
+          ],
+          "package_ndc": [
+            "0078-1217-61"
+          ],
+          "nui": [
+            "N0000194017",
+            "N0000194016"
+          ],
+          "pharm_class_epc": [
+            "Radioligand Therapeutic Agent [EPC]"
+          ],
+          "pharm_class_moa": [
+            "Radioligand Activity [MoA]"
+          ],
+          "unii": [
+            "G6UF363ECX"
+          ]
+        },
+        "products": [
+          {
+            "product_number": "001",
+            "reference_drug": "Yes",
+            "brand_name": "PLUVICTO",
+            "active_ingredients": [
+              {
+                "name": "LUTETIUM LU-177 VIPIVOTIDE TETRAXETAN",
+                "strength": "27mCi/ML"
+              }
+            ],
+            "reference_standard": "Yes",
+            "dosage_form": "SOLUTION",
+            "route": "INTRAVENOUS",
+            "marketing_status": "Prescription"
+          }
+        ]
+      },
+      "snapshot_id": "5ca9339dc0904efdbb098f0cde84a210",
+      "observed_at": "2026-11-26T13:55:48.864536+00:00",
+      "origin": "replay"
+    },
+    {
+      "source_id": "drugs-fda",
+      "source_url": "https://www.fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files",
+      "identifiers": [
+        "regulatory:NDA215833"
+      ],
+      "kind": "regulatory",
+      "title": "NDA215833",
+      "fields": {
+        "application_number": "NDA215833",
+        "sponsor": "NOVARTIS",
+        "products": [
+          {
+            "product_number": "001",
+            "reference_drug": "Yes",
+            "brand_name": "PLUVICTO",
+            "active_ingredients": [
+              {
+                "name": "LUTETIUM LU-177 VIPIVOTIDE TETRAXETAN",
+                "strength": "27mCi/ML"
+              }
+            ],
+            "reference_standard": "Yes",
+            "dosage_form": "SOLUTION",
+            "route": "INTRAVENOUS",
+            "marketing_status": "Prescription"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "url": "https://api.fda.gov/drug/drugsfda.json?search=products.brand_name%3A%22Pluvicto%22+OR+products.active_ingredients.name%3A%22Pluvicto%22&limit=2&skip=0",
+          "retrieved_at": "2026-11-26T14:41:29.439006+00:00",
+          "saved_at": 1795704089.439021,
+          "sha256": "bcf57f4b3b21cabf97eaac3ac7eddde2d12a5a55dd7f7770c0f3548575939927",
+          "content_type": "application/json; charset=utf-8",
+          "http_status": 200,
+          "cached": false,
+          "file": "national-raw/bcf57f4b3b21cabf97eaac3ac7eddde2d12a5a55dd7f7770c0f3548575939927.bin"
+        }
+      ],
+      "events": [
+        {
+          "type": "regulatory_event",
+          "event_date": "2025-03-28",
+          "publication_date": null,
+          "value": "AP",
+          "submission_type": "SUPPL",
+          "submission_number": "24",
+          "documents": [
+            {
+              "id": "81781",
+              "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s021,024lbl.pdf",
+              "date": "20260302",
+              "type": "Label"
+            },
+            {
+              "id": "81896",
+              "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215833Orig1s021, s024ltr.pdf",
+              "date": "20250409",
+              "type": "Letter"
+            }
+          ]
+        },
+        {
+          "type": "regulatory_event",
+          "event_date": "2022-03-23",
+          "publication_date": null,
+          "value": "AP",
+          "submission_type": "ORIG",
+          "submission_number": "1",
+          "documents": [
+            {
+              "id": "70591",
+              "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2022/215833s000lbl.pdf",
+              "date": "20220323",
+              "type": "Label"
+            },
+            {
+              "id": "70596",
+              "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2022/215833Orig1s000ltr.pdf",
+              "date": "20220324",
+              "type": "Letter"
+            },
+            {
+              "id": "70788",
+              "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2022/215833Orig1s000TOC.html",
+              "date": "20220419",
+              "type": "Review"
+            }
+          ]
+        },
+        {
+          "type": "regulatory_event",
+          "event_date": "2026-07-31",
+          "publication_date": null,
+          "value": "AP",
+          "submission_type": "SUPPL",
+          "submission_number": "37",
+          "documents": [
+            {
+              "id": "86783",
+              "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/215833Orig1s037ltr.pdf",
+              "date": "20260804",
+              "type": "Letter"
+            },
+            {
+              "id": "86801",
+              "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s037lbl.pdf",
+              "date": "20260804",
+              "type": "Label"
+            }
+          ]
+        },
+        {
+          "type": "regulatory_event",
+          "event_date": "2026-04-07",
+          "publication_date": null,
+          "value": "AP",
+          "submission_type": "SUPPL",
+          "submission_number": "35",
+          "documents": [
+            {
+              "id": "85656",
+              "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/215833Orig1s035ltr.pdf",
+              "date": "20260409",
+              "type": "Letter"
+            },
+            {
+              "id": "85667",
+              "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s035lbl.pdf",
+              "date": "20260410",
+              "type": "Label"
+            }
+          ]
+        },
+        {
+          "type": "regulatory_event",
+          "event_date": "2025-03-28",
+          "publication_date": null,
+          "value": "AP",
+          "submission_type": "SUPPL",
+          "submission_number": "21",
+          "documents": [
+            {
+              "id": "81782",
+              "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s021,024lbl.pdf",
+              "date": "20260302",
+              "type": "Label"
+            },
+            {
+              "id": "81897",
+              "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215833Orig1s021, s024ltr.pdf",
+              "date": "20250409",
+              "type": "Letter"
+            }
+          ]
+        }
+      ],
+      "molecules": [
+        "pluvicto"
+      ],
+      "record_id": "d22a158694c0fb735d03fd215b96f6a41ba8790df4b0a52e4a10a94b7e4c9f57",
+      "raw_hash": "6de37ab3e8adc52e6d889b2e719b911eae89b131cd8140dfafc6c5059d073dd4",
+      "raw": {
+        "submissions": [
+          {
+            "submission_type": "SUPPL",
+            "submission_number": "24",
+            "submission_status": "AP",
+            "submission_status_date": "20250328",
+            "review_priority": "STANDARD",
+            "submission_class_code": "LABELING",
+            "submission_class_code_description": "Labeling",
+            "application_docs": [
+              {
+                "id": "81781",
+                "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s021,024lbl.pdf",
+                "date": "20260302",
+                "type": "Label"
+              },
+              {
+                "id": "81896",
+                "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215833Orig1s021, s024ltr.pdf",
+                "date": "20250409",
+                "type": "Letter"
+              }
+            ]
+          },
+          {
+            "submission_type": "ORIG",
+            "submission_number": "1",
+            "submission_status": "AP",
+            "submission_status_date": "20220323",
+            "review_priority": "PRIORITY",
+            "submission_class_code": "TYPE 1",
+            "submission_class_code_description": "Type 1 - New Molecular Entity",
+            "application_docs": [
+              {
+                "id": "70591",
+                "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2022/215833s000lbl.pdf",
+                "date": "20220323",
+                "type": "Label"
+              },
+              {
+                "id": "70596",
+                "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2022/215833Orig1s000ltr.pdf",
+                "date": "20220324",
+                "type": "Letter"
+              },
+              {
+                "id": "70788",
+                "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2022/215833Orig1s000TOC.html",
+                "date": "20220419",
+                "type": "Review"
+              }
+            ]
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": "37",
+            "submission_status": "AP",
+            "submission_status_date": "20260731",
+            "review_priority": "STANDARD",
+            "submission_class_code": "EFFICACY",
+            "submission_class_code_description": "Efficacy",
+            "application_docs": [
+              {
+                "id": "86783",
+                "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/215833Orig1s037ltr.pdf",
+                "date": "20260804",
+                "type": "Letter"
+              },
+              {
+                "id": "86801",
+                "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s037lbl.pdf",
+                "date": "20260804",
+                "type": "Label"
+              }
+            ]
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": "35",
+            "submission_status": "AP",
+            "submission_status_date": "20260407",
+            "review_priority": "STANDARD",
+            "submission_class_code": "LABELING",
+            "submission_class_code_description": "Labeling",
+            "application_docs": [
+              {
+                "id": "85656",
+                "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/215833Orig1s035ltr.pdf",
+                "date": "20260409",
+                "type": "Letter"
+              },
+              {
+                "id": "85667",
+                "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s035lbl.pdf",
+                "date": "20260410",
+                "type": "Label"
+              }
+            ]
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": "21",
+            "submission_status": "AP",
+            "submission_status_date": "20250328",
+            "review_priority": "STANDARD",
+            "submission_class_code": "EFFICACY",
+            "submission_class_code_description": "Efficacy",
+            "application_docs": [
+              {
+                "id": "81782",
+                "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s021,024lbl.pdf",
+                "date": "20260302",
+                "type": "Label"
+              },
+              {
+                "id": "81897",
+                "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215833Orig1s021, s024ltr.pdf",
+                "date": "20250409",
+                "type": "Letter"
+              }
+            ]
+          }
+        ],
+        "application_number": "NDA215833",
+        "sponsor_name": "NOVARTIS",
+        "openfda": {
+          "application_number": [
+            "NDA215833"
+          ],
+          "brand_name": [
+            "PLUVICTO"
+          ],
+          "generic_name": [
+            "LUTETIUM LU 177 VIPIVOTIDE TETRAXETAN"
+          ],
+          "manufacturer_name": [
+            "Novartis Pharmaceuticals Corporation"
+          ],
+          "product_ndc": [
+            "0078-1217"
+          ],
+          "product_type": [
+            "HUMAN PRESCRIPTION DRUG"
+          ],
+          "route": [
+            "INTRAVENOUS"
+          ],
+          "substance_name": [
+            "LUTETIUM LU-177 VIPIVOTIDE TETRAXETAN"
+          ],
+          "rxcui": [
+            "2597057",
+            "2597060"
+          ],
+          "spl_id": [
+            "ade5aa80-b303-470f-8e79-7edea0c4a1bc"
+          ],
+          "spl_set_id": [
+            "14908037-2892-4d98-a053-253ce35afb1a"
+          ],
+          "package_ndc": [
+            "0078-1217-61"
+          ],
+          "nui": [
+            "N0000194017",
+            "N0000194016"
+          ],
+          "pharm_class_epc": [
+            "Radioligand Therapeutic Agent [EPC]"
+          ],
+          "pharm_class_moa": [
+            "Radioligand Activity [MoA]"
+          ],
+          "unii": [
+            "G6UF363ECX"
+          ]
+        },
+        "products": [
+          {
+            "product_number": "001",
+            "reference_drug": "Yes",
+            "brand_name": "PLUVICTO",
+            "active_ingredients": [
+              {
+                "name": "LUTETIUM LU-177 VIPIVOTIDE TETRAXETAN",
+                "strength": "27mCi/ML"
+              }
+            ],
+            "reference_standard": "Yes",
+            "dosage_form": "SOLUTION",
+            "route": "INTRAVENOUS",
+            "marketing_status": "Prescription"
+          }
+        ]
+      },
+      "snapshot_id": "11edda4219794da3ac9feca9f5e1d2da",
+      "observed_at": "2026-11-26T14:41:29.441945+00:00",
+      "origin": "search"
+    },
+    {
+      "source_id": "pmda",
+      "source_url": "https://www.pmda.go.jp/files/000277966.xlsx",
+      "identifiers": [
+        "regulatory:pmda-jp:プルヴィクト静注|ルテチウムビピボチドテトラキセタン（177Lu）"
+      ],
+      "kind": "regulatory",
+      "title": "プルヴィクト静注",
+      "fields": {
+        "brand_name": "プルヴィクト静注",
+        "inn": "ルテチウムビピボチドテトラキセタン（177Lu）",
+        "approval_date": "2025-09-19",
+        "approval_type_source": "承　認",
+        "indication_source": "PSMA 陽性の遠隔転移を有する去勢抵抗性前立腺癌を効能・効果とする新有効成分含有医薬品",
+        "source_cells": {
+          "A": "放射",
+          "B": "2025.9.19",
+          "C": "37",
+          "D": "プルヴィクト静注\n(ノバルティスファーマ㈱、4010401011491)",
+          "E": "承　認",
+          "F": "ルテチウムビピボチドテトラキセタン（177Lu）",
+          "G": "PSMA 陽性の遠隔転移を有する去勢抵抗性前立腺癌を効能・効果とする新有効成分含有医薬品"
+        },
+        "source_row_number": 40,
+        "source_sheet": "sheet1",
+        "fiscal_year": 2025,
+        "countries": [
+          "Japan"
+        ],
+        "language": "ja"
+      },
+      "evidence": [
+        {
+          "url": "https://www.pmda.go.jp/review-services/drug-reviews/review-information/p-drugs/0010.html",
+          "retrieved_at": "2026-11-26T14:44:48.256598+00:00",
+          "saved_at": 1795704288.2566104,
+          "sha256": "2ccbce53c1ff98038ff4f863d6b93579d688000af8482c70abda4a30beebb02e",
+          "content_type": "text/html",
+          "http_status": 200,
+          "cached": false,
+          "file": "national-raw/2ccbce53c1ff98038ff4f863d6b93579d688000af8482c70abda4a30beebb02e.bin"
+        },
+        {
+          "url": "https://www.pmda.go.jp/review-services/drug-reviews/review-information/p-drugs/0039.html",
+          "retrieved_at": "2026-11-26T14:44:54.469188+00:00",
+          "saved_at": 1795704294.4692013,
+          "sha256": "232e315cdb47a003d74550b69b7744f68c512c847f51f2812948722cd0bcddfb",
+          "content_type": "text/html",
+          "http_status": 200,
+          "cached": false,
+          "file": "national-raw/232e315cdb47a003d74550b69b7744f68c512c847f51f2812948722cd0bcddfb.bin"
+        },
+        {
+          "url": "https://www.pmda.go.jp/files/000277966.xlsx",
+          "retrieved_at": "2026-11-26T14:44:56.194991+00:00",
+          "saved_at": 1795704296.1950016,
+          "sha256": "94ad54b5b7bc112bd4ee19f1698ff53d036a5ac7c6fcf3d907105146c6cf3742",
+          "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "http_status": 200,
+          "cached": false,
+          "file": "national-raw/94ad54b5b7bc112bd4ee19f1698ff53d036a5ac7c6fcf3d907105146c6cf3742.bin"
+        }
+      ],
+      "events": [
+        {
+          "type": "regulatory_event",
+          "value": "PMDA Japanese approval list",
+          "event_date": "2025-09-19",
+          "publication_date": null
+        }
+      ],
+      "molecules": [
+        "pluvicto"
+      ],
+      "record_id": "41a26cf097c5fc9b7b8fffdb19f4dc84cc75cc666317bd436cea3e6565827c78",
+      "raw_hash": "59c46d7311cbf40a2fd0ed96e8fe30c826a2b691144a181a33c89dee94e2ca4b",
+      "raw": {
+        "_connector": "national-v1",
+        "source_id": "pmda",
+        "kind": "regulatory",
+        "identifiers": [
+          "regulatory:pmda-jp:プルヴィクト静注|ルテチウムビピボチドテトラキセタン（177Lu）"
+        ],
+        "title": "プルヴィクト静注",
+        "source_url": "https://www.pmda.go.jp/files/000277966.xlsx",
+        "fields": {
+          "brand_name": "プルヴィクト静注",
+          "inn": "ルテチウムビピボチドテトラキセタン（177Lu）",
+          "approval_date": "2025-09-19",
+          "approval_type_source": "承　認",
+          "indication_source": "PSMA 陽性の遠隔転移を有する去勢抵抗性前立腺癌を効能・効果とする新有効成分含有医薬品",
+          "source_cells": {
+            "A": "放射",
+            "B": "2025.9.19",
+            "C": "37",
+            "D": "プルヴィクト静注\n(ノバルティスファーマ㈱、4010401011491)",
+            "E": "承　認",
+            "F": "ルテチウムビピボチドテトラキセタン（177Lu）",
+            "G": "PSMA 陽性の遠隔転移を有する去勢抵抗性前立腺癌を効能・効果とする新有効成分含有医薬品"
+          },
+          "source_row_number": 40,
+          "source_sheet": "sheet1",
+          "fiscal_year": 2025,
+          "countries": [
+            "Japan"
+          ],
+          "language": "ja"
+        },
+        "events": [
+          {
+            "type": "regulatory_event",
+            "value": "PMDA Japanese approval list",
+            "event_date": "2025-09-19",
+            "publication_date": null
+          }
+        ]
+      },
+      "snapshot_id": "79e9b389e241468da3eef9d3535b2179",
+      "observed_at": "2026-11-26T14:45:00.340836+00:00",
+      "origin": "search"
+    },
+    {
+      "source_id": "openfda",
+      "source_url": "https://api.fda.gov/drug/drugsfda.json",
+      "identifiers": [
+        "regulatory:NDA215833"
+      ],
+      "kind": "regulatory",
+      "title": "NDA215833",
+      "fields": {
+        "application_number": "NDA215833",
+        "sponsor": "NOVARTIS",
+        "products": [
+          {
+            "product_number": "001",
+            "reference_drug": "Yes",
+            "brand_name": "PLUVICTO",
+            "active_ingredients": [
+              {
+                "name": "LUTETIUM LU-177 VIPIVOTIDE TETRAXETAN",
+                "strength": "27mCi/ML"
+              }
+            ],
+            "reference_standard": "Yes",
+            "dosage_form": "SOLUTION",
+            "route": "INTRAVENOUS",
+            "marketing_status": "Prescription"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "url": "https://api.fda.gov/drug/drugsfda.json?search=products.brand_name%3A%22Pluvicto%22+OR+products.active_ingredients.name%3A%22Pluvicto%22&limit=2&skip=0",
+          "retrieved_at": "2026-11-26T14:41:29.439006+00:00",
+          "saved_at": 1795704089.439021,
+          "sha256": "bcf57f4b3b21cabf97eaac3ac7eddde2d12a5a55dd7f7770c0f3548575939927",
+          "content_type": "application/json; charset=utf-8",
+          "http_status": 200,
+          "cached": true,
+          "file": "national-raw/bcf57f4b3b21cabf97eaac3ac7eddde2d12a5a55dd7f7770c0f3548575939927.bin"
+        }
+      ],
+      "events": [
+        {
+          "type": "regulatory_event",
+          "event_date": "2025-03-28",
+          "publication_date": null,
+          "value": "AP",
+          "submission_type": "SUPPL",
+          "submission_number": "24",
+          "documents": [
+            {
+              "id": "81781",
+              "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s021,024lbl.pdf",
+              "date": "20260302",
+              "type": "Label"
+            },
+            {
+              "id": "81896",
+              "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215833Orig1s021, s024ltr.pdf",
+              "date": "20250409",
+              "type": "Letter"
+            }
+          ]
+        },
+        {
+          "type": "regulatory_event",
+          "event_date": "2022-03-23",
+          "publication_date": null,
+          "value": "AP",
+          "submission_type": "ORIG",
+          "submission_number": "1",
+          "documents": [
+            {
+              "id": "70591",
+              "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2022/215833s000lbl.pdf",
+              "date": "20220323",
+              "type": "Label"
+            },
+            {
+              "id": "70596",
+              "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2022/215833Orig1s000ltr.pdf",
+              "date": "20220324",
+              "type": "Letter"
+            },
+            {
+              "id": "70788",
+              "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2022/215833Orig1s000TOC.html",
+              "date": "20220419",
+              "type": "Review"
+            }
+          ]
+        },
+        {
+          "type": "regulatory_event",
+          "event_date": "2026-07-31",
+          "publication_date": null,
+          "value": "AP",
+          "submission_type": "SUPPL",
+          "submission_number": "37",
+          "documents": [
+            {
+              "id": "86783",
+              "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/215833Orig1s037ltr.pdf",
+              "date": "20260804",
+              "type": "Letter"
+            },
+            {
+              "id": "86801",
+              "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s037lbl.pdf",
+              "date": "20260804",
+              "type": "Label"
+            }
+          ]
+        },
+        {
+          "type": "regulatory_event",
+          "event_date": "2026-04-07",
+          "publication_date": null,
+          "value": "AP",
+          "submission_type": "SUPPL",
+          "submission_number": "35",
+          "documents": [
+            {
+              "id": "85656",
+              "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/215833Orig1s035ltr.pdf",
+              "date": "20260409",
+              "type": "Letter"
+            },
+            {
+              "id": "85667",
+              "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s035lbl.pdf",
+              "date": "20260410",
+              "type": "Label"
+            }
+          ]
+        },
+        {
+          "type": "regulatory_event",
+          "event_date": "2025-03-28",
+          "publication_date": null,
+          "value": "AP",
+          "submission_type": "SUPPL",
+          "submission_number": "21",
+          "documents": [
+            {
+              "id": "81782",
+              "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s021,024lbl.pdf",
+              "date": "20260302",
+              "type": "Label"
+            },
+            {
+              "id": "81897",
+              "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215833Orig1s021, s024ltr.pdf",
+              "date": "20250409",
+              "type": "Letter"
+            }
+          ]
+        }
+      ],
+      "molecules": [
+        "pluvicto"
+      ],
+      "record_id": "269197ddcc21bd408fdd2cd011a28aa11fde45a2384e868972422f9223ca1d6e",
+      "raw_hash": "6de37ab3e8adc52e6d889b2e719b911eae89b131cd8140dfafc6c5059d073dd4",
+      "raw": {
+        "submissions": [
+          {
+            "submission_type": "SUPPL",
+            "submission_number": "24",
+            "submission_status": "AP",
+            "submission_status_date": "20250328",
+            "review_priority": "STANDARD",
+            "submission_class_code": "LABELING",
+            "submission_class_code_description": "Labeling",
+            "application_docs": [
+              {
+                "id": "81781",
+                "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s021,024lbl.pdf",
+                "date": "20260302",
+                "type": "Label"
+              },
+              {
+                "id": "81896",
+                "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215833Orig1s021, s024ltr.pdf",
+                "date": "20250409",
+                "type": "Letter"
+              }
+            ]
+          },
+          {
+            "submission_type": "ORIG",
+            "submission_number": "1",
+            "submission_status": "AP",
+            "submission_status_date": "20220323",
+            "review_priority": "PRIORITY",
+            "submission_class_code": "TYPE 1",
+            "submission_class_code_description": "Type 1 - New Molecular Entity",
+            "application_docs": [
+              {
+                "id": "70591",
+                "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2022/215833s000lbl.pdf",
+                "date": "20220323",
+                "type": "Label"
+              },
+              {
+                "id": "70596",
+                "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2022/215833Orig1s000ltr.pdf",
+                "date": "20220324",
+                "type": "Letter"
+              },
+              {
+                "id": "70788",
+                "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2022/215833Orig1s000TOC.html",
+                "date": "20220419",
+                "type": "Review"
+              }
+            ]
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": "37",
+            "submission_status": "AP",
+            "submission_status_date": "20260731",
+            "review_priority": "STANDARD",
+            "submission_class_code": "EFFICACY",
+            "submission_class_code_description": "Efficacy",
+            "application_docs": [
+              {
+                "id": "86783",
+                "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/215833Orig1s037ltr.pdf",
+                "date": "20260804",
+                "type": "Letter"
+              },
+              {
+                "id": "86801",
+                "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s037lbl.pdf",
+                "date": "20260804",
+                "type": "Label"
+              }
+            ]
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": "35",
+            "submission_status": "AP",
+            "submission_status_date": "20260407",
+            "review_priority": "STANDARD",
+            "submission_class_code": "LABELING",
+            "submission_class_code_description": "Labeling",
+            "application_docs": [
+              {
+                "id": "85656",
+                "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/215833Orig1s035ltr.pdf",
+                "date": "20260409",
+                "type": "Letter"
+              },
+              {
+                "id": "85667",
+                "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s035lbl.pdf",
+                "date": "20260410",
+                "type": "Label"
+              }
+            ]
+          },
+          {
+            "submission_type": "SUPPL",
+            "submission_number": "21",
+            "submission_status": "AP",
+            "submission_status_date": "20250328",
+            "review_priority": "STANDARD",
+            "submission_class_code": "EFFICACY",
+            "submission_class_code_description": "Efficacy",
+            "application_docs": [
+              {
+                "id": "81782",
+                "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s021,024lbl.pdf",
+                "date": "20260302",
+                "type": "Label"
+              },
+              {
+                "id": "81897",
+                "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215833Orig1s021, s024ltr.pdf",
+                "date": "20250409",
+                "type": "Letter"
+              }
+            ]
+          }
+        ],
+        "application_number": "NDA215833",
+        "sponsor_name": "NOVARTIS",
+        "openfda": {
+          "application_number": [
+            "NDA215833"
+          ],
+          "brand_name": [
+            "PLUVICTO"
+          ],
+          "generic_name": [
+            "LUTETIUM LU 177 VIPIVOTIDE TETRAXETAN"
+          ],
+          "manufacturer_name": [
+            "Novartis Pharmaceuticals Corporation"
+          ],
+          "product_ndc": [
+            "0078-1217"
+          ],
+          "product_type": [
+            "HUMAN PRESCRIPTION DRUG"
+          ],
+          "route": [
+            "INTRAVENOUS"
+          ],
+          "substance_name": [
+            "LUTETIUM LU-177 VIPIVOTIDE TETRAXETAN"
+          ],
+          "rxcui": [
+            "2597057",
+            "2597060"
+          ],
+          "spl_id": [
+            "ade5aa80-b303-470f-8e79-7edea0c4a1bc"
+          ],
+          "spl_set_id": [
+            "14908037-2892-4d98-a053-253ce35afb1a"
+          ],
+          "package_ndc": [
+            "0078-1217-61"
+          ],
+          "nui": [
+            "N0000194017",
+            "N0000194016"
+          ],
+          "pharm_class_epc": [
+            "Radioligand Therapeutic Agent [EPC]"
+          ],
+          "pharm_class_moa": [
+            "Radioligand Activity [MoA]"
+          ],
+          "unii": [
+            "G6UF363ECX"
+          ]
+        },
+        "products": [
+          {
+            "product_number": "001",
+            "reference_drug": "Yes",
+            "brand_name": "PLUVICTO",
+            "active_ingredients": [
+              {
+                "name": "LUTETIUM LU-177 VIPIVOTIDE TETRAXETAN",
+                "strength": "27mCi/ML"
+              }
+            ],
+            "reference_standard": "Yes",
+            "dosage_form": "SOLUTION",
+            "route": "INTRAVENOUS",
+            "marketing_status": "Prescription"
+          }
+        ]
+      },
+      "snapshot_id": "b386de50d8fd41b1af3af66396fa1e0b",
+      "observed_at": "2026-11-26T14:49:58.765040+00:00",
+      "origin": "search"
+    }
+  ],
+  "entities": [
+    {
+      "id": "regulatory:NDA215833",
+      "kind": "regulatory",
+      "title": "NDA215833",
+      "scope_excluded": false,
+      "identifiers": [
+        "regulatory:NDA215833"
+      ],
+      "molecules": [
+        "pluvicto"
+      ],
+      "sources": [
+        "drugs-fda",
+        "fda-oncology",
+        "openfda"
+      ],
+      "fields": {
+        "application_number": [
+          {
+            "value": "NDA215833",
+            "record_id": "269197ddcc21bd408fdd2cd011a28aa11fde45a2384e868972422f9223ca1d6e",
+            "snapshot_id": "archive-2026-11-26",
+            "source_id": "openfda"
+          },
+          {
+            "value": "NDA215833",
+            "record_id": "5d5a9f4b9339d4711975ae45005f9f3d01520d41d8218b2d28e2f7ee37cf982a",
+            "snapshot_id": "archive-2026-11-26",
+            "source_id": "fda-oncology"
+          },
+          {
+            "value": "NDA215833",
+            "record_id": "269197ddcc21bd408fdd2cd011a28aa11fde45a2384e868972422f9223ca1d6e",
+            "snapshot_id": "5ca9339dc0904efdbb098f0cde84a210",
+            "source_id": "openfda"
+          },
+          {
+            "value": "NDA215833",
+            "record_id": "d22a158694c0fb735d03fd215b96f6a41ba8790df4b0a52e4a10a94b7e4c9f57",
+            "snapshot_id": "11edda4219794da3ac9feca9f5e1d2da",
+            "source_id": "drugs-fda"
+          },
+          {
+            "value": "NDA215833",
+            "record_id": "269197ddcc21bd408fdd2cd011a28aa11fde45a2384e868972422f9223ca1d6e",
+            "snapshot_id": "b386de50d8fd41b1af3af66396fa1e0b",
+            "source_id": "openfda"
+          }
+        ],
+        "sponsor": [
+          {
+            "value": "NOVARTIS",
+            "record_id": "269197ddcc21bd408fdd2cd011a28aa11fde45a2384e868972422f9223ca1d6e",
+            "snapshot_id": "archive-2026-11-26",
+            "source_id": "openfda"
+          },
+          {
+            "value": "NOVARTIS",
+            "record_id": "269197ddcc21bd408fdd2cd011a28aa11fde45a2384e868972422f9223ca1d6e",
+            "snapshot_id": "5ca9339dc0904efdbb098f0cde84a210",
+            "source_id": "openfda"
+          },
+          {
+            "value": "NOVARTIS",
+            "record_id": "d22a158694c0fb735d03fd215b96f6a41ba8790df4b0a52e4a10a94b7e4c9f57",
+            "snapshot_id": "11edda4219794da3ac9feca9f5e1d2da",
+            "source_id": "drugs-fda"
+          },
+          {
+            "value": "NOVARTIS",
+            "record_id": "269197ddcc21bd408fdd2cd011a28aa11fde45a2384e868972422f9223ca1d6e",
+            "snapshot_id": "b386de50d8fd41b1af3af66396fa1e0b",
+            "source_id": "openfda"
+          }
+        ],
+        "products": [
+          {
+            "value": [
+              {
+                "product_number": "001",
+                "reference_drug": "Yes",
+                "brand_name": "PLUVICTO",
+                "active_ingredients": [
+                  {
+                    "name": "LUTETIUM LU-177 VIPIVOTIDE TETRAXETAN",
+                    "strength": "27mCi/ML"
+                  }
+                ],
+                "reference_standard": "Yes",
+                "dosage_form": "SOLUTION",
+                "route": "INTRAVENOUS",
+                "marketing_status": "Prescription"
+              }
+            ],
+            "record_id": "269197ddcc21bd408fdd2cd011a28aa11fde45a2384e868972422f9223ca1d6e",
+            "snapshot_id": "archive-2026-11-26",
+            "source_id": "openfda"
+          },
+          {
+            "value": [
+              {
+                "product_number": "001",
+                "reference_drug": "Yes",
+                "brand_name": "PLUVICTO",
+                "active_ingredients": [
+                  {
+                    "name": "LUTETIUM LU-177 VIPIVOTIDE TETRAXETAN",
+                    "strength": "27mCi/ML"
+                  }
+                ],
+                "reference_standard": "Yes",
+                "dosage_form": "SOLUTION",
+                "route": "INTRAVENOUS",
+                "marketing_status": "Prescription"
+              }
+            ],
+            "record_id": "269197ddcc21bd408fdd2cd011a28aa11fde45a2384e868972422f9223ca1d6e",
+            "snapshot_id": "5ca9339dc0904efdbb098f0cde84a210",
+            "source_id": "openfda"
+          },
+          {
+            "value": [
+              {
+                "product_number": "001",
+                "reference_drug": "Yes",
+                "brand_name": "PLUVICTO",
+                "active_ingredients": [
+                  {
+                    "name": "LUTETIUM LU-177 VIPIVOTIDE TETRAXETAN",
+                    "strength": "27mCi/ML"
+                  }
+                ],
+                "reference_standard": "Yes",
+                "dosage_form": "SOLUTION",
+                "route": "INTRAVENOUS",
+                "marketing_status": "Prescription"
+              }
+            ],
+            "record_id": "d22a158694c0fb735d03fd215b96f6a41ba8790df4b0a52e4a10a94b7e4c9f57",
+            "snapshot_id": "11edda4219794da3ac9feca9f5e1d2da",
+            "source_id": "drugs-fda"
+          },
+          {
+            "value": [
+              {
+                "product_number": "001",
+                "reference_drug": "Yes",
+                "brand_name": "PLUVICTO",
+                "active_ingredients": [
+                  {
+                    "name": "LUTETIUM LU-177 VIPIVOTIDE TETRAXETAN",
+                    "strength": "27mCi/ML"
+                  }
+                ],
+                "reference_standard": "Yes",
+                "dosage_form": "SOLUTION",
+                "route": "INTRAVENOUS",
+                "marketing_status": "Prescription"
+              }
+            ],
+            "record_id": "269197ddcc21bd408fdd2cd011a28aa11fde45a2384e868972422f9223ca1d6e",
+            "snapshot_id": "b386de50d8fd41b1af3af66396fa1e0b",
+            "source_id": "openfda"
+          }
+        ],
+        "event_date": [
+          {
+            "value": "2025-03-28",
+            "record_id": "5d5a9f4b9339d4711975ae45005f9f3d01520d41d8218b2d28e2f7ee37cf982a",
+            "snapshot_id": "archive-2026-11-26",
+            "source_id": "fda-oncology"
+          }
+        ],
+        "event": [
+          {
+            "value": "расширение показания",
+            "record_id": "5d5a9f4b9339d4711975ae45005f9f3d01520d41d8218b2d28e2f7ee37cf982a",
+            "snapshot_id": "archive-2026-11-26",
+            "source_id": "fda-oncology"
+          }
+        ],
+        "trial_id": [
+          {
+            "value": "NCT04689828",
+            "record_id": "5d5a9f4b9339d4711975ae45005f9f3d01520d41d8218b2d28e2f7ee37cf982a",
+            "snapshot_id": "archive-2026-11-26",
+            "source_id": "fda-oncology"
+          }
+        ],
+        "cohort": [
+          {
+            "value": "PSMA+ mCRPC после ARPI, при возможности отложить таксаны",
+            "record_id": "5d5a9f4b9339d4711975ae45005f9f3d01520d41d8218b2d28e2f7ee37cf982a",
+            "snapshot_id": "archive-2026-11-26",
+            "source_id": "fda-oncology"
+          }
+        ]
+      },
+      "conflicts": {},
+      "records": [
+        {
+          "source_id": "openfda",
+          "source_url": "https://api.fda.gov/drug/drugsfda.json",
+          "identifiers": [
+            "regulatory:NDA215833"
+          ],
+          "kind": "regulatory",
+          "title": "NDA215833",
+          "fields": {
+            "application_number": "NDA215833",
+            "sponsor": "NOVARTIS",
+            "products": [
+              {
+                "product_number": "001",
+                "reference_drug": "Yes",
+                "brand_name": "PLUVICTO",
+                "active_ingredients": [
+                  {
+                    "name": "LUTETIUM LU-177 VIPIVOTIDE TETRAXETAN",
+                    "strength": "27mCi/ML"
+                  }
+                ],
+                "reference_standard": "Yes",
+                "dosage_form": "SOLUTION",
+                "route": "INTRAVENOUS",
+                "marketing_status": "Prescription"
+              }
+            ]
+          },
+          "evidence": [
+            {
+              "file": "результаты/openfda.json",
+              "sha256": "f8df8457f080018ef48cbfafe3f31960d4fdb146f2476de03227cc88ea4e364d",
+              "retrieved_at": "2026-11-26T08:15:39+00:00",
+              "checked_on": "2026-11-26"
+            }
+          ],
+          "events": [
+            {
+              "type": "regulatory_event",
+              "event_date": "2025-03-28",
+              "publication_date": null,
+              "value": "AP",
+              "submission_type": "SUPPL",
+              "submission_number": "24",
+              "documents": [
+                {
+                  "id": "81781",
+                  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s021,024lbl.pdf",
+                  "date": "20260302",
+                  "type": "Label"
+                },
+                {
+                  "id": "81896",
+                  "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215833Orig1s021, s024ltr.pdf",
+                  "date": "20250409",
+                  "type": "Letter"
+                }
+              ]
+            },
+            {
+              "type": "regulatory_event",
+              "event_date": "2022-03-23",
+              "publication_date": null,
+              "value": "AP",
+              "submission_type": "ORIG",
+              "submission_number": "1",
+              "documents": [
+                {
+                  "id": "70591",
+                  "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2022/215833s000lbl.pdf",
+                  "date": "20220323",
+                  "type": "Label"
+                },
+                {
+                  "id": "70596",
+                  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2022/215833Orig1s000ltr.pdf",
+                  "date": "20220324",
+                  "type": "Letter"
+                },
+                {
+                  "id": "70788",
+                  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2022/215833Orig1s000TOC.html",
+                  "date": "20220419",
+                  "type": "Review"
+                }
+              ]
+            },
+            {
+              "type": "regulatory_event",
+              "event_date": "2026-07-31",
+              "publication_date": null,
+              "value": "AP",
+              "submission_type": "SUPPL",
+              "submission_number": "37",
+              "documents": [
+                {
+                  "id": "86783",
+                  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/215833Orig1s037ltr.pdf",
+                  "date": "20260804",
+                  "type": "Letter"
+                },
+                {
+                  "id": "86801",
+                  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s037lbl.pdf",
+                  "date": "20260804",
+                  "type": "Label"
+                }
+              ]
+            },
+            {
+              "type": "regulatory_event",
+              "event_date": "2026-04-07",
+              "publication_date": null,
+              "value": "AP",
+              "submission_type": "SUPPL",
+              "submission_number": "35",
+              "documents": [
+                {
+                  "id": "85656",
+                  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/215833Orig1s035ltr.pdf",
+                  "date": "20260409",
+                  "type": "Letter"
+                },
+                {
+                  "id": "85667",
+                  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s035lbl.pdf",
+                  "date": "20260410",
+                  "type": "Label"
+                }
+              ]
+            },
+            {
+              "type": "regulatory_event",
+              "event_date": "2025-03-28",
+              "publication_date": null,
+              "value": "AP",
+              "submission_type": "SUPPL",
+              "submission_number": "21",
+              "documents": [
+                {
+                  "id": "81782",
+                  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s021,024lbl.pdf",
+                  "date": "20260302",
+                  "type": "Label"
+                },
+                {
+                  "id": "81897",
+                  "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215833Orig1s021, s024ltr.pdf",
+                  "date": "20250409",
+                  "type": "Letter"
+                }
+              ]
+            }
+          ],
+          "molecules": [
+            "pluvicto"
+          ],
+          "record_id": "269197ddcc21bd408fdd2cd011a28aa11fde45a2384e868972422f9223ca1d6e",
+          "raw_hash": "6de37ab3e8adc52e6d889b2e719b911eae89b131cd8140dfafc6c5059d073dd4",
+          "raw": {
+            "submissions": [
+              {
+                "submission_type": "SUPPL",
+                "submission_number": "24",
+                "submission_status": "AP",
+                "submission_status_date": "20250328",
+                "review_priority": "STANDARD",
+                "submission_class_code": "LABELING",
+                "submission_class_code_description": "Labeling",
+                "application_docs": [
+                  {
+                    "id": "81781",
+                    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s021,024lbl.pdf",
+                    "date": "20260302",
+                    "type": "Label"
+                  },
+                  {
+                    "id": "81896",
+                    "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215833Orig1s021, s024ltr.pdf",
+                    "date": "20250409",
+                    "type": "Letter"
+                  }
+                ]
+              },
+              {
+                "submission_type": "ORIG",
+                "submission_number": "1",
+                "submission_status": "AP",
+                "submission_status_date": "20220323",
+                "review_priority": "PRIORITY",
+                "submission_class_code": "TYPE 1",
+                "submission_class_code_description": "Type 1 - New Molecular Entity",
+                "application_docs": [
+                  {
+                    "id": "70591",
+                    "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2022/215833s000lbl.pdf",
+                    "date": "20220323",
+                    "type": "Label"
+                  },
+                  {
+                    "id": "70596",
+                    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2022/215833Orig1s000ltr.pdf",
+                    "date": "20220324",
+                    "type": "Letter"
+                  },
+                  {
+                    "id": "70788",
+                    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2022/215833Orig1s000TOC.html",
+                    "date": "20220419",
+                    "type": "Review"
+                  }
+                ]
+              },
+              {
+                "submission_type": "SUPPL",
+                "submission_number": "37",
+                "submission_status": "AP",
+                "submission_status_date": "20260731",
+                "review_priority": "STANDARD",
+                "submission_class_code": "EFFICACY",
+                "submission_class_code_description": "Efficacy",
+                "application_docs": [
+                  {
+                    "id": "86783",
+                    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/215833Orig1s037ltr.pdf",
+                    "date": "20260804",
+                    "type": "Letter"
+                  },
+                  {
+                    "id": "86801",
+                    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s037lbl.pdf",
+                    "date": "20260804",
+                    "type": "Label"
+                  }
+                ]
+              },
+              {
+                "submission_type": "SUPPL",
+                "submission_number": "35",
+                "submission_status": "AP",
+                "submission_status_date": "20260407",
+                "review_priority": "STANDARD",
+                "submission_class_code": "LABELING",
+                "submission_class_code_description": "Labeling",
+                "application_docs": [
+                  {
+                    "id": "85656",
+                    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/215833Orig1s035ltr.pdf",
+                    "date": "20260409",
+                    "type": "Letter"
+                  },
+                  {
+                    "id": "85667",
+                    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s035lbl.pdf",
+                    "date": "20260410",
+                    "type": "Label"
+                  }
+                ]
+              },
+              {
+                "submission_type": "SUPPL",
+                "submission_number": "21",
+                "submission_status": "AP",
+                "submission_status_date": "20250328",
+                "review_priority": "STANDARD",
+                "submission_class_code": "EFFICACY",
+                "submission_class_code_description": "Efficacy",
+                "application_docs": [
+                  {
+                    "id": "81782",
+                    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s021,024lbl.pdf",
+                    "date": "20260302",
+                    "type": "Label"
+                  },
+                  {
+                    "id": "81897",
+                    "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215833Orig1s021, s024ltr.pdf",
+                    "date": "20250409",
+                    "type": "Letter"
+                  }
+                ]
+              }
+            ],
+            "application_number": "NDA215833",
+            "sponsor_name": "NOVARTIS",
+            "openfda": {
+              "application_number": [
+                "NDA215833"
+              ],
+              "brand_name": [
+                "PLUVICTO"
+              ],
+              "generic_name": [
+                "LUTETIUM LU 177 VIPIVOTIDE TETRAXETAN"
+              ],
+              "manufacturer_name": [
+                "Novartis Pharmaceuticals Corporation"
+              ],
+              "product_ndc": [
+                "0078-1217"
+              ],
+              "product_type": [
+                "HUMAN PRESCRIPTION DRUG"
+              ],
+              "route": [
+                "INTRAVENOUS"
+              ],
+              "substance_name": [
+                "LUTETIUM LU-177 VIPIVOTIDE TETRAXETAN"
+              ],
+              "rxcui": [
+                "2597057",
+                "2597060"
+              ],
+              "spl_id": [
+                "ade5aa80-b303-470f-8e79-7edea0c4a1bc"
+              ],
+              "spl_set_id": [
+                "14908037-2892-4d98-a053-253ce35afb1a"
+              ],
+              "package_ndc": [
+                "0078-1217-61"
+              ],
+              "nui": [
+                "N0000194017",
+                "N0000194016"
+              ],
+              "pharm_class_epc": [
+                "Radioligand Therapeutic Agent [EPC]"
+              ],
+              "pharm_class_moa": [
+                "Radioligand Activity [MoA]"
+              ],
+              "unii": [
+                "G6UF363ECX"
+              ]
+            },
+            "products": [
+              {
+                "product_number": "001",
+                "reference_drug": "Yes",
+                "brand_name": "PLUVICTO",
+                "active_ingredients": [
+                  {
+                    "name": "LUTETIUM LU-177 VIPIVOTIDE TETRAXETAN",
+                    "strength": "27mCi/ML"
+                  }
+                ],
+                "reference_standard": "Yes",
+                "dosage_form": "SOLUTION",
+                "route": "INTRAVENOUS",
+                "marketing_status": "Prescription"
+              }
+            ]
+          },
+          "snapshot_id": "archive-2026-11-26",
+          "observed_at": "2026-11-26T13:51:33.013993+00:00",
+          "origin": "snapshot"
+        },
+        {
+          "source_id": "fda-oncology",
+          "source_url": "https://www.fda.gov/drugs/cancer-approvals/fda-expands-pluvictos-metastatic-castration-resistant-prostate-cancer-indication",
+          "identifiers": [
+            "regulatory:NDA215833"
+          ],
+          "kind": "regulatory",
+          "title": "FDA — онкологические решения",
+          "fields": {
+            "application_number": "NDA215833",
+            "event_date": "2025-03-28",
+            "event": "расширение показания",
+            "trial_id": "NCT04689828",
+            "cohort": "PSMA+ mCRPC после ARPI, при возможности отложить таксаны"
+          },
+          "evidence": [
+            {
+              "file": "результаты/fda-oncology.json",
+              "sha256": "5b75dd13f8bcd84a93018885a0d8bf5e5cf0f9976d6d7d55bc8d64912537de9c",
+              "retrieved_at": null,
+              "checked_on": "2026-11-26"
+            }
+          ],
+          "events": [
+            {
+              "type": "regulatory_event",
+              "value": "AP",
+              "event_date": "2025-03-28",
+              "publication_date": null,
+              "description": "расширение показания"
+            }
+          ],
+          "molecules": [
+            "pluvicto"
+          ],
+          "interpretation": "Одно расширение показания связывается с письмом FDA и PDF инструкции по той же заявке.",
+          "record_id": "5d5a9f4b9339d4711975ae45005f9f3d01520d41d8218b2d28e2f7ee37cf982a",
+          "raw_hash": "97af3e997e4054cf09e56c6ae69d35ccc2002b605296386ea0c13de512a1d800",
+          "raw": {
+            "source": "FDA — онкологические решения",
+            "checked_on": "2026-11-26",
+            "query_file": "../запросы/fda-oncology.json",
+            "status": "verified",
+            "evidence_url": "https://www.fda.gov/drugs/cancer-approvals/fda-expands-pluvictos-metastatic-castration-resistant-prostate-cancer-indication",
+            "observation": {
+              "application_number": "NDA215833",
+              "event_date": "2025-03-28",
+              "event": "расширение показания",
+              "trial_id": "NCT04689828",
+              "cohort": "PSMA+ mCRPC после ARPI, при возможности отложить таксаны"
+            },
+            "interpretation": "Одно расширение показания связывается с письмом FDA и PDF инструкции по той же заявке."
+          },
+          "snapshot_id": "archive-2026-11-26",
+          "observed_at": "2026-11-26T13:51:33.013993+00:00",
+          "origin": "snapshot"
+        },
+        {
+          "source_id": "openfda",
+          "source_url": "https://api.fda.gov/drug/drugsfda.json",
+          "identifiers": [
+            "regulatory:NDA215833"
+          ],
+          "kind": "regulatory",
+          "title": "NDA215833",
+          "fields": {
+            "application_number": "NDA215833",
+            "sponsor": "NOVARTIS",
+            "products": [
+              {
+                "product_number": "001",
+                "reference_drug": "Yes",
+                "brand_name": "PLUVICTO",
+                "active_ingredients": [
+                  {
+                    "name": "LUTETIUM LU-177 VIPIVOTIDE TETRAXETAN",
+                    "strength": "27mCi/ML"
+                  }
+                ],
+                "reference_standard": "Yes",
+                "dosage_form": "SOLUTION",
+                "route": "INTRAVENOUS",
+                "marketing_status": "Prescription"
+              }
+            ]
+          },
+          "evidence": [
+            {
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=application_number%3ANDA215833&limit=1",
+              "retrieved_at": "2026-11-26T13:55:00.998240+00:00",
+              "saved_at": 1795701300.9982526,
+              "sha256": "4b57acf9b2c304482e8f04f0e4db31e3df49f741d80a128073643b18cd037e16",
+              "content_type": "application/json; charset=utf-8",
+              "cached": false,
+              "file": "national-raw/4b57acf9b2c304482e8f04f0e4db31e3df49f741d80a128073643b18cd037e16.bin"
+            }
+          ],
+          "events": [
+            {
+              "type": "regulatory_event",
+              "event_date": "2025-03-28",
+              "publication_date": null,
+              "value": "AP",
+              "submission_type": "SUPPL",
+              "submission_number": "24",
+              "documents": [
+                {
+                  "id": "81781",
+                  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s021,024lbl.pdf",
+                  "date": "20260302",
+                  "type": "Label"
+                },
+                {
+                  "id": "81896",
+                  "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215833Orig1s021, s024ltr.pdf",
+                  "date": "20250409",
+                  "type": "Letter"
+                }
+              ]
+            },
+            {
+              "type": "regulatory_event",
+              "event_date": "2022-03-23",
+              "publication_date": null,
+              "value": "AP",
+              "submission_type": "ORIG",
+              "submission_number": "1",
+              "documents": [
+                {
+                  "id": "70591",
+                  "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2022/215833s000lbl.pdf",
+                  "date": "20220323",
+                  "type": "Label"
+                },
+                {
+                  "id": "70596",
+                  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2022/215833Orig1s000ltr.pdf",
+                  "date": "20220324",
+                  "type": "Letter"
+                },
+                {
+                  "id": "70788",
+                  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2022/215833Orig1s000TOC.html",
+                  "date": "20220419",
+                  "type": "Review"
+                }
+              ]
+            },
+            {
+              "type": "regulatory_event",
+              "event_date": "2026-07-31",
+              "publication_date": null,
+              "value": "AP",
+              "submission_type": "SUPPL",
+              "submission_number": "37",
+              "documents": [
+                {
+                  "id": "86783",
+                  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/215833Orig1s037ltr.pdf",
+                  "date": "20260804",
+                  "type": "Letter"
+                },
+                {
+                  "id": "86801",
+                  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s037lbl.pdf",
+                  "date": "20260804",
+                  "type": "Label"
+                }
+              ]
+            },
+            {
+              "type": "regulatory_event",
+              "event_date": "2026-04-07",
+              "publication_date": null,
+              "value": "AP",
+              "submission_type": "SUPPL",
+              "submission_number": "35",
+              "documents": [
+                {
+                  "id": "85656",
+                  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/215833Orig1s035ltr.pdf",
+                  "date": "20260409",
+                  "type": "Letter"
+                },
+                {
+                  "id": "85667",
+                  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s035lbl.pdf",
+                  "date": "20260410",
+                  "type": "Label"
+                }
+              ]
+            },
+            {
+              "type": "regulatory_event",
+              "event_date": "2025-03-28",
+              "publication_date": null,
+              "value": "AP",
+              "submission_type": "SUPPL",
+              "submission_number": "21",
+              "documents": [
+                {
+                  "id": "81782",
+                  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s021,024lbl.pdf",
+                  "date": "20260302",
+                  "type": "Label"
+                },
+                {
+                  "id": "81897",
+                  "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215833Orig1s021, s024ltr.pdf",
+                  "date": "20250409",
+                  "type": "Letter"
+                }
+              ]
+            }
+          ],
+          "molecules": [
+            "pluvicto"
+          ],
+          "record_id": "269197ddcc21bd408fdd2cd011a28aa11fde45a2384e868972422f9223ca1d6e",
+          "raw_hash": "6de37ab3e8adc52e6d889b2e719b911eae89b131cd8140dfafc6c5059d073dd4",
+          "raw": {
+            "submissions": [
+              {
+                "submission_type": "SUPPL",
+                "submission_number": "24",
+                "submission_status": "AP",
+                "submission_status_date": "20250328",
+                "review_priority": "STANDARD",
+                "submission_class_code": "LABELING",
+                "submission_class_code_description": "Labeling",
+                "application_docs": [
+                  {
+                    "id": "81781",
+                    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s021,024lbl.pdf",
+                    "date": "20260302",
+                    "type": "Label"
+                  },
+                  {
+                    "id": "81896",
+                    "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215833Orig1s021, s024ltr.pdf",
+                    "date": "20250409",
+                    "type": "Letter"
+                  }
+                ]
+              },
+              {
+                "submission_type": "ORIG",
+                "submission_number": "1",
+                "submission_status": "AP",
+                "submission_status_date": "20220323",
+                "review_priority": "PRIORITY",
+                "submission_class_code": "TYPE 1",
+                "submission_class_code_description": "Type 1 - New Molecular Entity",
+                "application_docs": [
+                  {
+                    "id": "70591",
+                    "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2022/215833s000lbl.pdf",
+                    "date": "20220323",
+                    "type": "Label"
+                  },
+                  {
+                    "id": "70596",
+                    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2022/215833Orig1s000ltr.pdf",
+                    "date": "20220324",
+                    "type": "Letter"
+                  },
+                  {
+                    "id": "70788",
+                    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2022/215833Orig1s000TOC.html",
+                    "date": "20220419",
+                    "type": "Review"
+                  }
+                ]
+              },
+              {
+                "submission_type": "SUPPL",
+                "submission_number": "37",
+                "submission_status": "AP",
+                "submission_status_date": "20260731",
+                "review_priority": "STANDARD",
+                "submission_class_code": "EFFICACY",
+                "submission_class_code_description": "Efficacy",
+                "application_docs": [
+                  {
+                    "id": "86783",
+                    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/215833Orig1s037ltr.pdf",
+                    "date": "20260804",
+                    "type": "Letter"
+                  },
+                  {
+                    "id": "86801",
+                    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s037lbl.pdf",
+                    "date": "20260804",
+                    "type": "Label"
+                  }
+                ]
+              },
+              {
+                "submission_type": "SUPPL",
+                "submission_number": "35",
+                "submission_status": "AP",
+                "submission_status_date": "20260407",
+                "review_priority": "STANDARD",
+                "submission_class_code": "LABELING",
+                "submission_class_code_description": "Labeling",
+                "application_docs": [
+                  {
+                    "id": "85656",
+                    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/215833Orig1s035ltr.pdf",
+                    "date": "20260409",
+                    "type": "Letter"
+                  },
+                  {
+                    "id": "85667",
+                    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s035lbl.pdf",
+                    "date": "20260410",
+                    "type": "Label"
+                  }
+                ]
+              },
+              {
+                "submission_type": "SUPPL",
+                "submission_number": "21",
+                "submission_status": "AP",
+                "submission_status_date": "20250328",
+                "review_priority": "STANDARD",
+                "submission_class_code": "EFFICACY",
+                "submission_class_code_description": "Efficacy",
+                "application_docs": [
+                  {
+                    "id": "81782",
+                    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s021,024lbl.pdf",
+                    "date": "20260302",
+                    "type": "Label"
+                  },
+                  {
+                    "id": "81897",
+                    "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215833Orig1s021, s024ltr.pdf",
+                    "date": "20250409",
+                    "type": "Letter"
+                  }
+                ]
+              }
+            ],
+            "application_number": "NDA215833",
+            "sponsor_name": "NOVARTIS",
+            "openfda": {
+              "application_number": [
+                "NDA215833"
+              ],
+              "brand_name": [
+                "PLUVICTO"
+              ],
+              "generic_name": [
+                "LUTETIUM LU 177 VIPIVOTIDE TETRAXETAN"
+              ],
+              "manufacturer_name": [
+                "Novartis Pharmaceuticals Corporation"
+              ],
+              "product_ndc": [
+                "0078-1217"
+              ],
+              "product_type": [
+                "HUMAN PRESCRIPTION DRUG"
+              ],
+              "route": [
+                "INTRAVENOUS"
+              ],
+              "substance_name": [
+                "LUTETIUM LU-177 VIPIVOTIDE TETRAXETAN"
+              ],
+              "rxcui": [
+                "2597057",
+                "2597060"
+              ],
+              "spl_id": [
+                "ade5aa80-b303-470f-8e79-7edea0c4a1bc"
+              ],
+              "spl_set_id": [
+                "14908037-2892-4d98-a053-253ce35afb1a"
+              ],
+              "package_ndc": [
+                "0078-1217-61"
+              ],
+              "nui": [
+                "N0000194017",
+                "N0000194016"
+              ],
+              "pharm_class_epc": [
+                "Radioligand Therapeutic Agent [EPC]"
+              ],
+              "pharm_class_moa": [
+                "Radioligand Activity [MoA]"
+              ],
+              "unii": [
+                "G6UF363ECX"
+              ]
+            },
+            "products": [
+              {
+                "product_number": "001",
+                "reference_drug": "Yes",
+                "brand_name": "PLUVICTO",
+                "active_ingredients": [
+                  {
+                    "name": "LUTETIUM LU-177 VIPIVOTIDE TETRAXETAN",
+                    "strength": "27mCi/ML"
+                  }
+                ],
+                "reference_standard": "Yes",
+                "dosage_form": "SOLUTION",
+                "route": "INTRAVENOUS",
+                "marketing_status": "Prescription"
+              }
+            ]
+          },
+          "snapshot_id": "5ca9339dc0904efdbb098f0cde84a210",
+          "observed_at": "2026-11-26T13:55:48.864536+00:00",
+          "origin": "replay"
+        },
+        {
+          "source_id": "drugs-fda",
+          "source_url": "https://www.fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files",
+          "identifiers": [
+            "regulatory:NDA215833"
+          ],
+          "kind": "regulatory",
+          "title": "NDA215833",
+          "fields": {
+            "application_number": "NDA215833",
+            "sponsor": "NOVARTIS",
+            "products": [
+              {
+                "product_number": "001",
+                "reference_drug": "Yes",
+                "brand_name": "PLUVICTO",
+                "active_ingredients": [
+                  {
+                    "name": "LUTETIUM LU-177 VIPIVOTIDE TETRAXETAN",
+                    "strength": "27mCi/ML"
+                  }
+                ],
+                "reference_standard": "Yes",
+                "dosage_form": "SOLUTION",
+                "route": "INTRAVENOUS",
+                "marketing_status": "Prescription"
+              }
+            ]
+          },
+          "evidence": [
+            {
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=products.brand_name%3A%22Pluvicto%22+OR+products.active_ingredients.name%3A%22Pluvicto%22&limit=2&skip=0",
+              "retrieved_at": "2026-11-26T14:41:29.439006+00:00",
+              "saved_at": 1795704089.439021,
+              "sha256": "bcf57f4b3b21cabf97eaac3ac7eddde2d12a5a55dd7f7770c0f3548575939927",
+              "content_type": "application/json; charset=utf-8",
+              "http_status": 200,
+              "cached": false,
+              "file": "national-raw/bcf57f4b3b21cabf97eaac3ac7eddde2d12a5a55dd7f7770c0f3548575939927.bin"
+            }
+          ],
+          "events": [
+            {
+              "type": "regulatory_event",
+              "event_date": "2025-03-28",
+              "publication_date": null,
+              "value": "AP",
+              "submission_type": "SUPPL",
+              "submission_number": "24",
+              "documents": [
+                {
+                  "id": "81781",
+                  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s021,024lbl.pdf",
+                  "date": "20260302",
+                  "type": "Label"
+                },
+                {
+                  "id": "81896",
+                  "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215833Orig1s021, s024ltr.pdf",
+                  "date": "20250409",
+                  "type": "Letter"
+                }
+              ]
+            },
+            {
+              "type": "regulatory_event",
+              "event_date": "2022-03-23",
+              "publication_date": null,
+              "value": "AP",
+              "submission_type": "ORIG",
+              "submission_number": "1",
+              "documents": [
+                {
+                  "id": "70591",
+                  "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2022/215833s000lbl.pdf",
+                  "date": "20220323",
+                  "type": "Label"
+                },
+                {
+                  "id": "70596",
+                  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2022/215833Orig1s000ltr.pdf",
+                  "date": "20220324",
+                  "type": "Letter"
+                },
+                {
+                  "id": "70788",
+                  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2022/215833Orig1s000TOC.html",
+                  "date": "20220419",
+                  "type": "Review"
+                }
+              ]
+            },
+            {
+              "type": "regulatory_event",
+              "event_date": "2026-07-31",
+              "publication_date": null,
+              "value": "AP",
+              "submission_type": "SUPPL",
+              "submission_number": "37",
+              "documents": [
+                {
+                  "id": "86783",
+                  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/215833Orig1s037ltr.pdf",
+                  "date": "20260804",
+                  "type": "Letter"
+                },
+                {
+                  "id": "86801",
+                  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s037lbl.pdf",
+                  "date": "20260804",
+                  "type": "Label"
+                }
+              ]
+            },
+            {
+              "type": "regulatory_event",
+              "event_date": "2026-04-07",
+              "publication_date": null,
+              "value": "AP",
+              "submission_type": "SUPPL",
+              "submission_number": "35",
+              "documents": [
+                {
+                  "id": "85656",
+                  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/215833Orig1s035ltr.pdf",
+                  "date": "20260409",
+                  "type": "Letter"
+                },
+                {
+                  "id": "85667",
+                  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s035lbl.pdf",
+                  "date": "20260410",
+                  "type": "Label"
+                }
+              ]
+            },
+            {
+              "type": "regulatory_event",
+              "event_date": "2025-03-28",
+              "publication_date": null,
+              "value": "AP",
+              "submission_type": "SUPPL",
+              "submission_number": "21",
+              "documents": [
+                {
+                  "id": "81782",
+                  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s021,024lbl.pdf",
+                  "date": "20260302",
+                  "type": "Label"
+                },
+                {
+                  "id": "81897",
+                  "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215833Orig1s021, s024ltr.pdf",
+                  "date": "20250409",
+                  "type": "Letter"
+                }
+              ]
+            }
+          ],
+          "molecules": [
+            "pluvicto"
+          ],
+          "record_id": "d22a158694c0fb735d03fd215b96f6a41ba8790df4b0a52e4a10a94b7e4c9f57",
+          "raw_hash": "6de37ab3e8adc52e6d889b2e719b911eae89b131cd8140dfafc6c5059d073dd4",
+          "raw": {
+            "submissions": [
+              {
+                "submission_type": "SUPPL",
+                "submission_number": "24",
+                "submission_status": "AP",
+                "submission_status_date": "20250328",
+                "review_priority": "STANDARD",
+                "submission_class_code": "LABELING",
+                "submission_class_code_description": "Labeling",
+                "application_docs": [
+                  {
+                    "id": "81781",
+                    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s021,024lbl.pdf",
+                    "date": "20260302",
+                    "type": "Label"
+                  },
+                  {
+                    "id": "81896",
+                    "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215833Orig1s021, s024ltr.pdf",
+                    "date": "20250409",
+                    "type": "Letter"
+                  }
+                ]
+              },
+              {
+                "submission_type": "ORIG",
+                "submission_number": "1",
+                "submission_status": "AP",
+                "submission_status_date": "20220323",
+                "review_priority": "PRIORITY",
+                "submission_class_code": "TYPE 1",
+                "submission_class_code_description": "Type 1 - New Molecular Entity",
+                "application_docs": [
+                  {
+                    "id": "70591",
+                    "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2022/215833s000lbl.pdf",
+                    "date": "20220323",
+                    "type": "Label"
+                  },
+                  {
+                    "id": "70596",
+                    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2022/215833Orig1s000ltr.pdf",
+                    "date": "20220324",
+                    "type": "Letter"
+                  },
+                  {
+                    "id": "70788",
+                    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2022/215833Orig1s000TOC.html",
+                    "date": "20220419",
+                    "type": "Review"
+                  }
+                ]
+              },
+              {
+                "submission_type": "SUPPL",
+                "submission_number": "37",
+                "submission_status": "AP",
+                "submission_status_date": "20260731",
+                "review_priority": "STANDARD",
+                "submission_class_code": "EFFICACY",
+                "submission_class_code_description": "Efficacy",
+                "application_docs": [
+                  {
+                    "id": "86783",
+                    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/215833Orig1s037ltr.pdf",
+                    "date": "20260804",
+                    "type": "Letter"
+                  },
+                  {
+                    "id": "86801",
+                    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s037lbl.pdf",
+                    "date": "20260804",
+                    "type": "Label"
+                  }
+                ]
+              },
+              {
+                "submission_type": "SUPPL",
+                "submission_number": "35",
+                "submission_status": "AP",
+                "submission_status_date": "20260407",
+                "review_priority": "STANDARD",
+                "submission_class_code": "LABELING",
+                "submission_class_code_description": "Labeling",
+                "application_docs": [
+                  {
+                    "id": "85656",
+                    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/215833Orig1s035ltr.pdf",
+                    "date": "20260409",
+                    "type": "Letter"
+                  },
+                  {
+                    "id": "85667",
+                    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s035lbl.pdf",
+                    "date": "20260410",
+                    "type": "Label"
+                  }
+                ]
+              },
+              {
+                "submission_type": "SUPPL",
+                "submission_number": "21",
+                "submission_status": "AP",
+                "submission_status_date": "20250328",
+                "review_priority": "STANDARD",
+                "submission_class_code": "EFFICACY",
+                "submission_class_code_description": "Efficacy",
+                "application_docs": [
+                  {
+                    "id": "81782",
+                    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s021,024lbl.pdf",
+                    "date": "20260302",
+                    "type": "Label"
+                  },
+                  {
+                    "id": "81897",
+                    "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215833Orig1s021, s024ltr.pdf",
+                    "date": "20250409",
+                    "type": "Letter"
+                  }
+                ]
+              }
+            ],
+            "application_number": "NDA215833",
+            "sponsor_name": "NOVARTIS",
+            "openfda": {
+              "application_number": [
+                "NDA215833"
+              ],
+              "brand_name": [
+                "PLUVICTO"
+              ],
+              "generic_name": [
+                "LUTETIUM LU 177 VIPIVOTIDE TETRAXETAN"
+              ],
+              "manufacturer_name": [
+                "Novartis Pharmaceuticals Corporation"
+              ],
+              "product_ndc": [
+                "0078-1217"
+              ],
+              "product_type": [
+                "HUMAN PRESCRIPTION DRUG"
+              ],
+              "route": [
+                "INTRAVENOUS"
+              ],
+              "substance_name": [
+                "LUTETIUM LU-177 VIPIVOTIDE TETRAXETAN"
+              ],
+              "rxcui": [
+                "2597057",
+                "2597060"
+              ],
+              "spl_id": [
+                "ade5aa80-b303-470f-8e79-7edea0c4a1bc"
+              ],
+              "spl_set_id": [
+                "14908037-2892-4d98-a053-253ce35afb1a"
+              ],
+              "package_ndc": [
+                "0078-1217-61"
+              ],
+              "nui": [
+                "N0000194017",
+                "N0000194016"
+              ],
+              "pharm_class_epc": [
+                "Radioligand Therapeutic Agent [EPC]"
+              ],
+              "pharm_class_moa": [
+                "Radioligand Activity [MoA]"
+              ],
+              "unii": [
+                "G6UF363ECX"
+              ]
+            },
+            "products": [
+              {
+                "product_number": "001",
+                "reference_drug": "Yes",
+                "brand_name": "PLUVICTO",
+                "active_ingredients": [
+                  {
+                    "name": "LUTETIUM LU-177 VIPIVOTIDE TETRAXETAN",
+                    "strength": "27mCi/ML"
+                  }
+                ],
+                "reference_standard": "Yes",
+                "dosage_form": "SOLUTION",
+                "route": "INTRAVENOUS",
+                "marketing_status": "Prescription"
+              }
+            ]
+          },
+          "snapshot_id": "11edda4219794da3ac9feca9f5e1d2da",
+          "observed_at": "2026-11-26T14:41:29.441945+00:00",
+          "origin": "search"
+        },
+        {
+          "source_id": "openfda",
+          "source_url": "https://api.fda.gov/drug/drugsfda.json",
+          "identifiers": [
+            "regulatory:NDA215833"
+          ],
+          "kind": "regulatory",
+          "title": "NDA215833",
+          "fields": {
+            "application_number": "NDA215833",
+            "sponsor": "NOVARTIS",
+            "products": [
+              {
+                "product_number": "001",
+                "reference_drug": "Yes",
+                "brand_name": "PLUVICTO",
+                "active_ingredients": [
+                  {
+                    "name": "LUTETIUM LU-177 VIPIVOTIDE TETRAXETAN",
+                    "strength": "27mCi/ML"
+                  }
+                ],
+                "reference_standard": "Yes",
+                "dosage_form": "SOLUTION",
+                "route": "INTRAVENOUS",
+                "marketing_status": "Prescription"
+              }
+            ]
+          },
+          "evidence": [
+            {
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=products.brand_name%3A%22Pluvicto%22+OR+products.active_ingredients.name%3A%22Pluvicto%22&limit=2&skip=0",
+              "retrieved_at": "2026-11-26T14:41:29.439006+00:00",
+              "saved_at": 1795704089.439021,
+              "sha256": "bcf57f4b3b21cabf97eaac3ac7eddde2d12a5a55dd7f7770c0f3548575939927",
+              "content_type": "application/json; charset=utf-8",
+              "http_status": 200,
+              "cached": true,
+              "file": "national-raw/bcf57f4b3b21cabf97eaac3ac7eddde2d12a5a55dd7f7770c0f3548575939927.bin"
+            }
+          ],
+          "events": [
+            {
+              "type": "regulatory_event",
+              "event_date": "2025-03-28",
+              "publication_date": null,
+              "value": "AP",
+              "submission_type": "SUPPL",
+              "submission_number": "24",
+              "documents": [
+                {
+                  "id": "81781",
+                  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s021,024lbl.pdf",
+                  "date": "20260302",
+                  "type": "Label"
+                },
+                {
+                  "id": "81896",
+                  "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215833Orig1s021, s024ltr.pdf",
+                  "date": "20250409",
+                  "type": "Letter"
+                }
+              ]
+            },
+            {
+              "type": "regulatory_event",
+              "event_date": "2022-03-23",
+              "publication_date": null,
+              "value": "AP",
+              "submission_type": "ORIG",
+              "submission_number": "1",
+              "documents": [
+                {
+                  "id": "70591",
+                  "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2022/215833s000lbl.pdf",
+                  "date": "20220323",
+                  "type": "Label"
+                },
+                {
+                  "id": "70596",
+                  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2022/215833Orig1s000ltr.pdf",
+                  "date": "20220324",
+                  "type": "Letter"
+                },
+                {
+                  "id": "70788",
+                  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2022/215833Orig1s000TOC.html",
+                  "date": "20220419",
+                  "type": "Review"
+                }
+              ]
+            },
+            {
+              "type": "regulatory_event",
+              "event_date": "2026-07-31",
+              "publication_date": null,
+              "value": "AP",
+              "submission_type": "SUPPL",
+              "submission_number": "37",
+              "documents": [
+                {
+                  "id": "86783",
+                  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/215833Orig1s037ltr.pdf",
+                  "date": "20260804",
+                  "type": "Letter"
+                },
+                {
+                  "id": "86801",
+                  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s037lbl.pdf",
+                  "date": "20260804",
+                  "type": "Label"
+                }
+              ]
+            },
+            {
+              "type": "regulatory_event",
+              "event_date": "2026-04-07",
+              "publication_date": null,
+              "value": "AP",
+              "submission_type": "SUPPL",
+              "submission_number": "35",
+              "documents": [
+                {
+                  "id": "85656",
+                  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/215833Orig1s035ltr.pdf",
+                  "date": "20260409",
+                  "type": "Letter"
+                },
+                {
+                  "id": "85667",
+                  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s035lbl.pdf",
+                  "date": "20260410",
+                  "type": "Label"
+                }
+              ]
+            },
+            {
+              "type": "regulatory_event",
+              "event_date": "2025-03-28",
+              "publication_date": null,
+              "value": "AP",
+              "submission_type": "SUPPL",
+              "submission_number": "21",
+              "documents": [
+                {
+                  "id": "81782",
+                  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s021,024lbl.pdf",
+                  "date": "20260302",
+                  "type": "Label"
+                },
+                {
+                  "id": "81897",
+                  "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215833Orig1s021, s024ltr.pdf",
+                  "date": "20250409",
+                  "type": "Letter"
+                }
+              ]
+            }
+          ],
+          "molecules": [
+            "pluvicto"
+          ],
+          "record_id": "269197ddcc21bd408fdd2cd011a28aa11fde45a2384e868972422f9223ca1d6e",
+          "raw_hash": "6de37ab3e8adc52e6d889b2e719b911eae89b131cd8140dfafc6c5059d073dd4",
+          "raw": {
+            "submissions": [
+              {
+                "submission_type": "SUPPL",
+                "submission_number": "24",
+                "submission_status": "AP",
+                "submission_status_date": "20250328",
+                "review_priority": "STANDARD",
+                "submission_class_code": "LABELING",
+                "submission_class_code_description": "Labeling",
+                "application_docs": [
+                  {
+                    "id": "81781",
+                    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s021,024lbl.pdf",
+                    "date": "20260302",
+                    "type": "Label"
+                  },
+                  {
+                    "id": "81896",
+                    "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215833Orig1s021, s024ltr.pdf",
+                    "date": "20250409",
+                    "type": "Letter"
+                  }
+                ]
+              },
+              {
+                "submission_type": "ORIG",
+                "submission_number": "1",
+                "submission_status": "AP",
+                "submission_status_date": "20220323",
+                "review_priority": "PRIORITY",
+                "submission_class_code": "TYPE 1",
+                "submission_class_code_description": "Type 1 - New Molecular Entity",
+                "application_docs": [
+                  {
+                    "id": "70591",
+                    "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2022/215833s000lbl.pdf",
+                    "date": "20220323",
+                    "type": "Label"
+                  },
+                  {
+                    "id": "70596",
+                    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2022/215833Orig1s000ltr.pdf",
+                    "date": "20220324",
+                    "type": "Letter"
+                  },
+                  {
+                    "id": "70788",
+                    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2022/215833Orig1s000TOC.html",
+                    "date": "20220419",
+                    "type": "Review"
+                  }
+                ]
+              },
+              {
+                "submission_type": "SUPPL",
+                "submission_number": "37",
+                "submission_status": "AP",
+                "submission_status_date": "20260731",
+                "review_priority": "STANDARD",
+                "submission_class_code": "EFFICACY",
+                "submission_class_code_description": "Efficacy",
+                "application_docs": [
+                  {
+                    "id": "86783",
+                    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/215833Orig1s037ltr.pdf",
+                    "date": "20260804",
+                    "type": "Letter"
+                  },
+                  {
+                    "id": "86801",
+                    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s037lbl.pdf",
+                    "date": "20260804",
+                    "type": "Label"
+                  }
+                ]
+              },
+              {
+                "submission_type": "SUPPL",
+                "submission_number": "35",
+                "submission_status": "AP",
+                "submission_status_date": "20260407",
+                "review_priority": "STANDARD",
+                "submission_class_code": "LABELING",
+                "submission_class_code_description": "Labeling",
+                "application_docs": [
+                  {
+                    "id": "85656",
+                    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/215833Orig1s035ltr.pdf",
+                    "date": "20260409",
+                    "type": "Letter"
+                  },
+                  {
+                    "id": "85667",
+                    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s035lbl.pdf",
+                    "date": "20260410",
+                    "type": "Label"
+                  }
+                ]
+              },
+              {
+                "submission_type": "SUPPL",
+                "submission_number": "21",
+                "submission_status": "AP",
+                "submission_status_date": "20250328",
+                "review_priority": "STANDARD",
+                "submission_class_code": "EFFICACY",
+                "submission_class_code_description": "Efficacy",
+                "application_docs": [
+                  {
+                    "id": "81782",
+                    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s021,024lbl.pdf",
+                    "date": "20260302",
+                    "type": "Label"
+                  },
+                  {
+                    "id": "81897",
+                    "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215833Orig1s021, s024ltr.pdf",
+                    "date": "20250409",
+                    "type": "Letter"
+                  }
+                ]
+              }
+            ],
+            "application_number": "NDA215833",
+            "sponsor_name": "NOVARTIS",
+            "openfda": {
+              "application_number": [
+                "NDA215833"
+              ],
+              "brand_name": [
+                "PLUVICTO"
+              ],
+              "generic_name": [
+                "LUTETIUM LU 177 VIPIVOTIDE TETRAXETAN"
+              ],
+              "manufacturer_name": [
+                "Novartis Pharmaceuticals Corporation"
+              ],
+              "product_ndc": [
+                "0078-1217"
+              ],
+              "product_type": [
+                "HUMAN PRESCRIPTION DRUG"
+              ],
+              "route": [
+                "INTRAVENOUS"
+              ],
+              "substance_name": [
+                "LUTETIUM LU-177 VIPIVOTIDE TETRAXETAN"
+              ],
+              "rxcui": [
+                "2597057",
+                "2597060"
+              ],
+              "spl_id": [
+                "ade5aa80-b303-470f-8e79-7edea0c4a1bc"
+              ],
+              "spl_set_id": [
+                "14908037-2892-4d98-a053-253ce35afb1a"
+              ],
+              "package_ndc": [
+                "0078-1217-61"
+              ],
+              "nui": [
+                "N0000194017",
+                "N0000194016"
+              ],
+              "pharm_class_epc": [
+                "Radioligand Therapeutic Agent [EPC]"
+              ],
+              "pharm_class_moa": [
+                "Radioligand Activity [MoA]"
+              ],
+              "unii": [
+                "G6UF363ECX"
+              ]
+            },
+            "products": [
+              {
+                "product_number": "001",
+                "reference_drug": "Yes",
+                "brand_name": "PLUVICTO",
+                "active_ingredients": [
+                  {
+                    "name": "LUTETIUM LU-177 VIPIVOTIDE TETRAXETAN",
+                    "strength": "27mCi/ML"
+                  }
+                ],
+                "reference_standard": "Yes",
+                "dosage_form": "SOLUTION",
+                "route": "INTRAVENOUS",
+                "marketing_status": "Prescription"
+              }
+            ]
+          },
+          "snapshot_id": "b386de50d8fd41b1af3af66396fa1e0b",
+          "observed_at": "2026-11-26T14:49:58.765040+00:00",
+          "origin": "search"
+        }
+      ]
+    },
+    {
+      "id": "source:mhlw",
+      "kind": "document",
+      "title": "MHLW",
+      "scope_excluded": false,
+      "identifiers": [
+        "source:mhlw"
+      ],
+      "molecules": [
+        "pluvicto"
+      ],
+      "sources": [
+        "mhlw"
+      ],
+      "fields": {
+        "product": [
+          {
+            "value": "プルヴィクト静注",
+            "record_id": "aa8a58ca6562a644c7ffe53d254d192528ce89cf89d3a2ba353237df2965a4d3",
+            "snapshot_id": "archive-2026-11-26",
+            "source_id": "mhlw"
+          }
+        ],
+        "document_date": [
+          {
+            "value": "2025-11-11",
+            "record_id": "aa8a58ca6562a644c7ffe53d254d192528ce89cf89d3a2ba353237df2965a4d3",
+            "snapshot_id": "archive-2026-11-26",
+            "source_id": "mhlw"
+          }
+        ],
+        "unit": [
+          {
+            "value": "1 флакон, 7.4 GBq",
+            "record_id": "aa8a58ca6562a644c7ffe53d254d192528ce89cf89d3a2ba353237df2965a4d3",
+            "snapshot_id": "archive-2026-11-26",
+            "source_id": "mhlw"
+          }
+        ],
+        "listed_price_jpy": [
+          {
+            "value": 3389878,
+            "record_id": "aa8a58ca6562a644c7ffe53d254d192528ce89cf89d3a2ba353237df2965a4d3",
+            "snapshot_id": "archive-2026-11-26",
+            "source_id": "mhlw"
+          }
+        ]
+      },
+      "conflicts": {},
+      "records": [
+        {
+          "source_id": "mhlw",
+          "source_url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9559&dataType=1&pageNo=1",
+          "identifiers": [
+            "source:mhlw"
+          ],
+          "kind": "document",
+          "title": "MHLW",
+          "fields": {
+            "product": "プルヴィクト静注",
+            "document_date": "2025-11-11",
+            "unit": "1 флакон, 7.4 GBq",
+            "listed_price_jpy": 3389878
+          },
+          "evidence": [
+            {
+              "file": "результаты/mhlw.json",
+              "sha256": "3b4bcda66a0bc322e7d7bea1eb3e9d466951ebe72bf0ac4ec74da10c0002e241",
+              "retrieved_at": null,
+              "checked_on": "2026-11-26"
+            }
+          ],
+          "events": [],
+          "molecules": [
+            "pluvicto"
+          ],
+          "interpretation": "Сохранена историческая японская цена из официальной таблицы. Дата уведомления и страна обязательны для использования в модели.",
+          "record_id": "aa8a58ca6562a644c7ffe53d254d192528ce89cf89d3a2ba353237df2965a4d3",
+          "raw_hash": "2046fb14c4ea5f3f3f066738422aeb057bbf7cc7aea9c54a93db1e7520ef5410",
+          "raw": {
+            "source": "MHLW",
+            "checked_on": "2026-11-26",
+            "query_file": "../запросы/mhlw.json",
+            "status": "verified",
+            "evidence_url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9559&dataType=1&pageNo=1",
+            "observation": {
+              "product": "プルヴィクト静注",
+              "document_date": "2025-11-11",
+              "unit": "1 флакон, 7.4 GBq",
+              "listed_price_jpy": 3389878
+            },
+            "interpretation": "Сохранена историческая японская цена из официальной таблицы. Дата уведомления и страна обязательны для использования в модели."
+          },
+          "snapshot_id": "archive-2026-11-26",
+          "observed_at": "2026-11-26T13:51:33.013993+00:00",
+          "origin": "snapshot"
+        }
+      ]
+    },
+    {
+      "id": "regulatory:pmda-jp:プルヴィクト静注|ルテチウムビピボチドテトラキセタン（177Lu）",
+      "kind": "regulatory",
+      "title": "プルヴィクト静注",
+      "scope_excluded": false,
+      "identifiers": [
+        "regulatory:pmda-jp:プルヴィクト静注|ルテチウムビピボチドテトラキセタン（177Lu）"
+      ],
+      "molecules": [
+        "pluvicto"
+      ],
+      "sources": [
+        "pmda"
+      ],
+      "fields": {
+        "brand_name": [
+          {
+            "value": "プルヴィクト静注",
+            "record_id": "41a26cf097c5fc9b7b8fffdb19f4dc84cc75cc666317bd436cea3e6565827c78",
+            "snapshot_id": "79e9b389e241468da3eef9d3535b2179",
+            "source_id": "pmda"
+          }
+        ],
+        "inn": [
+          {
+            "value": "ルテチウムビピボチドテトラキセタン（177Lu）",
+            "record_id": "41a26cf097c5fc9b7b8fffdb19f4dc84cc75cc666317bd436cea3e6565827c78",
+            "snapshot_id": "79e9b389e241468da3eef9d3535b2179",
+            "source_id": "pmda"
+          }
+        ],
+        "approval_date": [
+          {
+            "value": "2025-09-19",
+            "record_id": "41a26cf097c5fc9b7b8fffdb19f4dc84cc75cc666317bd436cea3e6565827c78",
+            "snapshot_id": "79e9b389e241468da3eef9d3535b2179",
+            "source_id": "pmda"
+          }
+        ],
+        "approval_type_source": [
+          {
+            "value": "承　認",
+            "record_id": "41a26cf097c5fc9b7b8fffdb19f4dc84cc75cc666317bd436cea3e6565827c78",
+            "snapshot_id": "79e9b389e241468da3eef9d3535b2179",
+            "source_id": "pmda"
+          }
+        ],
+        "indication_source": [
+          {
+            "value": "PSMA 陽性の遠隔転移を有する去勢抵抗性前立腺癌を効能・効果とする新有効成分含有医薬品",
+            "record_id": "41a26cf097c5fc9b7b8fffdb19f4dc84cc75cc666317bd436cea3e6565827c78",
+            "snapshot_id": "79e9b389e241468da3eef9d3535b2179",
+            "source_id": "pmda"
+          }
+        ],
+        "source_cells": [
+          {
+            "value": {
+              "A": "放射",
+              "B": "2025.9.19",
+              "C": "37",
+              "D": "プルヴィクト静注\n(ノバルティスファーマ㈱、4010401011491)",
+              "E": "承　認",
+              "F": "ルテチウムビピボチドテトラキセタン（177Lu）",
+              "G": "PSMA 陽性の遠隔転移を有する去勢抵抗性前立腺癌を効能・効果とする新有効成分含有医薬品"
+            },
+            "record_id": "41a26cf097c5fc9b7b8fffdb19f4dc84cc75cc666317bd436cea3e6565827c78",
+            "snapshot_id": "79e9b389e241468da3eef9d3535b2179",
+            "source_id": "pmda"
+          }
+        ],
+        "source_row_number": [
+          {
+            "value": 40,
+            "record_id": "41a26cf097c5fc9b7b8fffdb19f4dc84cc75cc666317bd436cea3e6565827c78",
+            "snapshot_id": "79e9b389e241468da3eef9d3535b2179",
+            "source_id": "pmda"
+          }
+        ],
+        "source_sheet": [
+          {
+            "value": "sheet1",
+            "record_id": "41a26cf097c5fc9b7b8fffdb19f4dc84cc75cc666317bd436cea3e6565827c78",
+            "snapshot_id": "79e9b389e241468da3eef9d3535b2179",
+            "source_id": "pmda"
+          }
+        ],
+        "fiscal_year": [
+          {
+            "value": 2025,
+            "record_id": "41a26cf097c5fc9b7b8fffdb19f4dc84cc75cc666317bd436cea3e6565827c78",
+            "snapshot_id": "79e9b389e241468da3eef9d3535b2179",
+            "source_id": "pmda"
+          }
+        ],
+        "countries": [
+          {
+            "value": [
+              "Japan"
+            ],
+            "record_id": "41a26cf097c5fc9b7b8fffdb19f4dc84cc75cc666317bd436cea3e6565827c78",
+            "snapshot_id": "79e9b389e241468da3eef9d3535b2179",
+            "source_id": "pmda"
+          }
+        ],
+        "language": [
+          {
+            "value": "ja",
+            "record_id": "41a26cf097c5fc9b7b8fffdb19f4dc84cc75cc666317bd436cea3e6565827c78",
+            "snapshot_id": "79e9b389e241468da3eef9d3535b2179",
+            "source_id": "pmda"
+          }
+        ]
+      },
+      "conflicts": {},
+      "records": [
+        {
+          "source_id": "pmda",
+          "source_url": "https://www.pmda.go.jp/files/000277966.xlsx",
+          "identifiers": [
+            "regulatory:pmda-jp:プルヴィクト静注|ルテチウムビピボチドテトラキセタン（177Lu）"
+          ],
+          "kind": "regulatory",
+          "title": "プルヴィクト静注",
+          "fields": {
+            "brand_name": "プルヴィクト静注",
+            "inn": "ルテチウムビピボチドテトラキセタン（177Lu）",
+            "approval_date": "2025-09-19",
+            "approval_type_source": "承　認",
+            "indication_source": "PSMA 陽性の遠隔転移を有する去勢抵抗性前立腺癌を効能・効果とする新有効成分含有医薬品",
+            "source_cells": {
+              "A": "放射",
+              "B": "2025.9.19",
+              "C": "37",
+              "D": "プルヴィクト静注\n(ノバルティスファーマ㈱、4010401011491)",
+              "E": "承　認",
+              "F": "ルテチウムビピボチドテトラキセタン（177Lu）",
+              "G": "PSMA 陽性の遠隔転移を有する去勢抵抗性前立腺癌を効能・効果とする新有効成分含有医薬品"
+            },
+            "source_row_number": 40,
+            "source_sheet": "sheet1",
+            "fiscal_year": 2025,
+            "countries": [
+              "Japan"
+            ],
+            "language": "ja"
+          },
+          "evidence": [
+            {
+              "url": "https://www.pmda.go.jp/review-services/drug-reviews/review-information/p-drugs/0010.html",
+              "retrieved_at": "2026-11-26T14:44:48.256598+00:00",
+              "saved_at": 1795704288.2566104,
+              "sha256": "2ccbce53c1ff98038ff4f863d6b93579d688000af8482c70abda4a30beebb02e",
+              "content_type": "text/html",
+              "http_status": 200,
+              "cached": false,
+              "file": "national-raw/2ccbce53c1ff98038ff4f863d6b93579d688000af8482c70abda4a30beebb02e.bin"
+            },
+            {
+              "url": "https://www.pmda.go.jp/review-services/drug-reviews/review-information/p-drugs/0039.html",
+              "retrieved_at": "2026-11-26T14:44:54.469188+00:00",
+              "saved_at": 1795704294.4692013,
+              "sha256": "232e315cdb47a003d74550b69b7744f68c512c847f51f2812948722cd0bcddfb",
+              "content_type": "text/html",
+              "http_status": 200,
+              "cached": false,
+              "file": "national-raw/232e315cdb47a003d74550b69b7744f68c512c847f51f2812948722cd0bcddfb.bin"
+            },
+            {
+              "url": "https://www.pmda.go.jp/files/000277966.xlsx",
+              "retrieved_at": "2026-11-26T14:44:56.194991+00:00",
+              "saved_at": 1795704296.1950016,
+              "sha256": "94ad54b5b7bc112bd4ee19f1698ff53d036a5ac7c6fcf3d907105146c6cf3742",
+              "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+              "http_status": 200,
+              "cached": false,
+              "file": "national-raw/94ad54b5b7bc112bd4ee19f1698ff53d036a5ac7c6fcf3d907105146c6cf3742.bin"
+            }
+          ],
+          "events": [
+            {
+              "type": "regulatory_event",
+              "value": "PMDA Japanese approval list",
+              "event_date": "2025-09-19",
+              "publication_date": null
+            }
+          ],
+          "molecules": [
+            "pluvicto"
+          ],
+          "record_id": "41a26cf097c5fc9b7b8fffdb19f4dc84cc75cc666317bd436cea3e6565827c78",
+          "raw_hash": "59c46d7311cbf40a2fd0ed96e8fe30c826a2b691144a181a33c89dee94e2ca4b",
+          "raw": {
+            "_connector": "national-v1",
+            "source_id": "pmda",
+            "kind": "regulatory",
+            "identifiers": [
+              "regulatory:pmda-jp:プルヴィクト静注|ルテチウムビピボチドテトラキセタン（177Lu）"
+            ],
+            "title": "プルヴィクト静注",
+            "source_url": "https://www.pmda.go.jp/files/000277966.xlsx",
+            "fields": {
+              "brand_name": "プルヴィクト静注",
+              "inn": "ルテチウムビピボチドテトラキセタン（177Lu）",
+              "approval_date": "2025-09-19",
+              "approval_type_source": "承　認",
+              "indication_source": "PSMA 陽性の遠隔転移を有する去勢抵抗性前立腺癌を効能・効果とする新有効成分含有医薬品",
+              "source_cells": {
+                "A": "放射",
+                "B": "2025.9.19",
+                "C": "37",
+                "D": "プルヴィクト静注\n(ノバルティスファーマ㈱、4010401011491)",
+                "E": "承　認",
+                "F": "ルテチウムビピボチドテトラキセタン（177Lu）",
+                "G": "PSMA 陽性の遠隔転移を有する去勢抵抗性前立腺癌を効能・効果とする新有効成分含有医薬品"
+              },
+              "source_row_number": 40,
+              "source_sheet": "sheet1",
+              "fiscal_year": 2025,
+              "countries": [
+                "Japan"
+              ],
+              "language": "ja"
+            },
+            "events": [
+              {
+                "type": "regulatory_event",
+                "value": "PMDA Japanese approval list",
+                "event_date": "2025-09-19",
+                "publication_date": null
+              }
+            ]
+          },
+          "snapshot_id": "79e9b389e241468da3eef9d3535b2179",
+          "observed_at": "2026-11-26T14:45:00.340836+00:00",
+          "origin": "search"
+        }
+      ]
+    }
+  ],
+  "assessment": {
+    "action": "watch",
+    "ratings": {},
+    "gates": {}
+  },
+  "score": {
+    "score": null,
+    "score_interval": [
+      0,
+      100
+    ],
+    "completeness": 0,
+    "confidence": "low",
+    "confidence_note": "Полнота экспертной оценки; не вероятность успеха препарата",
+    "gates": {
+      "cohort": "unknown",
+      "clinical": "unknown",
+      "rights": "unknown",
+      "technology": "unknown",
+      "russian_access": "unknown"
+    },
+    "effective_action": "watch",
+    "action_label": "Наблюдать",
+    "issues": [
+      "Не оценены критерии: clinical, competition, russian_practice, feasibility, economics",
+      "Не пройдены гейты: cohort, clinical, rights, technology, russian_access"
+    ],
+    "methodology_version": "prototype-1"
+  },
+  "events": [
+    {
+      "type": "regulatory_event",
+      "event_date": "2026-07-31",
+      "publication_date": null,
+      "value": "AP",
+      "submission_type": "SUPPL",
+      "submission_number": "37",
+      "documents": [
+        {
+          "id": "86783",
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/215833Orig1s037ltr.pdf",
+          "date": "20260804",
+          "type": "Letter"
+        },
+        {
+          "id": "86801",
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s037lbl.pdf",
+          "date": "20260804",
+          "type": "Label"
+        }
+      ],
+      "id": "1b95550cb6f8f32b064feced6e270f92ffb51ac126bb9be467b9fe4886f7dadc",
+      "entity_id": "regulatory:NDA215833",
+      "title": "NDA215833",
+      "date_basis": "event_date",
+      "molecules": [
+        "pluvicto"
+      ],
+      "sources": [
+        "drugs-fda",
+        "openfda"
+      ],
+      "evidence_ids": [
+        "269197ddcc21bd408fdd2cd011a28aa11fde45a2384e868972422f9223ca1d6e",
+        "d22a158694c0fb735d03fd215b96f6a41ba8790df4b0a52e4a10a94b7e4c9f57"
+      ],
+      "observations": [
+        {
+          "snapshot_id": "archive-2026-11-26",
+          "observed_at": "2026-11-26T13:51:33.013993+00:00",
+          "origin": "snapshot",
+          "source_url": "https://api.fda.gov/drug/drugsfda.json"
+        },
+        {
+          "snapshot_id": "5ca9339dc0904efdbb098f0cde84a210",
+          "observed_at": "2026-11-26T13:55:48.864536+00:00",
+          "origin": "replay",
+          "source_url": "https://api.fda.gov/drug/drugsfda.json"
+        },
+        {
+          "snapshot_id": "11edda4219794da3ac9feca9f5e1d2da",
+          "observed_at": "2026-11-26T14:41:29.441945+00:00",
+          "origin": "search",
+          "source_url": "https://www.fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files"
+        },
+        {
+          "snapshot_id": "b386de50d8fd41b1af3af66396fa1e0b",
+          "observed_at": "2026-11-26T14:49:58.765040+00:00",
+          "origin": "search",
+          "source_url": "https://api.fda.gov/drug/drugsfda.json"
+        }
+      ],
+      "effect_on_priority": "Требуется экспертная оценка"
+    },
+    {
+      "type": "regulatory_event",
+      "event_date": "2026-04-07",
+      "publication_date": null,
+      "value": "AP",
+      "submission_type": "SUPPL",
+      "submission_number": "35",
+      "documents": [
+        {
+          "id": "85656",
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/215833Orig1s035ltr.pdf",
+          "date": "20260409",
+          "type": "Letter"
+        },
+        {
+          "id": "85667",
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s035lbl.pdf",
+          "date": "20260410",
+          "type": "Label"
+        }
+      ],
+      "id": "822d8d3bdc7088bcb47776a3dd3d615806c33163b46442c88d69e43149735032",
+      "entity_id": "regulatory:NDA215833",
+      "title": "NDA215833",
+      "date_basis": "event_date",
+      "molecules": [
+        "pluvicto"
+      ],
+      "sources": [
+        "drugs-fda",
+        "openfda"
+      ],
+      "evidence_ids": [
+        "269197ddcc21bd408fdd2cd011a28aa11fde45a2384e868972422f9223ca1d6e",
+        "d22a158694c0fb735d03fd215b96f6a41ba8790df4b0a52e4a10a94b7e4c9f57"
+      ],
+      "observations": [
+        {
+          "snapshot_id": "archive-2026-11-26",
+          "observed_at": "2026-11-26T13:51:33.013993+00:00",
+          "origin": "snapshot",
+          "source_url": "https://api.fda.gov/drug/drugsfda.json"
+        },
+        {
+          "snapshot_id": "5ca9339dc0904efdbb098f0cde84a210",
+          "observed_at": "2026-11-26T13:55:48.864536+00:00",
+          "origin": "replay",
+          "source_url": "https://api.fda.gov/drug/drugsfda.json"
+        },
+        {
+          "snapshot_id": "11edda4219794da3ac9feca9f5e1d2da",
+          "observed_at": "2026-11-26T14:41:29.441945+00:00",
+          "origin": "search",
+          "source_url": "https://www.fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files"
+        },
+        {
+          "snapshot_id": "b386de50d8fd41b1af3af66396fa1e0b",
+          "observed_at": "2026-11-26T14:49:58.765040+00:00",
+          "origin": "search",
+          "source_url": "https://api.fda.gov/drug/drugsfda.json"
+        }
+      ],
+      "effect_on_priority": "Требуется экспертная оценка"
+    },
+    {
+      "type": "regulatory_event",
+      "value": "PMDA Japanese approval list",
+      "event_date": "2025-09-19",
+      "publication_date": null,
+      "id": "c8489618d7bd2ca106aee7e2b921b97dc95b295c3d68e96448e6678d182058b5",
+      "entity_id": "regulatory:pmda-jp:プルヴィクト静注|ルテチウムビピボチドテトラキセタン（177Lu）",
+      "title": "プルヴィクト静注",
+      "date_basis": "event_date",
+      "molecules": [
+        "pluvicto"
+      ],
+      "sources": [
+        "pmda"
+      ],
+      "evidence_ids": [
+        "41a26cf097c5fc9b7b8fffdb19f4dc84cc75cc666317bd436cea3e6565827c78"
+      ],
+      "observations": [
+        {
+          "snapshot_id": "79e9b389e241468da3eef9d3535b2179",
+          "observed_at": "2026-11-26T14:45:00.340836+00:00",
+          "origin": "search",
+          "source_url": "https://www.pmda.go.jp/files/000277966.xlsx"
+        }
+      ],
+      "effect_on_priority": "Требуется экспертная оценка"
+    },
+    {
+      "type": "regulatory_event",
+      "event_date": "2025-03-28",
+      "publication_date": null,
+      "value": "AP",
+      "submission_type": "SUPPL",
+      "submission_number": "24",
+      "documents": [
+        {
+          "id": "81781",
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s021,024lbl.pdf",
+          "date": "20260302",
+          "type": "Label"
+        },
+        {
+          "id": "81896",
+          "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215833Orig1s021, s024ltr.pdf",
+          "date": "20250409",
+          "type": "Letter"
+        }
+      ],
+      "id": "4fd9359e1d2a0a45630aa102eee251b7860470a41f3edd511d0c345ec7b6369d",
+      "entity_id": "regulatory:NDA215833",
+      "title": "NDA215833",
+      "date_basis": "event_date",
+      "molecules": [
+        "pluvicto"
+      ],
+      "sources": [
+        "drugs-fda",
+        "fda-oncology",
+        "openfda"
+      ],
+      "evidence_ids": [
+        "269197ddcc21bd408fdd2cd011a28aa11fde45a2384e868972422f9223ca1d6e",
+        "5d5a9f4b9339d4711975ae45005f9f3d01520d41d8218b2d28e2f7ee37cf982a",
+        "d22a158694c0fb735d03fd215b96f6a41ba8790df4b0a52e4a10a94b7e4c9f57"
+      ],
+      "observations": [
+        {
+          "snapshot_id": "archive-2026-11-26",
+          "observed_at": "2026-11-26T13:51:33.013993+00:00",
+          "origin": "snapshot",
+          "source_url": "https://api.fda.gov/drug/drugsfda.json"
+        },
+        {
+          "snapshot_id": "archive-2026-11-26",
+          "observed_at": "2026-11-26T13:51:33.013993+00:00",
+          "origin": "snapshot",
+          "source_url": "https://api.fda.gov/drug/drugsfda.json"
+        },
+        {
+          "snapshot_id": "archive-2026-11-26",
+          "observed_at": "2026-11-26T13:51:33.013993+00:00",
+          "origin": "snapshot",
+          "source_url": "https://www.fda.gov/drugs/cancer-approvals/fda-expands-pluvictos-metastatic-castration-resistant-prostate-cancer-indication"
+        },
+        {
+          "snapshot_id": "5ca9339dc0904efdbb098f0cde84a210",
+          "observed_at": "2026-11-26T13:55:48.864536+00:00",
+          "origin": "replay",
+          "source_url": "https://api.fda.gov/drug/drugsfda.json"
+        },
+        {
+          "snapshot_id": "5ca9339dc0904efdbb098f0cde84a210",
+          "observed_at": "2026-11-26T13:55:48.864536+00:00",
+          "origin": "replay",
+          "source_url": "https://api.fda.gov/drug/drugsfda.json"
+        },
+        {
+          "snapshot_id": "11edda4219794da3ac9feca9f5e1d2da",
+          "observed_at": "2026-11-26T14:41:29.441945+00:00",
+          "origin": "search",
+          "source_url": "https://www.fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files"
+        },
+        {
+          "snapshot_id": "11edda4219794da3ac9feca9f5e1d2da",
+          "observed_at": "2026-11-26T14:41:29.441945+00:00",
+          "origin": "search",
+          "source_url": "https://www.fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files"
+        },
+        {
+          "snapshot_id": "b386de50d8fd41b1af3af66396fa1e0b",
+          "observed_at": "2026-11-26T14:49:58.765040+00:00",
+          "origin": "search",
+          "source_url": "https://api.fda.gov/drug/drugsfda.json"
+        },
+        {
+          "snapshot_id": "b386de50d8fd41b1af3af66396fa1e0b",
+          "observed_at": "2026-11-26T14:49:58.765040+00:00",
+          "origin": "search",
+          "source_url": "https://api.fda.gov/drug/drugsfda.json"
+        }
+      ],
+      "effect_on_priority": "Требуется экспертная оценка",
+      "description": "расширение показания"
+    },
+    {
+      "type": "regulatory_event",
+      "event_date": "2022-03-23",
+      "publication_date": null,
+      "value": "AP",
+      "submission_type": "ORIG",
+      "submission_number": "1",
+      "documents": [
+        {
+          "id": "70591",
+          "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2022/215833s000lbl.pdf",
+          "date": "20220323",
+          "type": "Label"
+        },
+        {
+          "id": "70596",
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2022/215833Orig1s000ltr.pdf",
+          "date": "20220324",
+          "type": "Letter"
+        },
+        {
+          "id": "70788",
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2022/215833Orig1s000TOC.html",
+          "date": "20220419",
+          "type": "Review"
+        }
+      ],
+      "id": "1739005a927b33408ca0d69d922816bed01cd30fc9305b9daf075122a46c899a",
+      "entity_id": "regulatory:NDA215833",
+      "title": "NDA215833",
+      "date_basis": "event_date",
+      "molecules": [
+        "pluvicto"
+      ],
+      "sources": [
+        "drugs-fda",
+        "openfda"
+      ],
+      "evidence_ids": [
+        "269197ddcc21bd408fdd2cd011a28aa11fde45a2384e868972422f9223ca1d6e",
+        "d22a158694c0fb735d03fd215b96f6a41ba8790df4b0a52e4a10a94b7e4c9f57"
+      ],
+      "observations": [
+        {
+          "snapshot_id": "archive-2026-11-26",
+          "observed_at": "2026-11-26T13:51:33.013993+00:00",
+          "origin": "snapshot",
+          "source_url": "https://api.fda.gov/drug/drugsfda.json"
+        },
+        {
+          "snapshot_id": "5ca9339dc0904efdbb098f0cde84a210",
+          "observed_at": "2026-11-26T13:55:48.864536+00:00",
+          "origin": "replay",
+          "source_url": "https://api.fda.gov/drug/drugsfda.json"
+        },
+        {
+          "snapshot_id": "11edda4219794da3ac9feca9f5e1d2da",
+          "observed_at": "2026-11-26T14:41:29.441945+00:00",
+          "origin": "search",
+          "source_url": "https://www.fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files"
+        },
+        {
+          "snapshot_id": "b386de50d8fd41b1af3af66396fa1e0b",
+          "observed_at": "2026-11-26T14:49:58.765040+00:00",
+          "origin": "search",
+          "source_url": "https://api.fda.gov/drug/drugsfda.json"
+        }
+      ],
+      "effect_on_priority": "Требуется экспертная оценка"
+    }
+  ],
+  "market": {
+    "base": {
+      "inputs": {
+        "annual_patients": 1000,
+        "access": 0.6,
+        "share": 0.2,
+        "duration_months": 6,
+        "packs_per_month": 1,
+        "net_price": 40000,
+        "launch_year": 2027,
+        "launch_month": 1,
+        "model_year": 2027,
+        "distribution": "january",
+        "continuing_patients": 0,
+        "continuing_months_remaining": 6,
+        "price_basis": "Учебная чистая выручка за упаковку",
+        "input_status": "assumption",
+        "cohort_id": "teaching-cohort",
+        "currency": "RUB"
+      },
+      "monthly": [
+        {
+          "month": 1,
+          "new_patients": 120.0,
+          "continuing_from_previous_year": 0,
+          "active_patients": 120.0,
+          "packs": 120.0,
+          "revenue": 4800000.0
+        },
+        {
+          "month": 2,
+          "new_patients": 0,
+          "continuing_from_previous_year": 0,
+          "active_patients": 120.0,
+          "packs": 120.0,
+          "revenue": 4800000.0
+        },
+        {
+          "month": 3,
+          "new_patients": 0,
+          "continuing_from_previous_year": 0,
+          "active_patients": 120.0,
+          "packs": 120.0,
+          "revenue": 4800000.0
+        },
+        {
+          "month": 4,
+          "new_patients": 0,
+          "continuing_from_previous_year": 0,
+          "active_patients": 120.0,
+          "packs": 120.0,
+          "revenue": 4800000.0
+        },
+        {
+          "month": 5,
+          "new_patients": 0,
+          "continuing_from_previous_year": 0,
+          "active_patients": 120.0,
+          "packs": 120.0,
+          "revenue": 4800000.0
+        },
+        {
+          "month": 6,
+          "new_patients": 0,
+          "continuing_from_previous_year": 0,
+          "active_patients": 120.0,
+          "packs": 120.0,
+          "revenue": 4800000.0
+        },
+        {
+          "month": 7,
+          "new_patients": 0,
+          "continuing_from_previous_year": 0,
+          "active_patients": 0,
+          "packs": 0,
+          "revenue": 0
+        },
+        {
+          "month": 8,
+          "new_patients": 0,
+          "continuing_from_previous_year": 0,
+          "active_patients": 0,
+          "packs": 0,
+          "revenue": 0
+        },
+        {
+          "month": 9,
+          "new_patients": 0,
+          "continuing_from_previous_year": 0,
+          "active_patients": 0,
+          "packs": 0,
+          "revenue": 0
+        },
+        {
+          "month": 10,
+          "new_patients": 0,
+          "continuing_from_previous_year": 0,
+          "active_patients": 0,
+          "packs": 0,
+          "revenue": 0
+        },
+        {
+          "month": 11,
+          "new_patients": 0,
+          "continuing_from_previous_year": 0,
+          "active_patients": 0,
+          "packs": 0,
+          "revenue": 0
+        },
+        {
+          "month": 12,
+          "new_patients": 0,
+          "continuing_from_previous_year": 0,
+          "active_patients": 0,
+          "packs": 0,
+          "revenue": 0
+        }
+      ],
+      "totals": {
+        "new_patients": 120.0,
+        "unique_treated_patients": 120.0,
+        "packs": 720.0,
+        "revenue": 28800000.0
+      },
+      "formula": "new = annual_patients × access × share × monthly_distribution; active = uncompleted new courses + continuing; packs = active × packs_per_month; revenue = packs × net_price",
+      "assumptions": [
+        "Одна непересекающаяся когорта; результаты разных когорт не складываются автоматически",
+        "Продолжающие лечение уже получают препарат и не умножаются на доступ и долю повторно",
+        "Дробные пациенты — математическое ожидание; округление упаковок по пациентам не моделируется",
+        "Нет отмен лечения, смерти, роста популяции, затрат, дисконтирования и налоговой модели",
+        "Цена — чистая выручка компании за упаковку; это не стоимость тендера и не прибыль",
+        "Невостребованные до запуска назначения не переносятся автоматически на последующие месяцы"
+      ]
+    },
+    "scenarios": [
+      {
+        "id": "low",
+        "label": "Низкий",
+        "inputs": {
+          "annual_patients": 1000,
+          "access": 0.6,
+          "share": 0.15000000000000002,
+          "duration_months": 6,
+          "packs_per_month": 1,
+          "net_price": 32000.0,
+          "launch_year": 2028,
+          "launch_month": 1,
+          "model_year": 2027,
+          "distribution": "january",
+          "continuing_patients": 0,
+          "continuing_months_remaining": 6,
+          "price_basis": "Учебная чистая выручка за упаковку",
+          "input_status": "assumption",
+          "cohort_id": "teaching-cohort",
+          "currency": "RUB"
+        },
+        "monthly": [
+          {
+            "month": 1,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 0,
+            "packs": 0,
+            "revenue": 0.0
+          },
+          {
+            "month": 2,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 0,
+            "packs": 0,
+            "revenue": 0.0
+          },
+          {
+            "month": 3,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 0,
+            "packs": 0,
+            "revenue": 0.0
+          },
+          {
+            "month": 4,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 0,
+            "packs": 0,
+            "revenue": 0.0
+          },
+          {
+            "month": 5,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 0,
+            "packs": 0,
+            "revenue": 0.0
+          },
+          {
+            "month": 6,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 0,
+            "packs": 0,
+            "revenue": 0.0
+          },
+          {
+            "month": 7,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 0,
+            "packs": 0,
+            "revenue": 0.0
+          },
+          {
+            "month": 8,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 0,
+            "packs": 0,
+            "revenue": 0.0
+          },
+          {
+            "month": 9,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 0,
+            "packs": 0,
+            "revenue": 0.0
+          },
+          {
+            "month": 10,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 0,
+            "packs": 0,
+            "revenue": 0.0
+          },
+          {
+            "month": 11,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 0,
+            "packs": 0,
+            "revenue": 0.0
+          },
+          {
+            "month": 12,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 0,
+            "packs": 0,
+            "revenue": 0.0
+          }
+        ],
+        "totals": {
+          "new_patients": 0,
+          "unique_treated_patients": 0,
+          "packs": 0,
+          "revenue": 0.0
+        },
+        "formula": "new = annual_patients × access × share × monthly_distribution; active = uncompleted new courses + continuing; packs = active × packs_per_month; revenue = packs × net_price",
+        "assumptions": [
+          "Одна непересекающаяся когорта; результаты разных когорт не складываются автоматически",
+          "Продолжающие лечение уже получают препарат и не умножаются на доступ и долю повторно",
+          "Дробные пациенты — математическое ожидание; округление упаковок по пациентам не моделируется",
+          "Нет отмен лечения, смерти, роста популяции, затрат, дисконтирования и налоговой модели",
+          "Цена — чистая выручка компании за упаковку; это не стоимость тендера и не прибыль",
+          "Невостребованные до запуска назначения не переносятся автоматически на последующие месяцы"
+        ]
+      },
+      {
+        "id": "base",
+        "label": "Базовый",
+        "inputs": {
+          "annual_patients": 1000,
+          "access": 0.6,
+          "share": 0.2,
+          "duration_months": 6,
+          "packs_per_month": 1,
+          "net_price": 40000,
+          "launch_year": 2027,
+          "launch_month": 1,
+          "model_year": 2027,
+          "distribution": "january",
+          "continuing_patients": 0,
+          "continuing_months_remaining": 6,
+          "price_basis": "Учебная чистая выручка за упаковку",
+          "input_status": "assumption",
+          "cohort_id": "teaching-cohort",
+          "currency": "RUB"
+        },
+        "monthly": [
+          {
+            "month": 1,
+            "new_patients": 120.0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 120.0,
+            "packs": 120.0,
+            "revenue": 4800000.0
+          },
+          {
+            "month": 2,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 120.0,
+            "packs": 120.0,
+            "revenue": 4800000.0
+          },
+          {
+            "month": 3,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 120.0,
+            "packs": 120.0,
+            "revenue": 4800000.0
+          },
+          {
+            "month": 4,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 120.0,
+            "packs": 120.0,
+            "revenue": 4800000.0
+          },
+          {
+            "month": 5,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 120.0,
+            "packs": 120.0,
+            "revenue": 4800000.0
+          },
+          {
+            "month": 6,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 120.0,
+            "packs": 120.0,
+            "revenue": 4800000.0
+          },
+          {
+            "month": 7,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 0,
+            "packs": 0,
+            "revenue": 0
+          },
+          {
+            "month": 8,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 0,
+            "packs": 0,
+            "revenue": 0
+          },
+          {
+            "month": 9,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 0,
+            "packs": 0,
+            "revenue": 0
+          },
+          {
+            "month": 10,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 0,
+            "packs": 0,
+            "revenue": 0
+          },
+          {
+            "month": 11,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 0,
+            "packs": 0,
+            "revenue": 0
+          },
+          {
+            "month": 12,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 0,
+            "packs": 0,
+            "revenue": 0
+          }
+        ],
+        "totals": {
+          "new_patients": 120.0,
+          "unique_treated_patients": 120.0,
+          "packs": 720.0,
+          "revenue": 28800000.0
+        },
+        "formula": "new = annual_patients × access × share × monthly_distribution; active = uncompleted new courses + continuing; packs = active × packs_per_month; revenue = packs × net_price",
+        "assumptions": [
+          "Одна непересекающаяся когорта; результаты разных когорт не складываются автоматически",
+          "Продолжающие лечение уже получают препарат и не умножаются на доступ и долю повторно",
+          "Дробные пациенты — математическое ожидание; округление упаковок по пациентам не моделируется",
+          "Нет отмен лечения, смерти, роста популяции, затрат, дисконтирования и налоговой модели",
+          "Цена — чистая выручка компании за упаковку; это не стоимость тендера и не прибыль",
+          "Невостребованные до запуска назначения не переносятся автоматически на последующие месяцы"
+        ]
+      },
+      {
+        "id": "high",
+        "label": "Высокий",
+        "inputs": {
+          "annual_patients": 1000,
+          "access": 0.6,
+          "share": 0.25,
+          "duration_months": 6,
+          "packs_per_month": 1,
+          "net_price": 48000.0,
+          "launch_year": 2027,
+          "launch_month": 1,
+          "model_year": 2027,
+          "distribution": "january",
+          "continuing_patients": 0,
+          "continuing_months_remaining": 6,
+          "price_basis": "Учебная чистая выручка за упаковку",
+          "input_status": "assumption",
+          "cohort_id": "teaching-cohort",
+          "currency": "RUB"
+        },
+        "monthly": [
+          {
+            "month": 1,
+            "new_patients": 150.0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 150.0,
+            "packs": 150.0,
+            "revenue": 7200000.0
+          },
+          {
+            "month": 2,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 150.0,
+            "packs": 150.0,
+            "revenue": 7200000.0
+          },
+          {
+            "month": 3,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 150.0,
+            "packs": 150.0,
+            "revenue": 7200000.0
+          },
+          {
+            "month": 4,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 150.0,
+            "packs": 150.0,
+            "revenue": 7200000.0
+          },
+          {
+            "month": 5,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 150.0,
+            "packs": 150.0,
+            "revenue": 7200000.0
+          },
+          {
+            "month": 6,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 150.0,
+            "packs": 150.0,
+            "revenue": 7200000.0
+          },
+          {
+            "month": 7,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 0,
+            "packs": 0,
+            "revenue": 0.0
+          },
+          {
+            "month": 8,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 0,
+            "packs": 0,
+            "revenue": 0.0
+          },
+          {
+            "month": 9,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 0,
+            "packs": 0,
+            "revenue": 0.0
+          },
+          {
+            "month": 10,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 0,
+            "packs": 0,
+            "revenue": 0.0
+          },
+          {
+            "month": 11,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 0,
+            "packs": 0,
+            "revenue": 0.0
+          },
+          {
+            "month": 12,
+            "new_patients": 0,
+            "continuing_from_previous_year": 0,
+            "active_patients": 0,
+            "packs": 0,
+            "revenue": 0.0
+          }
+        ],
+        "totals": {
+          "new_patients": 150.0,
+          "unique_treated_patients": 150.0,
+          "packs": 900.0,
+          "revenue": 43200000.0
+        },
+        "formula": "new = annual_patients × access × share × monthly_distribution; active = uncompleted new courses + continuing; packs = active × packs_per_month; revenue = packs × net_price",
+        "assumptions": [
+          "Одна непересекающаяся когорта; результаты разных когорт не складываются автоматически",
+          "Продолжающие лечение уже получают препарат и не умножаются на доступ и долю повторно",
+          "Дробные пациенты — математическое ожидание; округление упаковок по пациентам не моделируется",
+          "Нет отмен лечения, смерти, роста популяции, затрат, дисконтирования и налоговой модели",
+          "Цена — чистая выручка компании за упаковку; это не стоимость тендера и не прибыль",
+          "Невостребованные до запуска назначения не переносятся автоматически на последующие месяцы"
+        ]
+      }
+    ],
+    "note": "Все сценарии — изменяемые допущения. Низкий: цена −20%, доля −25%, запуск на год позже; высокий: цена +20%, доля +25%."
+  },
+  "negative_signals": []
+}

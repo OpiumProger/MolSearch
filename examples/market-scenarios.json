@@ -1,0 +1,543 @@
+{
+  "base": {
+    "inputs": {
+      "annual_patients": 1000,
+      "access": 0.6,
+      "share": 0.2,
+      "duration_months": 6,
+      "packs_per_month": 1,
+      "net_price": 40000,
+      "launch_year": 2027,
+      "launch_month": 1,
+      "model_year": 2027,
+      "distribution": "january",
+      "continuing_patients": 0,
+      "continuing_months_remaining": 6,
+      "price_basis": "Учебная чистая выручка за упаковку",
+      "input_status": "assumption",
+      "cohort_id": "teaching-cohort",
+      "currency": "RUB"
+    },
+    "monthly": [
+      {
+        "month": 1,
+        "new_patients": 120.0,
+        "continuing_from_previous_year": 0,
+        "active_patients": 120.0,
+        "packs": 120.0,
+        "revenue": 4800000.0
+      },
+      {
+        "month": 2,
+        "new_patients": 0,
+        "continuing_from_previous_year": 0,
+        "active_patients": 120.0,
+        "packs": 120.0,
+        "revenue": 4800000.0
+      },
+      {
+        "month": 3,
+        "new_patients": 0,
+        "continuing_from_previous_year": 0,
+        "active_patients": 120.0,
+        "packs": 120.0,
+        "revenue": 4800000.0
+      },
+      {
+        "month": 4,
+        "new_patients": 0,
+        "continuing_from_previous_year": 0,
+        "active_patients": 120.0,
+        "packs": 120.0,
+        "revenue": 4800000.0
+      },
+      {
+        "month": 5,
+        "new_patients": 0,
+        "continuing_from_previous_year": 0,
+        "active_patients": 120.0,
+        "packs": 120.0,
+        "revenue": 4800000.0
+      },
+      {
+        "month": 6,
+        "new_patients": 0,
+        "continuing_from_previous_year": 0,
+        "active_patients": 120.0,
+        "packs": 120.0,
+        "revenue": 4800000.0
+      },
+      {
+        "month": 7,
+        "new_patients": 0,
+        "continuing_from_previous_year": 0,
+        "active_patients": 0,
+        "packs": 0,
+        "revenue": 0
+      },
+      {
+        "month": 8,
+        "new_patients": 0,
+        "continuing_from_previous_year": 0,
+        "active_patients": 0,
+        "packs": 0,
+        "revenue": 0
+      },
+      {
+        "month": 9,
+        "new_patients": 0,
+        "continuing_from_previous_year": 0,
+        "active_patients": 0,
+        "packs": 0,
+        "revenue": 0
+      },
+      {
+        "month": 10,
+        "new_patients": 0,
+        "continuing_from_previous_year": 0,
+        "active_patients": 0,
+        "packs": 0,
+        "revenue": 0
+      },
+      {
+        "month": 11,
+        "new_patients": 0,
+        "continuing_from_previous_year": 0,
+        "active_patients": 0,
+        "packs": 0,
+        "revenue": 0
+      },
+      {
+        "month": 12,
+        "new_patients": 0,
+        "continuing_from_previous_year": 0,
+        "active_patients": 0,
+        "packs": 0,
+        "revenue": 0
+      }
+    ],
+    "totals": {
+      "new_patients": 120.0,
+      "unique_treated_patients": 120.0,
+      "packs": 720.0,
+      "revenue": 28800000.0
+    },
+    "formula": "new = annual_patients × access × share × monthly_distribution; active = uncompleted new courses + continuing; packs = active × packs_per_month; revenue = packs × net_price",
+    "assumptions": [
+      "Одна непересекающаяся когорта; результаты разных когорт не складываются автоматически",
+      "Продолжающие лечение уже получают препарат и не умножаются на доступ и долю повторно",
+      "Дробные пациенты — математическое ожидание; округление упаковок по пациентам не моделируется",
+      "Нет отмен лечения, смерти, роста популяции, затрат, дисконтирования и налоговой модели",
+      "Цена — чистая выручка компании за упаковку; это не стоимость тендера и не прибыль",
+      "Невостребованные до запуска назначения не переносятся автоматически на последующие месяцы"
+    ]
+  },
+  "scenarios": [
+    {
+      "id": "low",
+      "label": "Низкий",
+      "inputs": {
+        "annual_patients": 1000,
+        "access": 0.6,
+        "share": 0.15000000000000002,
+        "duration_months": 6,
+        "packs_per_month": 1,
+        "net_price": 32000.0,
+        "launch_year": 2028,
+        "launch_month": 1,
+        "model_year": 2027,
+        "distribution": "january",
+        "continuing_patients": 0,
+        "continuing_months_remaining": 6,
+        "price_basis": "Учебная чистая выручка за упаковку",
+        "input_status": "assumption",
+        "cohort_id": "teaching-cohort",
+        "currency": "RUB"
+      },
+      "monthly": [
+        {
+          "month": 1,
+          "new_patients": 0,
+          "continuing_from_previous_year": 0,
+          "active_patients": 0,
+          "packs": 0,
+          "revenue": 0.0
+        },
+        {
+          "month": 2,
+          "new_patients": 0,
+          "continuing_from_previous_year": 0,
+          "active_patients": 0,
+          "packs": 0,
+          "revenue": 0.0
+        },
+        {
+          "month": 3,
+          "new_patients": 0,
+          "continuing_from_previous_year": 0,
+          "active_patients": 0,
+          "packs": 0,
+          "revenue": 0.0
+        },
+        {
+          "month": 4,
+          "new_patients": 0,
+          "continuing_from_previous_year": 0,
+          "active_patients": 0,
+          "packs": 0,
+          "revenue": 0.0
+        },
+        {
+          "month": 5,
+          "new_patients": 0,
+          "continuing_from_previous_year": 0,
+          "active_patients": 0,
+          "packs": 0,
+          "revenue": 0.0
+        },
+        {
+          "month": 6,
+          "new_patients": 0,
+          "continuing_from_previous_year": 0,
+          "active_patients": 0,
+          "packs": 0,
+          "revenue": 0.0
+        },
+        {
+          "month": 7,
+          "new_patients": 0,
+          "continuing_from_previous_year": 0,
+          "active_patients": 0,
+          "packs": 0,
+          "revenue": 0.0
+        },
+        {
+          "month": 8,
+          "new_patients": 0,
+          "continuing_from_previous_year": 0,
+          "active_patients": 0,
+          "packs": 0,
+          "revenue": 0.0
+        },
+        {
+          "month": 9,
+          "new_patients": 0,
+          "continuing_from_previous_year": 0,
+          "active_patients": 0,
+          "packs": 0,
+          "revenue": 0.0
+        },
+        {
+          "month": 10,
+          "new_patients": 0,
+          "continuing_from_previous_year": 0,
+          "active_patients": 0,
+          "packs": 0,
+          "revenue": 0.0
+        },
+        {
+          "month": 11,
+          "new_patients": 0,
+          "continuing_from_previous_year": 0,
+          "active_patients": 0,
+          "packs": 0,
+          "revenue": 0.0
+        },
+        {
+          "month": 12,
+          "new_patients": 0,
+          "continuing_from_previous_year": 0,
+          "active_patients": 0,
+          "packs": 0,
+          "revenue": 0.0
+        }
+      ],
+      "totals": {
+        "new_patients": 0,
+        "unique_treated_patients": 0,
+        "packs": 0,
+        "revenue": 0.0
+      },
+      "formula": "new = annual_patients × access × share × monthly_distribution; active = uncompleted new courses + continuing; packs = active × packs_per_month; revenue = packs × net_price",
+      "assumptions": [
+        "Одна непересекающаяся когорта; результаты разных когорт не складываются автоматически",
+        "Продолжающие лечение уже получают препарат и не умножаются на доступ и долю повторно",
+        "Дробные пациенты — математическое ожидание; округление упаковок по пациентам не моделируется",
+        "Нет отмен лечения, смерти, роста популяции, затрат, дисконтирования и налоговой модели",
+        "Цена — чистая выручка компании за упаковку; это не стоимость тендера и не прибыль",
+        "Невостребованные до запуска назначения не переносятся автоматически на последующие месяцы"
+      ]
+    },
+    {
+      "id": "base",
+      "label": "Базовый",
+      "inputs": {
+        "annual_patients": 1000,
+        "access": 0.6,
+        "share": 0.2,
+        "duration_months": 6,
+        "packs_per_month": 1,
+        "net_price": 40000,
+        "launch_year": 2027,
+        "launch_month": 1,
+        "model_year": 2027,
+        "distribution": "january",
+        "continuing_patients": 0,
+        "continuing_months_remaining": 6,
+        "price_basis": "Учебная чистая выручка за упаковку",
+        "input_status": "assumption",
+        "cohort_id": "teaching-cohort",
+        "currency": "RUB"
+      },
+      "monthly": [
+        {
+          "month": 1,
+          "new_patients": 120.0,
+          "continuing_from_previous_year": 0,
+          "active_patients": 120.0,
+          "packs": 120.0,
+          "revenue": 4800000.0
+        },
+        {
+          "month": 2,
+          "new_patients": 0,
+          "continuing_from_previous_year": 0,
+          "active_patients": 120.0,
+          "packs": 120.0,
+          "revenue": 4800000.0
+        },
+        {
+          "month": 3,
+          "new_patients": 0,
+          "continuing_from_previous_year": 0,
+          "active_patients": 120.0,
+          "packs": 120.0,
+          "revenue": 4800000.0
+        },
+        {
+          "month": 4,
+          "new_patients": 0,
+          "continuing_from_previous_year": 0,
+          "active_patients": 120.0,
+          "packs": 120.0,
+          "revenue": 4800000.0
+        },
+        {
+          "month": 5,
+          "new_patients": 0,
+          "continuing_from_previous_year": 0,
+          "active_patients": 120.0,
+          "packs": 120.0,
+          "revenue": 4800000.0
+        },
+        {
+          "month": 6,
+          "new_patients": 0,
+          "continuing_from_previous_year": 0,
+          "active_patients": 120.0,
+          "packs": 120.0,
+          "revenue": 4800000.0
+        },
+        {
+          "month": 7,
+          "new_patients": 0,
+          "continuing_from_previous_year": 0,
+          "active_patients": 0,
+          "packs": 0,
+          "revenue": 0
+        },
+        {
+          "month": 8,
+          "new_patients": 0,
+          "continuing_from_previous_year": 0,
+          "active_patients": 0,
+          "packs": 0,
+          "revenue": 0
+        },
+        {
+          "month": 9,
+          "new_patients": 0,
+          "continuing_from_previous_year": 0,
+          "active_patients": 0,
+          "packs": 0,
+          "revenue": 0
+        },
+        {
+          "month": 10,
+          "new_patients": 0,
+          "continuing_from_previous_year": 0,
+          "active_patients": 0,
+          "packs": 0,
+          "revenue": 0
+        },
+        {
+          "month": 11,
+          "new_patients": 0,
+          "continuing_from_previous_year": 0,
+          "active_patients": 0,
+          "packs": 0,
+          "revenue": 0
+        },
+        {
+          "month": 12,
+          "new_patients": 0,
+          "continuing_from_previous_year": 0,
+          "active_patients": 0,
+          "packs": 0,
+          "revenue": 0
+        }
+      ],
+      "totals": {
+        "new_patients": 120.0,
+        "unique_treated_patients": 120.0,
+        "packs": 720.0,
+        "revenue": 28800000.0
+      },
+      "formula": "new = annual_patients × access × share × monthly_distribution; active = uncompleted new courses + continuing; packs = active × packs_per_month; revenue = packs × net_price",
+      "assumptions": [
+        "Одна непересекающаяся когорта; результаты разных когорт не складываются автоматически",
+        "Продолжающие лечение уже получают препарат и не умножаются на доступ и долю повторно",
+        "Дробные пациенты — математическое ожидание; округление упаковок по пациентам не моделируется",
+        "Нет отмен лечения, смерти, роста популяции, затрат, дисконтирования и налоговой модели",
+        "Цена — чистая выручка компании за упаковку; это не стоимость тендера и не прибыль",
+        "Невостребованные до запуска назначения не переносятся автоматически на последующие месяцы"
+      ]
+    },
+    {
+      "id": "high",
+      "label": "Высокий",
+      "inputs": {
+        "annual_patients": 1000,
+        "access": 0.6,
+        "share": 0.25,
+        "duration_months": 6,
+        "packs_per_month": 1,
+        "net_price": 48000.0,
+        "launch_year": 2027,
+        "launch_month": 1,
+        "model_year": 2027,
+        "distribution": "january",
+        "continuing_patients": 0,
+        "continuing_months_remaining": 6,
+        "price_basis": "Учебная чистая выручка за упаковку",
+        "input_status": "assumption",
+        "cohort_id": "teaching-cohort",
+        "currency": "RUB"
+      },
+      "monthly": [
+        {
+          "month": 1,
+          "new_patients": 150.0,
+          "continuing_from_previous_year": 0,
+          "active_patients": 150.0,
+          "packs": 150.0,
+          "revenue": 7200000.0
+        },
+        {
+          "month": 2,
+          "new_patients": 0,
+          "continuing_from_previous_year": 0,
+          "active_patients": 150.0,
+          "packs": 150.0,
+          "revenue": 7200000.0
+        },
+        {
+          "month": 3,
+          "new_patients": 0,
+          "continuing_from_previous_year": 0,
+          "active_patients": 150.0,
+          "packs": 150.0,
+          "revenue": 7200000.0
+        },
+        {
+          "month": 4,
+          "new_patients": 0,
+          "continuing_from_previous_year": 0,
+          "active_patients": 150.0,
+          "packs": 150.0,
+          "revenue": 7200000.0
+        },
+        {
+          "month": 5,
+          "new_patients": 0,
+          "continuing_from_previous_year": 0,
+          "active_patients": 150.0,
+          "packs": 150.0,
+          "revenue": 7200000.0
+        },
+        {
+          "month": 6,
+          "new_patients": 0,
+          "continuing_from_previous_year": 0,
+          "active_patients": 150.0,
+          "packs": 150.0,
+          "revenue": 7200000.0
+        },
+        {
+          "month": 7,
+          "new_patients": 0,
+          "continuing_from_previous_year": 0,
+          "active_patients": 0,
+          "packs": 0,
+          "revenue": 0.0
+        },
+        {
+          "month": 8,
+          "new_patients": 0,
+          "continuing_from_previous_year": 0,
+          "active_patients": 0,
+          "packs": 0,
+          "revenue": 0.0
+        },
+        {
+          "month": 9,
+          "new_patients": 0,
+          "continuing_from_previous_year": 0,
+          "active_patients": 0,
+          "packs": 0,
+          "revenue": 0.0
+        },
+        {
+          "month": 10,
+          "new_patients": 0,
+          "continuing_from_previous_year": 0,
+          "active_patients": 0,
+          "packs": 0,
+          "revenue": 0.0
+        },
+        {
+          "month": 11,
+          "new_patients": 0,
+          "continuing_from_previous_year": 0,
+          "active_patients": 0,
+          "packs": 0,
+          "revenue": 0.0
+        },
+        {
+          "month": 12,
+          "new_patients": 0,
+          "continuing_from_previous_year": 0,
+          "active_patients": 0,
+          "packs": 0,
+          "revenue": 0.0
+        }
+      ],
+      "totals": {
+        "new_patients": 150.0,
+        "unique_treated_patients": 150.0,
+        "packs": 900.0,
+        "revenue": 43200000.0
+      },
+      "formula": "new = annual_patients × access × share × monthly_distribution; active = uncompleted new courses + continuing; packs = active × packs_per_month; revenue = packs × net_price",
+      "assumptions": [
+        "Одна непересекающаяся когорта; результаты разных когорт не складываются автоматически",
+        "Продолжающие лечение уже получают препарат и не умножаются на доступ и долю повторно",
+        "Дробные пациенты — математическое ожидание; округление упаковок по пациентам не моделируется",
+        "Нет отмен лечения, смерти, роста популяции, затрат, дисконтирования и налоговой модели",
+        "Цена — чистая выручка компании за упаковку; это не стоимость тендера и не прибыль",
+        "Невостребованные до запуска назначения не переносятся автоматически на последующие месяцы"
+      ]
+    }
+  ],
+  "note": "Все сценарии — изменяемые допущения. Низкий: цена −20%, доля −25%, запуск на год позже; высокий: цена +20%, доля +25%."
+}

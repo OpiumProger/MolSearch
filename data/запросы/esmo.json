@@ -1,0 +1,9 @@
+{
+  "source": "ESMO",
+  "method": "lookup",
+  "entry_url": "https://www.esmo.org/guidelines/esmo-clinical-practice-guidelines-genitourinary-cancers",
+  "query": "Advanced and metastatic prostate cancer; DOI 10.1016/j.annonc.2026.01.015",
+  "steps": "В разделе genitourinary cancers выберите advanced/metastatic prostate cancer, запишите дату редакции. Для автоматической сверки метаданных подставьте DOI в запрос Europe PMC. Обновления living guideline сохраняйте отдельными версиями.",
+  "save_fields": "DOI, год, локализованный или распространённый процесс, версия документа",
+  "control_url": "https://pubmed.ncbi.nlm.nih.gov/41679466/"
+}

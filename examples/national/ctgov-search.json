@@ -1,0 +1,907 @@
+{
+  "run_id": "d3d98e6da35f4001a1eef6f65747258b",
+  "mode": "search",
+  "query": "pasritamig",
+  "started_at": "2026-11-26T14:49:58.323503+00:00",
+  "finished_at": "2026-11-26T14:49:58.730428+00:00",
+  "since": null,
+  "until": null,
+  "results": [
+    {
+      "source_id": "ctgov-search",
+      "status": "ok",
+      "query": "pasritamig",
+      "records": [
+        {
+          "id": "NCT07945821",
+          "title": "A Study of Tagmokitug in Combination With Other Treatments in Participants With Advanced or Metastatic Solid Tumors",
+          "url": "https://clinicaltrials.gov/study/NCT07945821",
+          "raw": {
+            "protocolSection": {
+              "identificationModule": {
+                "nctId": "NCT07945821",
+                "orgStudyIdInfo": {
+                  "id": "CHS-114-103"
+                },
+                "organization": {
+                  "fullName": "Coherus Oncology, Inc.",
+                  "class": "INDUSTRY"
+                },
+                "briefTitle": "A Study of Tagmokitug in Combination With Other Treatments in Participants With Advanced or Metastatic Solid Tumors",
+                "officialTitle": "A Phase 1/2, Multicenter, Open-Label, Multicohort Study Evaluating the Safety and Efficacy of Tagmokitug in Combination With Other Treatments in Participants With Advanced or Metastatic Solid Tumors",
+                "acronym": "TREGCHECK 103"
+              },
+              "statusModule": {
+                "statusVerifiedDate": "2026-11",
+                "overallStatus": "RECRUITING",
+                "expandedAccessInfo": {
+                  "hasExpandedAccess": false
+                },
+                "startDateStruct": {
+                  "date": "2026-11",
+                  "type": "ESTIMATED"
+                },
+                "primaryCompletionDateStruct": {
+                  "date": "2028-08",
+                  "type": "ESTIMATED"
+                },
+                "completionDateStruct": {
+                  "date": "2028-08",
+                  "type": "ESTIMATED"
+                },
+                "studyFirstSubmitDate": "2026-11-13",
+                "studyFirstSubmitQcDate": "2026-11-13",
+                "studyFirstPostDateStruct": {
+                  "date": "2026-11-18",
+                  "type": "ACTUAL"
+                },
+                "lastUpdateSubmitDate": "2026-11-19",
+                "lastUpdatePostDateStruct": {
+                  "date": "2026-11-23",
+                  "type": "ACTUAL"
+                }
+              },
+              "sponsorCollaboratorsModule": {
+                "responsibleParty": {
+                  "type": "SPONSOR"
+                },
+                "leadSponsor": {
+                  "name": "Coherus Oncology, Inc.",
+                  "class": "INDUSTRY"
+                }
+              },
+              "oversightModule": {
+                "oversightHasDmc": false,
+                "isFdaRegulatedDrug": true,
+                "isFdaRegulatedDevice": false
+              },
+              "descriptionModule": {
+                "briefSummary": "The primary purpose of this study is to evaluate the safety and tolerability of tagmokitug in combination with other therapies."
+              },
+              "conditionsModule": {
+                "conditions": [
+                  "Solid Tumor"
+                ],
+                "keywords": [
+                  "Metastatic Castration-resistant Prostate Cancer (mCRPC)",
+                  "mCRPC",
+                  "Prostate Cancer",
+                  "Tagmokitug",
+                  "Prostatic Cancer, Castration-Resistant",
+                  "Pasritamig",
+                  "CHS-114"
+                ]
+              },
+              "designModule": {
+                "studyType": "INTERVENTIONAL",
+                "phases": [
+                  "PHASE1",
+                  "PHASE2"
+                ],
+                "designInfo": {
+                  "allocation": "NA",
+                  "interventionModel": "SINGLE_GROUP",
+                  "primaryPurpose": "TREATMENT",
+                  "maskingInfo": {
+                    "masking": "NONE"
+                  }
+                },
+                "enrollmentInfo": {
+                  "count": 12,
+                  "type": "ESTIMATED"
+                }
+              },
+              "armsInterventionsModule": {
+                "armGroups": [
+                  {
+                    "label": "mCRPC: Tagmokitug + Pasritamig",
+                    "type": "EXPERIMENTAL",
+                    "interventionNames": [
+                      "Drug: Tagmokitug",
+                      "Drug: Pasritamig"
+                    ]
+                  }
+                ],
+                "interventions": [
+                  {
+                    "type": "DRUG",
+                    "name": "Tagmokitug",
+                    "description": "Specified dose on specified days.",
+                    "armGroupLabels": [
+                      "mCRPC: Tagmokitug + Pasritamig"
+                    ]
+                  },
+                  {
+                    "type": "DRUG",
+                    "name": "Pasritamig",
+                    "description": "Specified dose on specified days.",
+                    "armGroupLabels": [
+                      "mCRPC: Tagmokitug + Pasritamig"
+                    ]
+                  }
+                ]
+              },
+              "outcomesModule": {
+                "primaryOutcomes": [
+                  {
+                    "measure": "Number of Participants with Adverse Events (AEs) and Serious Adverse Events (SAEs)",
+                    "timeFrame": "Up to approximately 2.5 years"
+                  },
+                  {
+                    "measure": "Number of Participants with Dose-limiting Toxicities (DLTs)",
+                    "timeFrame": "Up to 56 Days"
+                  }
+                ],
+                "secondaryOutcomes": [
+                  {
+                    "measure": "mCRPC: Prostate Specific Antigen >=50% Response Rate (PSA50) per Prostate Cancer Working Group 3 (PCWG3) Criteria",
+                    "timeFrame": "Up to approximately 2.5 years"
+                  },
+                  {
+                    "measure": "Objective Response Rate (ORR)",
+                    "timeFrame": "Up to approximately 2.5 years"
+                  },
+                  {
+                    "measure": "Disease Control Rate (DCR)",
+                    "timeFrame": "Up to approximately 2.5 years"
+                  },
+                  {
+                    "measure": "Duration of Response (DOR)",
+                    "timeFrame": "Up to approximately 2.5 years"
+                  },
+                  {
+                    "measure": "mCRPC: Radiographic Progression-free Survival (rPFS)",
+                    "timeFrame": "Up to approximately 2.5 years"
+                  },
+                  {
+                    "measure": "Progression-free Survival (rPFS)",
+                    "timeFrame": "Up to approximately 2.5 years"
+                  },
+                  {
+                    "measure": "Maximum Observed Serum Concentration of Tagmokitug (Cmax)",
+                    "timeFrame": "Up to approximately 2.5 years"
+                  },
+                  {
+                    "measure": "Concentration of Tagmokitug Immediately Before the Next Dose (Ctrough)",
+                    "timeFrame": "Up to approximately 2.5 years"
+                  },
+                  {
+                    "measure": "Number of Participants with Anti-drug Antibodies to Tagmokitug",
+                    "timeFrame": "Up to approximately 2.5 years"
+                  }
+                ]
+              },
+              "eligibilityModule": {
+                "eligibilityCriteria": "Key Inclusion Criteria:\n\n* Eastern Cooperative Oncology Group performance status (ECOG PS) of 0 or 1.\n* Resolved acute effects of any prior therapy to baseline severity or Grade 1 in accordance with National Cancer Institute (NCI) Common Terminology Criteria for Adverse Events (CTCAE) v5.0, except for adverse events (AEs) not constituting a safety risk per Investigator judgment.\n\nmCRPC:\n\n* Histologically confirmed adenocarcinoma of the prostate. Adenocarcinoma with focal small cell or neuroendocrine (NE) features based on immunohistochemistry (IHC) alone is permitted. However, small cell carcinoma, carcinoid tumor, mixed NE carcinoma, or large cell NE carcinoma is not permitted.\n* Measurable Castration-resistant Prostate Cancer (mCRPC) as defined by PCWG3 criteria. Participant must have mCRPC that is metastatic either to bone, lymph node (LN), or both without clear evidence of either measurable or nonmeasurable metastasis to visceral organs at the time of screening scan.\n* Participants must have been previously treated with at least 1 prior androgen-receptor pathway inhibitor (ARPI) (ie, abiraterone acetate, enzalutamide, apalutamide, darolutamide).\n* Participants must have received at least one prior taxane therapy unless the participant is ineligible or refused. Participants must not have received other prior cytotoxic chemotherapy (ie, cisplatin, carboplatin, etoposide).\n* Prior orchiectomy or medical castration. Participants who have not undergone orchiectomy, must be receiving ongoing androgen deprivation therapy (ADT) with a gonadotropin-releasing hormone (GnRH) analog with testosterone ≤50 nanogram per deciliter (ng/dL) prior to the first dose of study drug and must continue this therapy throughout the treatment phase.\n\nKey Exclusion Criteria:\n\n* History of prior malignancy other than the cancer under study that is progressing or has required active treatment within the past 3 years.\n* Prior exposure to anti-CCR8 antibody agents.\n* Prior allogeneic hematological stem cell transplantation or organ transplantation.\n\nmCRPC:\n\n* Any known prior history of brain metastases of prostate cancer (PCa).\n* Treatment with antineoplastic therapy (including but not limited to cytotoxic chemotherapy, biologic agents, and investigational agents) other than ADT or ARPI within 28 days or \\<5× the elimination half-life (t½), whichever is earlier, before Day 1.\n* Prior exposure to a T cell engager or human kallikrein 2 (KLK2) targeted therapy.\n* Major surgery requiring general anesthesia within 28 days prior to the first dose of study treatment, still recovering from prior surgery, or with surgery scheduled during the study.\n\nAdditional protocol-defined inclusion and exclusion criteria apply.",
+                "healthyVolunteers": false,
+                "sex": "MALE",
+                "minimumAge": "18 Years",
+                "stdAges": [
+                  "ADULT",
+                  "OLDER_ADULT"
+                ]
+              },
+              "contactsLocationsModule": {
+                "centralContacts": [
+                  {
+                    "name": "Clinical Operations Team",
+                    "role": "CONTACT",
+                    "phone": "+1-800-794-5434",
+                    "email": "ClinicalTrials@coherus.com"
+                  }
+                ],
+                "overallOfficials": [
+                  {
+                    "name": "Study Director",
+                    "affiliation": "Coherus Oncology",
+                    "role": "STUDY_DIRECTOR"
+                  }
+                ],
+                "locations": [
+                  {
+                    "facility": "Memorial Sloan Kettering Cancer Center",
+                    "status": "RECRUITING",
+                    "city": "New York",
+                    "state": "New York",
+                    "zip": "10065",
+                    "country": "United States",
+                    "geoPoint": {
+                      "lat": 40.71427,
+                      "lon": -74.00597
+                    }
+                  },
+                  {
+                    "facility": "Fred Hutchinson Cancer Center",
+                    "status": "RECRUITING",
+                    "city": "Seattle",
+                    "state": "Washington",
+                    "zip": "98109",
+                    "country": "United States",
+                    "geoPoint": {
+                      "lat": 47.60621,
+                      "lon": -122.33207
+                    }
+                  }
+                ]
+              },
+              "ipdSharingStatementModule": {
+                "ipdSharing": "NO"
+              }
+            },
+            "derivedSection": {
+              "miscInfoModule": {
+                "versionHolder": "2026-11-25"
+              },
+              "conditionBrowseModule": {
+                "meshes": [
+                  {
+                    "id": "D011471",
+                    "term": "Prostatic Neoplasms"
+                  },
+                  {
+                    "id": "D064129",
+                    "term": "Prostatic Neoplasms, Castration-Resistant"
+                  }
+                ],
+                "ancestors": [
+                  {
+                    "id": "D005834",
+                    "term": "Genital Neoplasms, Male"
+                  },
+                  {
+                    "id": "D014565",
+                    "term": "Urogenital Neoplasms"
+                  },
+                  {
+                    "id": "D009371",
+                    "term": "Neoplasms by Site"
+                  },
+                  {
+                    "id": "D009369",
+                    "term": "Neoplasms"
+                  },
+                  {
+                    "id": "D005832",
+                    "term": "Genital Diseases, Male"
+                  },
+                  {
+                    "id": "D000091662",
+                    "term": "Genital Diseases"
+                  },
+                  {
+                    "id": "D000091642",
+                    "term": "Urogenital Diseases"
+                  },
+                  {
+                    "id": "D011469",
+                    "term": "Prostatic Diseases"
+                  },
+                  {
+                    "id": "D052801",
+                    "term": "Male Urogenital Diseases"
+                  }
+                ]
+              }
+            },
+            "hasResults": false
+          }
+        },
+        {
+          "id": "NCT05818683",
+          "title": "A Study of Pasritamig (JNJ-78278343) in Combination With Other Agents for Metastatic Prostate Cancer",
+          "url": "https://clinicaltrials.gov/study/NCT05818683",
+          "raw": {
+            "protocolSection": {
+              "identificationModule": {
+                "nctId": "NCT05818683",
+                "orgStudyIdInfo": {
+                  "id": "CR109321"
+                },
+                "secondaryIdInfos": [
+                  {
+                    "id": "78278343PCR1003",
+                    "type": "OTHER",
+                    "domain": "Janssen Research & Development, LLC"
+                  },
+                  {
+                    "id": "2022-503132-14-00",
+                    "type": "REGISTRY",
+                    "domain": "EUCT number"
+                  }
+                ],
+                "organization": {
+                  "fullName": "Janssen Research & Development, LLC",
+                  "class": "INDUSTRY"
+                },
+                "briefTitle": "A Study of Pasritamig (JNJ-78278343) in Combination With Other Agents for Metastatic Prostate Cancer",
+                "officialTitle": "A Phase 1b Study of JNJ-78278343, Targeting Human Kallikrein 2 (KLK2) in Combination With Other Agents for Metastatic Prostate Cancer"
+              },
+              "statusModule": {
+                "statusVerifiedDate": "2026-11",
+                "overallStatus": "RECRUITING",
+                "expandedAccessInfo": {
+                  "hasExpandedAccess": false
+                },
+                "startDateStruct": {
+                  "date": "2023-04-26",
+                  "type": "ACTUAL"
+                },
+                "primaryCompletionDateStruct": {
+                  "date": "2027-08-31",
+                  "type": "ESTIMATED"
+                },
+                "completionDateStruct": {
+                  "date": "2028-05-23",
+                  "type": "ESTIMATED"
+                },
+                "studyFirstSubmitDate": "2023-04-06",
+                "studyFirstSubmitQcDate": "2023-04-06",
+                "studyFirstPostDateStruct": {
+                  "date": "2023-04-19",
+                  "type": "ACTUAL"
+                },
+                "lastUpdateSubmitDate": "2026-11-02",
+                "lastUpdatePostDateStruct": {
+                  "date": "2026-11-03",
+                  "type": "ACTUAL"
+                }
+              },
+              "sponsorCollaboratorsModule": {
+                "responsibleParty": {
+                  "type": "SPONSOR"
+                },
+                "leadSponsor": {
+                  "name": "Janssen Research & Development, LLC",
+                  "class": "INDUSTRY"
+                }
+              },
+              "oversightModule": {
+                "oversightHasDmc": false,
+                "isFdaRegulatedDrug": true,
+                "isFdaRegulatedDevice": false
+              },
+              "descriptionModule": {
+                "briefSummary": "The purpose of this study is to identify the recommended phase 2 regimen(s) RP2R(s) of pasritamig and combination regimens in Part 1 (dose escalation) and to determine safety at the putative RP2R(s) of pasritamig with the combination regimens in Part 2 (dose expansion)."
+              },
+              "conditionsModule": {
+                "conditions": [
+                  "Metastatic Castration-resistant Prostate Neoplasms",
+                  "Metastatic Hormone-sensitive Prostate Cancer"
+                ]
+              },
+              "designModule": {
+                "studyType": "INTERVENTIONAL",
+                "phases": [
+                  "PHASE1"
+                ],
+                "designInfo": {
+                  "allocation": "NA",
+                  "interventionModel": "SEQUENTIAL",
+                  "primaryPurpose": "TREATMENT",
+                  "maskingInfo": {
+                    "masking": "NONE"
+                  }
+                },
+                "enrollmentInfo": {
+                  "count": 300,
+                  "type": "ESTIMATED"
+                }
+              },
+              "armsInterventionsModule": {
+                "armGroups": [
+                  {
+                    "label": "JNJ-78278343 + Combination agent: Part 1 (Dose Escalation) and Part 2 (Dose Expansion)",
+                    "type": "EXPERIMENTAL",
+                    "description": "Participants will receive pasritamig (JNJ-78278343) and combination agent (cetrelimab, cabazitaxel, docetaxel, apalutamide, enzalutamide, Darolutamide, abiraterone acetate plus prednisone, Lutetium Lu-177 vipivotide tetraxetan and JNJ-101556143) during Part 1 (dose escalation). The dose of pasritamig (JNJ-78278343) will be escalated sequentially until a recommended phase 2 regimen (RP2R). Participants will receive pasritamig (JNJ-78278343) and combination agent treatment at the putative RP2R in Part 2 (dose expansion).",
+                    "interventionNames": [
+                      "Drug: Pasritamig",
+                      "Drug: Cetrelimab",
+                      "Drug: Cabazitaxel",
+                      "Drug: Docetaxel",
+                      "Drug: Apalutamide",
+                      "Drug: Enzalutamide",
+                      "Drug: Darolutamide",
+                      "Drug: Abiraterone acetate plus prednisone (AAP)",
+                      "Drug: Lutetium Lu-177 vipivotide tetraxetan",
+                      "Drug: JNJ-101556143"
+                    ]
+                  }
+                ],
+                "interventions": [
+                  {
+                    "type": "DRUG",
+                    "name": "Pasritamig",
+                    "description": "Pasritamig will be administered.",
+                    "armGroupLabels": [
+                      "JNJ-78278343 + Combination agent: Part 1 (Dose Escalation) and Part 2 (Dose Expansion)"
+                    ],
+                    "otherNames": [
+                      "JNJ-78278343"
+                    ]
+                  },
+                  {
+                    "type": "DRUG",
+                    "name": "Cetrelimab",
+                    "description": "Cetrelimab will be administered by intravenous infusion.",
+                    "armGroupLabels": [
+                      "JNJ-78278343 + Combination agent: Part 1 (Dose Escalation) and Part 2 (Dose Expansion)"
+                    ],
+                    "otherNames": [
+                      "JNJ-63723283"
+                    ]
+                  },
+                  {
+                    "type": "DRUG",
+                    "name": "Cabazitaxel",
+                    "description": "Cabazitaxel will be administered by intravenous infusion.",
+                    "armGroupLabels": [
+                      "JNJ-78278343 + Combination agent: Part 1 (Dose Escalation) and Part 2 (Dose Expansion)"
+                    ]
+                  },
+                  {
+                    "type": "DRUG",
+                    "name": "Docetaxel",
+                    "description": "Docetaxel will be administered by intravenous infusion.",
+                    "armGroupLabels": [
+                      "JNJ-78278343 + Combination agent: Part 1 (Dose Escalation) and Part 2 (Dose Expansion)"
+                    ]
+                  },
+                  {
+                    "type": "DRUG",
+                    "name": "Apalutamide",
+                    "description": "Apalutamide will be administered orally.",
+                    "armGroupLabels": [
+                      "JNJ-78278343 + Combination agent: Part 1 (Dose Escalation) and Part 2 (Dose Expansion)"
+                    ]
+                  },
+                  {
+                    "type": "DRUG",
+                    "name": "Enzalutamide",
+                    "description": "Enzalutamide will be administered orally.",
+                    "armGroupLabels": [
+                      "JNJ-78278343 + Combination agent: Part 1 (Dose Escalation) and Part 2 (Dose Expansion)"
+                    ]
+                  },
+                  {
+                    "type": "DRUG",
+                    "name": "Darolutamide",
+                    "description": "Darolutamide will be administered orally.",
+                    "armGroupLabels": [
+                      "JNJ-78278343 + Combination agent: Part 1 (Dose Escalation) and Part 2 (Dose Expansion)"
+                    ]
+                  },
+                  {
+                    "type": "DRUG",
+                    "name": "Abiraterone acetate plus prednisone (AAP)",
+                    "description": "Abiraterone acetate plus prednisone (AAP) will be administered orally.",
+                    "armGroupLabels": [
+                      "JNJ-78278343 + Combination agent: Part 1 (Dose Escalation) and Part 2 (Dose Expansion)"
+                    ]
+                  },
+                  {
+                    "type": "DRUG",
+                    "name": "Lutetium Lu-177 vipivotide tetraxetan",
+                    "description": "Lutetium Lu-177 vipivotide tetraxetan will be administered intravenously.",
+                    "armGroupLabels": [
+                      "JNJ-78278343 + Combination agent: Part 1 (Dose Escalation) and Part 2 (Dose Expansion)"
+                    ]
+                  },
+                  {
+                    "type": "DRUG",
+                    "name": "JNJ-101556143",
+                    "description": "JNJ-101556143 will be administered orally.",
+                    "armGroupLabels": [
+                      "JNJ-78278343 + Combination agent: Part 1 (Dose Escalation) and Part 2 (Dose Expansion)"
+                    ]
+                  }
+                ]
+              },
+              "outcomesModule": {
+                "primaryOutcomes": [
+                  {
+                    "measure": "Part 1: Number of Participants With Dose Limiting Toxicity (DLT)",
+                    "description": "DLTs are specific adverse events and are defined as any of the following: high grade non-hematologic toxicity or hematologic toxicity.",
+                    "timeFrame": "Up to 21 days after first dose of combination agent"
+                  },
+                  {
+                    "measure": "Part 1 and Part 2: Number of Participants with Adverse Events (AEs) by Severity",
+                    "description": "An AE is any untoward medical occurrence in a participant participating in a clinical study that does not necessarily have a causal relationship with the pharmaceutical/biological agent under study. Severity will be graded according to the National Cancer Institute Common Terminology Criteria for Adverse Events (NCI-CTCAE) version 5.0 with the exception of cytokine release syndrome (CRS) and immune effector cell-associated neurotoxicity syndrome events, which will be graded by American Society for Transplantation and Cellular Therapy (ASTCT) guidelines. Severity scale ranges from grade 1 (mild) to grade 5 (death). Grade 1= mild, Grade 2= moderate, Grade 3= severe, Grade 4= life-threatening and Grade 5= death related to adverse event.",
+                    "timeFrame": "Up to 2 years 11 months"
+                  }
+                ],
+                "secondaryOutcomes": [
+                  {
+                    "measure": "Overall Response Rate (ORR)",
+                    "description": "ORR is defined as the percentage of participants who have a partial response (PR) or better without evidence of bone progression according to Prostate Cancer Working Group 3 (PCWG3) criteria.",
+                    "timeFrame": "Up to 2 years 11 months"
+                  },
+                  {
+                    "measure": "Prostate Specific Antigen (PSA) Response Rate",
+                    "description": "PSA response rate is defined as the percentage of participants with a confirmed decline of PSA of 50 percent (%) or more from baseline.",
+                    "timeFrame": "Up to 2 years 11 months"
+                  },
+                  {
+                    "measure": "Radiographic Progression-free Survival (rPFS)",
+                    "description": "rPFS is defined time from the date of first dose of pasritamig until the date of objective disease progression or death, whichever comes first.",
+                    "timeFrame": "Up to 2 years 11 months"
+                  },
+                  {
+                    "measure": "Time to Response (TTR)",
+                    "description": "TTR is defined for the responders as the time from the date of first dose of to the date of first documented response that is subsequently confirmed.",
+                    "timeFrame": "Up to 2 years 11 months"
+                  },
+                  {
+                    "measure": "Duration of Response (DOR)",
+                    "description": "DOR is defined for participants who achieved response (PR or better) as the time between the date of initial documentation of response (PR or better) to the date of first documented evidence of progressive disease, as defined in the PCWG3, or death due to any cause, whichever occurs first.",
+                    "timeFrame": "Up to 2 years 11 months"
+                  },
+                  {
+                    "measure": "Part 2H Metastatic hormone-sensitive prostate cancer (mHSPC) Participants : Composite Progression-Free Survival (PFS)",
+                    "description": "Composite PFS is defined as time from start of treatment to the date of first occurrence of investigator determined disease progression (Response Evaluation Criteria in Solid Tumors \\[RECIST\\] or bone progression), pain, PSA progression, death or last disease assessment.",
+                    "timeFrame": "Up to 2 years 11 months"
+                  }
+                ]
+              },
+              "eligibilityModule": {
+                "eligibilityCriteria": "Inclusion Criteria:\n\n* Part 1 A-G, 1I, 1J, and 1K (all combination treatments) and Parts 2B-C (cabazitaxel, docetaxel): Metastatic castration-resistant prostate cancer (mCRPC) with confirmed adenocarcinoma of the prostate as defined by prostate cancer working group 3 (PCWG3); Parts 2D-G, 2I, 2J, and 2K (apalutamide, enzalutamide, darolutamide, abiraterone acetate + prednisone \\[AAP\\], lutetium Lu-177 vipivotide tetraxetan, JNJ-101556143): mCRPC: Histologically confirmed adenocarcinoma of the prostate as defined by PCWG3, with a minimum PSA of 2 nanogram \\[ng\\]/milliliter (mL); Part 2H (apalutamide): metastatic hormone-sensitive prostate cancer(mHSPC) with PSA greater than (\\>) 0.2 ng/mL on 6 to 24 months of treatment with a next generation ARPI (apalutamide, enzalutamide, darolutamide, or abiraterone)\n* Measurable or evaluable disease, except for Part 2H\n* (a) Part 1A (cetrelimab) - Prior treatment for mCRPC with at least 1 prior androgen receptor pathway inhibitors (ARPI) (that is, abiraterone acetate, apalutamide, enzalutamide, darolutamide), or chemotherapy (example, docetaxel). (b) Part 1C and 2C (docetaxel), Part 1D (apalutamide), Part 1E and 2E (enzalutamide), Part 1F and 2F (darolutamide), and Part 1G, 2G (AAP), and Part 1K \\& 2K (JNJ-101556143)- Prior treatment with at least 1 prior ARPI (that is, apalutamide, enzalutamide, darolutamide, or abiraterone acetate). (C) Part 1B and 2B (cabazitaxel) - Prior treatment with at least 1 prior ARPI (ie, abiraterone acetate, apalutamide, enzalutamide, darolutamide) and docetaxel. (d) Part 2D (apalutamide) - Prior treatment with at least 1 prior ARPI (e) Part 2H (apalutamide)- Participant may have received up to 6 cycles of docetaxel. The last dose of docetaxel must be administered at least 2 months prior to enrollment (f) Parts 1I, 1J, 2I \\& 2J (lutetium Lu-177 vipivotide tetraxetan)- Prior treatment with at least 1 ARPI (abiraterone acetate, enzalutamide, darolutamide, or apalutamide). Participant must not have received prior cytotoxic chemotherapy or prior radioligand therapy (RLT) for mCRPC\n* Eastern Cooperative Oncology Group (ECOG) performance status of 0 or 1\n* Adequate organ functions\n\nExclusion Criteria:\n\n* Active autoimmune disease within the 12 months prior to signing consent that requires systemic immunosuppressive medications\n* Toxicity related to prior anticancer therapy that has not returned to Grade less than or equal to (\\<=) 1 or baseline levels (except for alopecia, vitiligo, Grade \\<=2 peripheral neuropathy)\n* Solid organ or bone marrow transplantation\n* Known allergies, or intolerance to any of the components (example, excipients) of pasritamig, cetrelimab (Part 1A), cabazitaxel, Part 1B and 2B , docetaxel Part 1C and 2C , apalutamide (Part 1D and 2D and Part 2H), enzalutamide (Part 1E and 2E), darolutamide (Part 1F and 2F), or AAP (Part 1G and 2G), lutetium Lu-177 vipivotide tetraxetan (Parts 1I, 1J, 2I, and 2J), or JNJ-101556143 (Parts 1K \\& 2K)\n* Significant infections or serious lung, heart or other medical conditions",
+                "healthyVolunteers": false,
+                "sex": "MALE",
+                "minimumAge": "18 Years",
+                "stdAges": [
+                  "ADULT",
+                  "OLDER_ADULT"
+                ]
+              },
+              "contactsLocationsModule": {
+                "centralContacts": [
+                  {
+                    "name": "Study Contact",
+                    "role": "CONTACT",
+                    "phone": "844-434-4210",
+                    "email": "Participate-In-This-Study1@its.jnj.com"
+                  }
+                ],
+                "overallOfficials": [
+                  {
+                    "name": "Janssen Research & Development, LLC Clinical Trial",
+                    "affiliation": "Janssen Research & Development, LLC",
+                    "role": "STUDY_DIRECTOR"
+                  }
+                ],
+                "locations": [
+                  {
+                    "facility": "Florida Cancer Specialists",
+                    "status": "RECRUITING",
+                    "city": "Sarasota",
+                    "state": "Florida",
+                    "zip": "34232",
+                    "country": "United States",
+                    "geoPoint": {
+                      "lat": 27.33643,
+                      "lon": -82.53065
+                    }
+                  },
+                  {
+                    "facility": "Start Midwest",
+                    "status": "RECRUITING",
+                    "city": "Grand Rapids",
+                    "state": "Michigan",
+                    "zip": "49546",
+                    "country": "United States",
+                    "geoPoint": {
+                      "lat": 42.96336,
+                      "lon": -85.66809
+                    }
+                  },
+                  {
+                    "facility": "Perlmutter Cancer Center at NYU Langone Brooklyn",
+                    "status": "RECRUITING",
+                    "city": "Brooklyn",
+                    "state": "Mississippi",
+                    "zip": "11223",
+                    "country": "United States",
+                    "geoPoint": {
+                      "lat": 31.05629,
+                      "lon": -89.18617
+                    }
+                  },
+                  {
+                    "facility": "Washington University School Of Medicine",
+                    "status": "RECRUITING",
+                    "city": "St Louis",
+                    "state": "Missouri",
+                    "zip": "63110",
+                    "country": "United States",
+                    "geoPoint": {
+                      "lat": 38.62727,
+                      "lon": -90.19789
+                    }
+                  },
+                  {
+                    "facility": "Laura & Isaac Perlmutter Cancer Center at NYU Langone Hospital - Long Island",
+                    "status": "RECRUITING",
+                    "city": "Mineola",
+                    "state": "New York",
+                    "zip": "11501",
+                    "country": "United States",
+                    "geoPoint": {
+                      "lat": 40.74927,
+                      "lon": -73.64068
+                    }
+                  },
+                  {
+                    "facility": "NYU Langone Health",
+                    "status": "RECRUITING",
+                    "city": "New York",
+                    "state": "New York",
+                    "zip": "10016",
+                    "country": "United States",
+                    "geoPoint": {
+                      "lat": 40.71427,
+                      "lon": -74.00597
+                    }
+                  },
+                  {
+                    "facility": "Sidney Kimmel Cancer Center - Jefferson Health",
+                    "status": "RECRUITING",
+                    "city": "Philadelphia",
+                    "state": "Pennsylvania",
+                    "zip": "19107",
+                    "country": "United States",
+                    "geoPoint": {
+                      "lat": 39.95238,
+                      "lon": -75.16362
+                    }
+                  },
+                  {
+                    "facility": "Icon Cancer Centre Kurralta Park",
+                    "status": "RECRUITING",
+                    "city": "Adelaide",
+                    "zip": "5037",
+                    "country": "Australia",
+                    "geoPoint": {
+                      "lat": -34.92866,
+                      "lon": 138.59863
+                    }
+                  },
+                  {
+                    "facility": "Macquarie University",
+                    "status": "RECRUITING",
+                    "city": "Macquarie Park",
+                    "zip": "2109",
+                    "country": "Australia",
+                    "geoPoint": {
+                      "lat": -33.78105,
+                      "lon": 151.12757
+                    }
+                  },
+                  {
+                    "facility": "Peter MacCallum Cancer Centre",
+                    "status": "RECRUITING",
+                    "city": "Melbourne",
+                    "zip": "3000",
+                    "country": "Australia",
+                    "geoPoint": {
+                      "lat": -37.814,
+                      "lon": 144.96332
+                    }
+                  },
+                  {
+                    "facility": "Princess Alexandra Hospital",
+                    "status": "RECRUITING",
+                    "city": "Woolloongabba",
+                    "zip": "4102",
+                    "country": "Australia",
+                    "geoPoint": {
+                      "lat": -27.48855,
+                      "lon": 153.03655
+                    }
+                  },
+                  {
+                    "facility": "Hosp Univ Vall D Hebron",
+                    "status": "RECRUITING",
+                    "city": "Barcelona",
+                    "zip": "8035",
+                    "country": "Spain",
+                    "geoPoint": {
+                      "lat": 41.38879,
+                      "lon": 2.15899
+                    }
+                  },
+                  {
+                    "facility": "Hosp Univ Fund Jimenez Diaz",
+                    "status": "RECRUITING",
+                    "city": "Madrid",
+                    "zip": "28040",
+                    "country": "Spain",
+                    "geoPoint": {
+                      "lat": 40.4165,
+                      "lon": -3.70256
+                    }
+                  },
+                  {
+                    "facility": "Hosp. Univ. 12 de Octubre",
+                    "status": "RECRUITING",
+                    "city": "Madrid",
+                    "zip": "28041",
+                    "country": "Spain",
+                    "geoPoint": {
+                      "lat": 40.4165,
+                      "lon": -3.70256
+                    }
+                  },
+                  {
+                    "facility": "Hosp Univ Hm Sanchinarro",
+                    "status": "RECRUITING",
+                    "city": "Madrid",
+                    "zip": "28050",
+                    "country": "Spain",
+                    "geoPoint": {
+                      "lat": 40.4165,
+                      "lon": -3.70256
+                    }
+                  }
+                ]
+              },
+              "ipdSharingStatementModule": {
+                "ipdSharing": "YES",
+                "description": "The data sharing policy of Johnson \\& Johnson Innovative Medicine is available at innovativemedicine.jnj.com/our-innovation/clinical-trials/transparency. As noted on this site, requests for access to the study data can be submitted through Yale Open Data Access (YODA) Project site at yoda.yale.edu",
+                "url": "https://innovativemedicine.jnj.com/our-innovation/clinical-trials/transparency"
+              }
+            },
+            "derivedSection": {
+              "miscInfoModule": {
+                "versionHolder": "2026-11-25",
+                "removedCountries": [
+                  "South Korea"
+                ]
+              },
+              "interventionBrowseModule": {
+                "meshes": [
+                  {
+                    "id": "C552428",
+                    "term": "cabazitaxel"
+                  },
+                  {
+                    "id": "D000077143",
+                    "term": "Docetaxel"
+                  },
+                  {
+                    "id": "C572045",
+                    "term": "apalutamide"
+                  },
+                  {
+                    "id": "C540278",
+                    "term": "enzalutamide"
+                  },
+                  {
+                    "id": "C000607739",
+                    "term": "darolutamide"
+                  },
+                  {
+                    "id": "D000069501",
+                    "term": "Abiraterone Acetate"
+                  },
+                  {
+                    "id": "D011241",
+                    "term": "Prednisone"
+                  }
+                ],
+                "ancestors": [
+                  {
+                    "id": "D043823",
+                    "term": "Taxoids"
+                  },
+                  {
+                    "id": "D043822",
+                    "term": "Cyclodecanes"
+                  },
+                  {
+                    "id": "D003516",
+                    "term": "Cycloparaffins"
+                  },
+                  {
+                    "id": "D006840",
+                    "term": "Hydrocarbons, Alicyclic"
+                  },
+                  {
+                    "id": "D006844",
+                    "term": "Hydrocarbons, Cyclic"
+                  },
+                  {
+                    "id": "D006838",
+                    "term": "Hydrocarbons"
+                  },
+                  {
+                    "id": "D009930",
+                    "term": "Organic Chemicals"
+                  },
+                  {
+                    "id": "D004224",
+                    "term": "Diterpenes"
+                  },
+                  {
+                    "id": "D013729",
+                    "term": "Terpenes"
+                  },
+                  {
+                    "id": "D000736",
+                    "term": "Androstenes"
+                  },
+                  {
+                    "id": "D000731",
+                    "term": "Androstanes"
+                  },
+                  {
+                    "id": "D013256",
+                    "term": "Steroids"
+                  },
+                  {
+                    "id": "D000072473",
+                    "term": "Fused-Ring Compounds"
+                  },
+                  {
+                    "id": "D011083",
+                    "term": "Polycyclic Compounds"
+                  },
+                  {
+                    "id": "D011244",
+                    "term": "Pregnadienediols"
+                  },
+                  {
+                    "id": "D011245",
+                    "term": "Pregnadienes"
+                  },
+                  {
+                    "id": "D011278",
+                    "term": "Pregnanes"
+                  }
+                ]
+              }
+            },
+            "hasResults": false
+          }
+        }
+      ],
+      "total": 9,
+      "returned": 2,
+      "has_more": true,
+      "next_cursor": "ZVNj7o2Elu8o3lpySsCopL7umpOQJJxmZvah3P0W",
+      "evidence": [
+        {
+          "url": "https://clinicaltrials.gov/api/v2/studies?query.term=pasritamig&pageSize=2&countTotal=true&format=json",
+          "retrieved_at": "2026-11-26T14:49:58.728040+00:00",
+          "saved_at": 1795704598.7280505,
+          "sha256": "66345ba5f568dbdcab6f771ec257367f41463d6b8bb82b973eba7067912779fd",
+          "content_type": "application/json",
+          "http_status": 200,
+          "cached": false,
+          "file": "national-raw/66345ba5f568dbdcab6f771ec257367f41463d6b8bb82b973eba7067912779fd.bin"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "ok": 1
+  }
+}

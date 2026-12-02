@@ -1,0 +1,631 @@
+{
+  "run_id": "5ca9339dc0904efdbb098f0cde84a210",
+  "mode": "replay",
+  "query": null,
+  "started_at": "2026-11-26T13:54:59.622915+00:00",
+  "finished_at": "2026-11-26T13:55:48.864536+00:00",
+  "since": null,
+  "until": null,
+  "results": [
+    {
+      "source_id": "ctgov-study",
+      "status": "ok",
+      "mode": "replay",
+      "data": {
+        "protocolSection": {
+          "identificationModule": {
+            "nctId": "NCT04898634",
+            "orgStudyIdInfo": {
+              "id": "CR108958"
+            },
+            "briefTitle": "A Study of JNJ-78278343, a T-Cell-Redirecting Agent Targeting Human Kallikrein 2 (KLK2), for Advanced Prostate Cancer"
+          },
+          "statusModule": {
+            "overallStatus": "ACTIVE_NOT_RECRUITING",
+            "lastUpdatePostDateStruct": {
+              "date": "2026-11-03"
+            }
+          },
+          "sponsorCollaboratorsModule": {
+            "leadSponsor": {
+              "name": "Janssen Research & Development, LLC"
+            }
+          },
+          "designModule": {
+            "phases": [
+              "PHASE1"
+            ]
+          },
+          "armsInterventionsModule": {
+            "interventions": [
+              {
+                "name": "JNJ-78278343"
+              }
+            ]
+          },
+          "outcomesModule": {
+            "primaryOutcomes": [
+              {
+                "measure": "Part 1 and 2: Number of Participants With Adverse Events (AEs)"
+              },
+              {
+                "measure": "Part 1 and 2: Number of Participants With AEs by Severity"
+              },
+              {
+                "measure": "Part 1: Number of Participants With Dose-Limiting Toxicity (DLT)"
+              }
+            ]
+          },
+          "contactsLocationsModule": {
+            "locations": [
+              {
+                "country": "United States"
+              },
+              {
+                "country": "United States"
+              },
+              {
+                "country": "United States"
+              },
+              {
+                "country": "China"
+              },
+              {
+                "country": "China"
+              },
+              {
+                "country": "China"
+              },
+              {
+                "country": "China"
+              },
+              {
+                "country": "France"
+              },
+              {
+                "country": "France"
+              },
+              {
+                "country": "France"
+              },
+              {
+                "country": "Japan"
+              },
+              {
+                "country": "Japan"
+              },
+              {
+                "country": "Netherlands"
+              },
+              {
+                "country": "Netherlands"
+              },
+              {
+                "country": "Spain"
+              },
+              {
+                "country": "Spain"
+              },
+              {
+                "country": "Spain"
+              }
+            ]
+          }
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT04898634?fields=NCTId%2CBriefTitle%2COrgStudyId%2CPhase%2CLeadSponsorName%2COverallStatus%2CInterventionName%2CInterventionOtherName%2CPrimaryOutcomeMeasure%2CLastUpdatePostDate%2CLocationCountry",
+          "retrieved_at": "2026-11-26T13:55:00.303533+00:00",
+          "saved_at": 1795701300.3035479,
+          "sha256": "6505cade13bb950317f573b8a07e9547303c3ef96331e8e6ad83efe23ae9aa85",
+          "content_type": "application/json",
+          "cached": false,
+          "file": "current-raw/6505cade13bb950317f573b8a07e9547303c3ef96331e8e6ad83efe23ae9aa85.bin"
+        }
+      ]
+    },
+    {
+      "source_id": "europe-pmc",
+      "status": "error",
+      "error": "Network error from www.ebi.ac.uk",
+      "error_type": "RuntimeError"
+    },
+    {
+      "source_id": "pubmed",
+      "status": "ok",
+      "mode": "replay",
+      "data": {
+        "header": {
+          "type": "esummary",
+          "version": "0.3"
+        },
+        "result": {
+          "uids": [
+            "40450573"
+          ],
+          "40450573": {
+            "uid": "40450573",
+            "pubdate": "2025 Aug",
+            "epubdate": "2025 Jun 1",
+            "source": "J Clin Oncol",
+            "authors": [
+              {
+                "name": "Stein MN",
+                "authtype": "Author",
+                "clusterid": ""
+              },
+              {
+                "name": "Vinceneux A",
+                "authtype": "Author",
+                "clusterid": ""
+              },
+              {
+                "name": "Robbrecht D",
+                "authtype": "Author",
+                "clusterid": ""
+              },
+              {
+                "name": "Doger B",
+                "authtype": "Author",
+                "clusterid": ""
+              },
+              {
+                "name": "Autio KA",
+                "authtype": "Author",
+                "clusterid": ""
+              },
+              {
+                "name": "Schweizer MT",
+                "authtype": "Author",
+                "clusterid": ""
+              },
+              {
+                "name": "Calvo E",
+                "authtype": "Author",
+                "clusterid": ""
+              },
+              {
+                "name": "Medina L",
+                "authtype": "Author",
+                "clusterid": ""
+              },
+              {
+                "name": "Van Dongen M",
+                "authtype": "Author",
+                "clusterid": ""
+              },
+              {
+                "name": "Deville JL",
+                "authtype": "Author",
+                "clusterid": ""
+              },
+              {
+                "name": "Bernard-Tessier A",
+                "authtype": "Author",
+                "clusterid": ""
+              },
+              {
+                "name": "Ghosh D",
+                "authtype": "Author",
+                "clusterid": ""
+              },
+              {
+                "name": "Shotts K",
+                "authtype": "Author",
+                "clusterid": ""
+              },
+              {
+                "name": "Shen F",
+                "authtype": "Author",
+                "clusterid": ""
+              },
+              {
+                "name": "Jaiprasart P",
+                "authtype": "Author",
+                "clusterid": ""
+              },
+              {
+                "name": "Chaudhary R",
+                "authtype": "Author",
+                "clusterid": ""
+              },
+              {
+                "name": "Wu S",
+                "authtype": "Author",
+                "clusterid": ""
+              },
+              {
+                "name": "Cartee L",
+                "authtype": "Author",
+                "clusterid": ""
+              },
+              {
+                "name": "Schnepp R",
+                "authtype": "Author",
+                "clusterid": ""
+              },
+              {
+                "name": "Gaut D",
+                "authtype": "Author",
+                "clusterid": ""
+              },
+              {
+                "name": "Lauring J",
+                "authtype": "Author",
+                "clusterid": ""
+              },
+              {
+                "name": "Wang SC",
+                "authtype": "Author",
+                "clusterid": ""
+              },
+              {
+                "name": "Villalobos VM",
+                "authtype": "Author",
+                "clusterid": ""
+              },
+              {
+                "name": "Baldini C",
+                "authtype": "Author",
+                "clusterid": ""
+              }
+            ],
+            "lastauthor": "Baldini C",
+            "title": "Pasritamig, a First-in-Class, Bispecific T-Cell Engager Targeting Human Kallikrein 2, in Metastatic Castration-Resistant Prostate Cancer: A Phase I Study.",
+            "sorttitle": "pasritamig a first in class bispecific t cell engager targeting human kallikrein 2 in metastatic castration resistant prostate cancer a phase i study",
+            "volume": "43",
+            "issue": "22",
+            "pages": "2515-2526",
+            "lang": [
+              "eng"
+            ],
+            "nlmuniqueid": "8309333",
+            "issn": "0732-183X",
+            "essn": "1527-7755",
+            "pubtype": [
+              "Journal Article",
+              "Clinical Trial, Phase I",
+              "Multicenter Study",
+              "Research Support, N.I.H., Extramural",
+              "Research Support, Non-U.S. Gov't"
+            ],
+            "recordstatus": "PubMed - indexed for MEDLINE",
+            "pubstatus": "256",
+            "articleids": [
+              {
+                "idtype": "pubmed",
+                "idtypen": 1,
+                "value": "40450573"
+              },
+              {
+                "idtype": "pmc",
+                "idtypen": 8,
+                "value": "PMC12288886"
+              },
+              {
+                "idtype": "pmcid",
+                "idtypen": 5,
+                "value": "pmc-id: PMC12288886;"
+              },
+              {
+                "idtype": "doi",
+                "idtypen": 3,
+                "value": "10.1200/JCO-25-00678"
+              }
+            ],
+            "history": [
+              {
+                "pubstatus": "medline",
+                "date": "2025/07/30 00:31"
+              },
+              {
+                "pubstatus": "pubmed",
+                "date": "2025/06/02 03:17"
+              },
+              {
+                "pubstatus": "entrez",
+                "date": "2025/06/01 08:03"
+              },
+              {
+                "pubstatus": "pmc-release",
+                "date": "2025/06/01 00:00"
+              }
+            ],
+            "references": [],
+            "attributes": [
+              "Has Abstract"
+            ],
+            "pmcrefcount": 21,
+            "fulljournalname": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology",
+            "elocationid": "doi: 10.1200/JCO-25-00678",
+            "doctype": "citation",
+            "srccontriblist": [],
+            "booktitle": "",
+            "medium": "",
+            "edition": "",
+            "publisherlocation": "",
+            "publishername": "",
+            "srcdate": "",
+            "reportnumber": "",
+            "availablefromurl": "",
+            "locationlabel": "",
+            "doccontriblist": [],
+            "docdate": "",
+            "bookname": "",
+            "chapter": "",
+            "sortpubdate": "2025/08/01 00:00",
+            "sortfirstauthor": "Stein MN",
+            "vernaculartitle": ""
+          }
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=40450573&retmode=json",
+          "retrieved_at": "2026-11-26T13:55:00.398166+00:00",
+          "saved_at": 1795701300.3981836,
+          "sha256": "dbeca16fa648e657e960f789b5f8e7723d58aa3721ac2244c15796093bf52a0c",
+          "content_type": "application/json; charset=UTF-8",
+          "cached": false,
+          "file": "current-raw/dbeca16fa648e657e960f789b5f8e7723d58aa3721ac2244c15796093bf52a0c.bin"
+        }
+      ]
+    },
+    {
+      "source_id": "openfda",
+      "status": "ok",
+      "mode": "replay",
+      "data": {
+        "meta": {
+          "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
+          "terms": "https://open.fda.gov/terms/",
+          "license": "https://open.fda.gov/license/",
+          "last_updated": "2026-11-25",
+          "results": {
+            "skip": 0,
+            "limit": 1,
+            "total": 1
+          }
+        },
+        "results": [
+          {
+            "submissions": [
+              {
+                "submission_type": "SUPPL",
+                "submission_number": "24",
+                "submission_status": "AP",
+                "submission_status_date": "20250328",
+                "review_priority": "STANDARD",
+                "submission_class_code": "LABELING",
+                "submission_class_code_description": "Labeling",
+                "application_docs": [
+                  {
+                    "id": "81781",
+                    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s021,024lbl.pdf",
+                    "date": "20260302",
+                    "type": "Label"
+                  },
+                  {
+                    "id": "81896",
+                    "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215833Orig1s021, s024ltr.pdf",
+                    "date": "20250409",
+                    "type": "Letter"
+                  }
+                ]
+              },
+              {
+                "submission_type": "ORIG",
+                "submission_number": "1",
+                "submission_status": "AP",
+                "submission_status_date": "20220323",
+                "review_priority": "PRIORITY",
+                "submission_class_code": "TYPE 1",
+                "submission_class_code_description": "Type 1 - New Molecular Entity",
+                "application_docs": [
+                  {
+                    "id": "70591",
+                    "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2022/215833s000lbl.pdf",
+                    "date": "20220323",
+                    "type": "Label"
+                  },
+                  {
+                    "id": "70596",
+                    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2022/215833Orig1s000ltr.pdf",
+                    "date": "20220324",
+                    "type": "Letter"
+                  },
+                  {
+                    "id": "70788",
+                    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2022/215833Orig1s000TOC.html",
+                    "date": "20220419",
+                    "type": "Review"
+                  }
+                ]
+              },
+              {
+                "submission_type": "SUPPL",
+                "submission_number": "37",
+                "submission_status": "AP",
+                "submission_status_date": "20260731",
+                "review_priority": "STANDARD",
+                "submission_class_code": "EFFICACY",
+                "submission_class_code_description": "Efficacy",
+                "application_docs": [
+                  {
+                    "id": "86783",
+                    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/215833Orig1s037ltr.pdf",
+                    "date": "20260804",
+                    "type": "Letter"
+                  },
+                  {
+                    "id": "86801",
+                    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s037lbl.pdf",
+                    "date": "20260804",
+                    "type": "Label"
+                  }
+                ]
+              },
+              {
+                "submission_type": "SUPPL",
+                "submission_number": "35",
+                "submission_status": "AP",
+                "submission_status_date": "20260407",
+                "review_priority": "STANDARD",
+                "submission_class_code": "LABELING",
+                "submission_class_code_description": "Labeling",
+                "application_docs": [
+                  {
+                    "id": "85656",
+                    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/215833Orig1s035ltr.pdf",
+                    "date": "20260409",
+                    "type": "Letter"
+                  },
+                  {
+                    "id": "85667",
+                    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s035lbl.pdf",
+                    "date": "20260410",
+                    "type": "Label"
+                  }
+                ]
+              },
+              {
+                "submission_type": "SUPPL",
+                "submission_number": "21",
+                "submission_status": "AP",
+                "submission_status_date": "20250328",
+                "review_priority": "STANDARD",
+                "submission_class_code": "EFFICACY",
+                "submission_class_code_description": "Efficacy",
+                "application_docs": [
+                  {
+                    "id": "81782",
+                    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s021,024lbl.pdf",
+                    "date": "20260302",
+                    "type": "Label"
+                  },
+                  {
+                    "id": "81897",
+                    "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215833Orig1s021, s024ltr.pdf",
+                    "date": "20250409",
+                    "type": "Letter"
+                  }
+                ]
+              }
+            ],
+            "application_number": "NDA215833",
+            "sponsor_name": "NOVARTIS",
+            "openfda": {
+              "application_number": [
+                "NDA215833"
+              ],
+              "brand_name": [
+                "PLUVICTO"
+              ],
+              "generic_name": [
+                "LUTETIUM LU 177 VIPIVOTIDE TETRAXETAN"
+              ],
+              "manufacturer_name": [
+                "Novartis Pharmaceuticals Corporation"
+              ],
+              "product_ndc": [
+                "0078-1217"
+              ],
+              "product_type": [
+                "HUMAN PRESCRIPTION DRUG"
+              ],
+              "route": [
+                "INTRAVENOUS"
+              ],
+              "substance_name": [
+                "LUTETIUM LU-177 VIPIVOTIDE TETRAXETAN"
+              ],
+              "rxcui": [
+                "2597057",
+                "2597060"
+              ],
+              "spl_id": [
+                "ade5aa80-b303-470f-8e79-7edea0c4a1bc"
+              ],
+              "spl_set_id": [
+                "14908037-2892-4d98-a053-253ce35afb1a"
+              ],
+              "package_ndc": [
+                "0078-1217-61"
+              ],
+              "nui": [
+                "N0000194017",
+                "N0000194016"
+              ],
+              "pharm_class_epc": [
+                "Radioligand Therapeutic Agent [EPC]"
+              ],
+              "pharm_class_moa": [
+                "Radioligand Activity [MoA]"
+              ],
+              "unii": [
+                "G6UF363ECX"
+              ]
+            },
+            "products": [
+              {
+                "product_number": "001",
+                "reference_drug": "Yes",
+                "brand_name": "PLUVICTO",
+                "active_ingredients": [
+                  {
+                    "name": "LUTETIUM LU-177 VIPIVOTIDE TETRAXETAN",
+                    "strength": "27mCi/ML"
+                  }
+                ],
+                "reference_standard": "Yes",
+                "dosage_form": "SOLUTION",
+                "route": "INTRAVENOUS",
+                "marketing_status": "Prescription"
+              }
+            ]
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "url": "https://api.fda.gov/drug/drugsfda.json?search=application_number%3ANDA215833&limit=1",
+          "retrieved_at": "2026-11-26T13:55:00.998240+00:00",
+          "saved_at": 1795701300.9982526,
+          "sha256": "4b57acf9b2c304482e8f04f0e4db31e3df49f741d80a128073643b18cd037e16",
+          "content_type": "application/json; charset=utf-8",
+          "cached": false,
+          "file": "current-raw/4b57acf9b2c304482e8f04f0e4db31e3df49f741d80a128073643b18cd037e16.bin"
+        }
+      ]
+    },
+    {
+      "source_id": "openalex",
+      "status": "ok",
+      "mode": "replay",
+      "data": {
+        "id": "https://openalex.org/W4410927237",
+        "doi": "https://doi.org/10.1200/jco-25-00678",
+        "display_name": "Pasritamig, a First-in-Class, Bispecific T-Cell Engager Targeting Human Kallikrein 2, in Metastatic Castration-Resistant Prostate Cancer: A Phase I Study",
+        "publication_date": "2025-06-01",
+        "type": "article"
+      },
+      "evidence": [
+        {
+          "url": "https://api.openalex.org/works/https://doi.org/10.1200/JCO-25-00678?select=id%2Cdoi%2Cdisplay_name%2Cpublication_date%2Ctype",
+          "retrieved_at": "2026-11-26T13:55:00.722722+00:00",
+          "saved_at": 1795701300.722735,
+          "sha256": "802cca75764625fcb4715b7dcc02143c67a74ed5c0b525af83d4b9ed76e2a4d8",
+          "content_type": "application/json",
+          "cached": false,
+          "file": "current-raw/802cca75764625fcb4715b7dcc02143c67a74ed5c0b525af83d4b9ed76e2a4d8.bin"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "error": 1,
+    "ok": 4
+  },
+  "label": "Повторная загрузка открытых API · текущий срез"
+}

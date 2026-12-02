@@ -1,0 +1,58 @@
+{
+  "reviewed_at": "2026-11-26T15:50:34+00:00",
+  "scope": "Целевая выборка: четыре контракта 2026 года, по одному на МНН. Цены и спецификации сверены напрямую в ЕИС. Это контрактные точки, не репрезентативная средняя по РФ и не данные о чистой выручке производителя.",
+  "normalization": "Стоимость действующего препарата на 30 и 180 дней по стандартной полной дозе, без округления до целых упаковок. Без ADT, стероидов, мониторинга, лечения токсичности и различий длительности терапии. 180 дней — расчётная единица, не фиксированная медицинская длительность курса.",
+  "clinical_caveat": "Назначения и линии пациентов в контрактах не указаны. Пересчёт цены не доказывает взаимозаменяемость или равную эффективность. Показание каждого российского продукта проверяется по инструкции; абиратерон может требовать стероид. Реальная терапия обычно продолжается до прогрессирования/непереносимости.",
+  "vat_note": "В четырёх спецификациях ЕИС указана ставка НДС 10%. Для будущей реализации резвилутамида 10% — условие сценария при наличии необходимых регуляторных оснований.",
+  "vat_source": "https://www.nalog.gov.ru/rn25/ifns/r25_16/info/16597991/",
+  "records": [
+    {
+      "id": "abi-2616502353026000782", "inn": "Абиратерон", "brand": "Абитера", "strength_mg": 250, "form": "таблетка", "daily_mg": 1000,
+      "notice_id": "0358200019726001035", "contract_id": "2616502353026000782", "signed_at": "2026-11-02", "region": "Ростовская область",
+      "customer": "ГБУ РО «Онкологический диспансер»", "supplier": "ООО «АСТРАФАРМ»", "quantity_units": 6000, "contract_total_rub": 3000000, "unit_price_rub": 500,
+      "vat_rate": 0.10, "notice_unit_price_rub": 500.01,
+      "source_url": "https://zakupki.gov.ru/epz/contract/contractCard/payment-info-and-target-of-order.html?reestrNumber=2616502353026000782",
+      "common_url": "https://zakupki.gov.ru/epz/contract/contractCard/common-info.html?reestrNumber=2616502353026000782",
+      "raw_file": "data/procurement-evidence/6b1c5967033b742d4fa6ec2d31bd726252d293fe74876f891e99df95f6377bc3.html", "sha256": "6b1c5967033b742d4fa6ec2d31bd726252d293fe74876f891e99df95f6377bc3",
+      "dose_source": "https://www.ema.europa.eu/en/medicines/human/EPAR/zytiga", "verification": "eis_primary_specification",
+      "note": "500,00 ₽ — спецификация заключённого контракта, не 500,01 ₽ из извещения; сопоставление mHSPC требует отдельной инструкции продукта."
+    },
+    {
+      "id": "apa-2502406865626003704", "inn": "Апалутамид", "brand": "Прадетро", "strength_mg": 60, "form": "таблетка", "daily_mg": 240,
+      "notice_id": "0348200081026005680", "contract_id": "2502406865626003704", "signed_at": "2026-10-07", "region": "Московская область",
+      "customer": "ГКУ МО «ДЕЗ»", "supplier": "ООО «ЭМИНОР»", "quantity_units": 120000, "contract_total_rub": 72494400, "unit_price_rub": 604.12,
+      "vat_rate": 0.10, "notice_unit_price_rub": 604.12,
+      "source_url": "https://zakupki.gov.ru/epz/contract/contractCard/payment-info-and-target-of-order.html?reestrNumber=2502406865626003704",
+      "common_url": "https://zakupki.gov.ru/epz/contract/contractCard/common-info.html?reestrNumber=2502406865626003704",
+      "raw_file": "data/procurement-evidence/d783b291033e5df09207115fb16425052364e301fb7bb20e92ab988bb818890f.html", "sha256": "d783b291033e5df09207115fb16425052364e301fb7bb20e92ab988bb818890f",
+      "dose_source": "https://www.ema.europa.eu/en/documents/product-information/erleada-epar-product-information_en.pdf", "verification": "eis_primary_specification",
+      "note": "В ЕИС: Прадетро, РУ ЛП-№(009453)-(РГ-RU), ООО Промомед Рус / АО Биохимик, РФ. Это цена конкретного контракта, не референтная цена Erleada."
+    },
+    {
+      "id": "daro-2771433860926008884", "inn": "Даролутамид", "brand": "Нубека", "strength_mg": 300, "form": "таблетка", "daily_mg": 1200,
+      "notice_id": "0873500001826010907", "contract_id": "2771433860926008884", "signed_at": "2026-10-28", "region": "Москва",
+      "customer": "Филиал №1 ГКУ «АЗ (КС) ДЗМ»", "supplier": "ООО «Компания Фармстор»", "quantity_units": 2016, "contract_total_rub": 2131335.36, "unit_price_rub": 1057.21,
+      "vat_rate": 0.10, "notice_unit_price_rub": 1057.28,
+      "source_url": "https://zakupki.gov.ru/epz/contract/contractCard/payment-info-and-target-of-order.html?reestrNumber=2771433860926008884",
+      "common_url": "https://zakupki.gov.ru/epz/contract/contractCard/common-info.html?reestrNumber=2771433860926008884",
+      "raw_file": "data/procurement-evidence/e996d1703b7f79f923190b01668844ff63985ccd5114ead222495c98be46a310.html", "sha256": "e996d1703b7f79f923190b01668844ff63985ccd5114ead222495c98be46a310",
+      "dose_source": "https://labeling.bayerhealthcare.com/html/products/pi/nubeqa/Nubeqa_PI.html", "verification": "eis_primary_specification",
+      "note": "Доза 600 мг дважды в сутки: 4 таблетки по 300 мг в день; упаковка 112 таблеток покрывает 28, а не 30 дней."
+    },
+    {
+      "id": "enza-2780804383326001037", "inn": "Энзалутамид", "brand": "Кстанди", "strength_mg": 40, "form": "капсула", "daily_mg": 160,
+      "notice_id": "0172200002526000557", "contract_id": "2780804383326001037", "signed_at": "2026-10-12", "region": "Санкт-Петербург",
+      "customer": "Комитет по здравоохранению Санкт-Петербурга", "supplier": "ООО «ИРВИН 2»", "quantity_units": 156800, "contract_total_rub": 236239584, "unit_price_rub": 1506.63,
+      "vat_rate": 0.10, "notice_unit_price_rub": 1529.58,
+      "source_url": "https://zakupki.gov.ru/epz/contract/contractCard/payment-info-and-target-of-order.html?reestrNumber=2780804383326001037",
+      "common_url": "https://zakupki.gov.ru/epz/contract/contractCard/common-info.html?reestrNumber=2780804383326001037",
+      "raw_file": "data/procurement-evidence/47fab34a206987b3ebe4df7618b72600752e80bd083aa5298c65417e8668503d.html", "sha256": "47fab34a206987b3ebe4df7618b72600752e80bd083aa5298c65417e8668503d",
+      "dose_source": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/203415s026lbl.pdf", "verification": "eis_primary_specification",
+      "note": "1 506,63 ₽ — цена заключённого контракта; 1 529,58 ₽ из извещения и сумма предложения победителя не подставляются в расчёт."
+    }
+  ],
+  "excluded": [
+    {"notice_id": "0304200009026001985", "reason": "Даролутамид 1 173,58 ₽: найдено извещение, заключённый контракт в доступной карточке не подтверждён; исключено из контрактных ориентиров."},
+    {"contract_id": "2190202072026000477", "reason": "Абиратерон 762,21 ₽: дозировка в просмотренном фрагменте не указана; не пересчитывается на курс без спецификации."}
+  ]
+}

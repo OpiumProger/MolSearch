@@ -1,0 +1,31 @@
+﻿Учебная модель — все значения являются допущениями
+annual_patients;1000
+access;0.6
+share;0.2
+duration_months;6
+packs_per_month;1
+net_price;40000
+launch_year;2027
+launch_month;1
+model_year;2027
+distribution;january
+continuing_patients;0
+continuing_months_remaining;6
+price_basis;Учебная чистая выручка за упаковку
+input_status;assumption
+cohort_id;teaching-cohort
+currency;RUB
+
+month;new_patients;continuing_from_previous_year;active_patients;packs;revenue
+1;120.0;0;120.0;120.0;4800000.0
+2;0;0;120.0;120.0;4800000.0
+3;0;0;120.0;120.0;4800000.0
+4;0;0;120.0;120.0;4800000.0
+5;0;0;120.0;120.0;4800000.0
+6;0;0;120.0;120.0;4800000.0
+7;0;0;0;0;0
+8;0;0;0;0;0
+9;0;0;0;0;0
+10;0;0;0;0;0
+11;0;0;0;0;0
+12;0;0;0;0;0

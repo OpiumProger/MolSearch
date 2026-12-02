@@ -1,0 +1,44 @@
+{
+  "run_id": "824f59fdba734442a7348f8f3f78a522",
+  "mode": "search",
+  "query": "prostate cancer",
+  "started_at": "2026-11-26T14:41:26.709259+00:00",
+  "finished_at": "2026-11-26T14:41:29.132683+00:00",
+  "since": null,
+  "until": null,
+  "results": [
+    {
+      "source_id": "chictr",
+      "status": "blocked",
+      "query": "prostate cancer",
+      "records": [],
+      "returned": 0,
+      "total": null,
+      "has_more": false,
+      "evidence": [
+        {
+          "url": "https://www.chictr.org.cn/searchproj.html?title=%E5%89%8D%E5%88%97%E8%85%BA&page=1&btngo=btn",
+          "retrieved_at": "2026-11-26T14:41:29.131527+00:00",
+          "sha256": "30d3c29f1e8698859ee46997b389cc9cd17e3da17db27b064a0dbf432c049fa9",
+          "http_status": 405,
+          "content_type": "text/html; charset=utf-8",
+          "cached": false,
+          "file": "national-raw/30d3c29f1e8698859ee46997b389cc9cd17e3da17db27b064a0dbf432c049fa9.bin"
+        }
+      ],
+      "scope": "ChiCTR public registry; may reject automated requests",
+      "notes": [],
+      "connector": {
+        "country": "China",
+        "channel": "public_html_search",
+        "scope": "ChiCTR public registry; may reject automated requests"
+      },
+      "search_completed": false,
+      "error": "HTTP 405 from www.chictr.org.cn",
+      "http_status": 405
+    }
+  ],
+  "summary": {
+    "blocked": 1
+  }
+}
